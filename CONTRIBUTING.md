@@ -92,7 +92,7 @@ Requirements:
 - pnpm (`corepack enable` will pick up the pinned version from `package.json`)
 
 ```bash
-git clone https://github.com/KhaledSaeed18/mcce.git
+git clone https://github.com/mcce-lab/mcce.git
 cd mcce
 pnpm install
 cp .env.example .env
