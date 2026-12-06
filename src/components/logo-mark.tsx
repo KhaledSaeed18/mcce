@@ -1,12 +1,7 @@
-import { ACCENT_COLORS } from "@/config/colors";
+import { MARK_SATELLITES, MARK_VIEW_BOX } from "@/config/brand-mark";
 import { cn } from "@/lib/utils";
 
-const SATELLITES = [
-  { color: ACCENT_COLORS[0], delay: "delay-0", x: 221, y: 71 },
-  { color: ACCENT_COLORS[1], delay: "delay-75", x: 371, y: 221 },
-  { color: ACCENT_COLORS[2], delay: "delay-150", x: 221, y: 371 },
-  { color: ACCENT_COLORS[3], delay: "delay-200", x: 71, y: 221 },
-] as const;
+const SATELLITE_DELAYS = ["delay-0", "delay-75", "delay-150", "delay-200"];
 
 interface LogoMarkProps {
   className?: string;
@@ -17,7 +12,7 @@ export function LogoMark({ className }: LogoMarkProps) {
     <svg
       aria-hidden="true"
       className={cn("size-7", className)}
-      viewBox="52 52 408 408"
+      viewBox={MARK_VIEW_BOX}
       xmlns="http://www.w3.org/2000/svg"
     >
       <g stroke="var(--border)" strokeLinecap="square" strokeWidth={16}>
@@ -27,11 +22,11 @@ export function LogoMark({ className }: LogoMarkProps) {
         <line x1={256} x2={106} y1={256} y2={256} />
       </g>
 
-      {SATELLITES.map((node) => (
+      {MARK_SATELLITES.map((node, index) => (
         <rect
           className={cn(
             "origin-center transition-transform duration-300 ease-out transform-fill motion-safe:group-hover:scale-125 motion-reduce:transition-none",
-            node.delay
+            SATELLITE_DELAYS[index]
           )}
           fill={node.color}
           height={70}

@@ -1,13 +1,6 @@
 import { m, useReducedMotion } from "motion/react";
-import { ACCENT_COLORS } from "@/config/colors";
+import { MARK_SATELLITES, MARK_VIEW_BOX } from "@/config/brand-mark";
 import { cn } from "@/lib/utils";
-
-const SATELLITES = [
-  { color: ACCENT_COLORS[0], x: 221, y: 71 },
-  { color: ACCENT_COLORS[1], x: 371, y: 221 },
-  { color: ACCENT_COLORS[2], x: 221, y: 371 },
-  { color: ACCENT_COLORS[3], x: 71, y: 221 },
-] as const;
 
 const PULSE_STEP_SECONDS = 0.15;
 const PULSE_DURATION_SECONDS = 0.5;
@@ -25,7 +18,7 @@ export function LoadingMark({ className }: LoadingMarkProps) {
     <svg
       aria-hidden="true"
       className={cn("size-7", className)}
-      viewBox="52 52 408 408"
+      viewBox={MARK_VIEW_BOX}
       xmlns="http://www.w3.org/2000/svg"
     >
       <g stroke="var(--border)" strokeLinecap="square" strokeWidth={16}>
@@ -35,7 +28,7 @@ export function LoadingMark({ className }: LoadingMarkProps) {
         <line x1={256} x2={106} y1={256} y2={256} />
       </g>
 
-      {SATELLITES.map((node, index) => (
+      {MARK_SATELLITES.map((node, index) => (
         <m.rect
           animate={
             shouldReduceMotion
