@@ -1,4 +1,6 @@
 import { m, useReducedMotion } from "motion/react";
+import { BrandGlobe } from "@/components/brand/brand-globe";
+import { BrandWindow } from "@/components/brand/brand-window";
 import { MARK_SATELLITES, MARK_VIEW_BOX } from "@/config/brand-mark";
 import { cn } from "@/lib/utils";
 
@@ -59,13 +61,8 @@ export function LoadingMark({ className }: LoadingMarkProps) {
         />
       ))}
 
-      <m.rect
+      <m.g
         animate={shouldReduceMotion ? undefined : { scale: [1, 1.06, 1] }}
-        fill="#ff9f1c"
-        height={100}
-        rx={18}
-        stroke="var(--border)"
-        strokeWidth={14}
         style={{ transformBox: "fill-box", transformOrigin: "center" }}
         transition={
           shouldReduceMotion
@@ -76,10 +73,10 @@ export function LoadingMark({ className }: LoadingMarkProps) {
                 repeat: Number.POSITIVE_INFINITY,
               }
         }
-        width={100}
-        x={206}
-        y={206}
-      />
+      >
+        <BrandWindow />
+      </m.g>
+      <BrandGlobe />
     </svg>
   );
 }

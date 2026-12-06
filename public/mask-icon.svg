@@ -1,12 +1,18 @@
 <svg role="img" viewBox="52 52 408 408" xmlns="http://www.w3.org/2000/svg">
   <title>MCCE</title>
   <g fill="#000000">
-    <rect height="300" width="32" x="240" y="106" />
-    <rect height="32" width="300" x="106" y="240" />
+    <rect height="80" width="32" x="240" y="106" />
+    <rect height="80" width="32" x="240" y="326" />
+    <rect height="32" width="72" x="106" y="240" />
+    <rect height="32" width="72" x="334" y="240" />
     <rect height="70" rx="14" width="70" x="221" y="71" />
     <rect height="70" rx="14" width="70" x="371" y="221" />
     <rect height="70" rx="14" width="70" x="221" y="371" />
     <rect height="70" rx="14" width="70" x="71" y="221" />
-    <rect height="100" rx="18" width="100" x="206" y="206" />
+    <path
+      d="M193,185 H319 A16,16 0 0 1 335,201 V311 A16,16 0 0 1 319,327 H193 A16,16 0 0 1 177,311 V201 A16,16 0 0 1 193,185 Z M195,240 V309 H317 V240 Z"
+      fill-rule="evenodd"
+    />
+    <circle cx="410" cy="102" r="47" />
   </g>
 </svg>

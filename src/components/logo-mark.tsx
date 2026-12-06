@@ -1,3 +1,5 @@
+import { BrandGlobe } from "@/components/brand/brand-globe";
+import { BrandWindow } from "@/components/brand/brand-window";
 import { MARK_SATELLITES, MARK_VIEW_BOX } from "@/config/brand-mark";
 import { cn } from "@/lib/utils";
 
@@ -40,16 +42,8 @@ export function LogoMark({ className }: LogoMarkProps) {
         />
       ))}
 
-      <rect
-        fill="#ff9f1c"
-        height={100}
-        rx={18}
-        stroke="var(--border)"
-        strokeWidth={14}
-        width={100}
-        x={206}
-        y={206}
-      />
+      <BrandWindow />
+      <BrandGlobe />
     </svg>
   );
 }

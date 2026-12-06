@@ -108,16 +108,41 @@
       x="16"
       y="99"
     />
-    <rect
-      fill="#ff9f1c"
-      height="46"
-      rx="9"
-      stroke="#1a1815"
-      stroke-width="7"
-      width="46"
-      x="92"
-      y="92"
-    />
+    <g transform="translate(115 115) scale(0.4533) translate(-256 -256)">
+      <rect
+        fill="#ff9f1c"
+        height="128"
+        rx="16"
+        stroke="#1a1815"
+        stroke-width="15"
+        width="144"
+        x="184"
+        y="192"
+      />
+      <line
+        stroke="#1a1815"
+        stroke-width="12"
+        x1="184"
+        x2="328"
+        y1="230"
+        y2="230"
+      />
+      <g fill="#1a1815">
+        <circle cx="204" cy="211" r="6" />
+        <circle cx="224" cy="211" r="6" />
+        <circle cx="244" cy="211" r="6" />
+      </g>
+      <g stroke="#1a1815" stroke-linecap="round" stroke-width="12">
+        <line x1="206" x2="306" y1="260" y2="260" />
+        <line x1="206" x2="270" y1="290" y2="290" />
+      </g>
+
+      <g fill="none" stroke="#1a1815" stroke-width="12">
+        <circle cx="410" cy="102" fill="#c4a1ff" r="42" />
+        <ellipse cx="410" cy="102" rx="17" ry="42" />
+        <line x1="368" x2="452" y1="102" y2="102" />
+      </g>
+    </g>
   </g>
 
   <text

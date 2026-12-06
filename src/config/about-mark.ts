@@ -5,7 +5,9 @@ import type { StaggerWindow } from "@/hooks/use-staggered-entry";
 export const ABOUT_MARK_SIZE = 120;
 export const ABOUT_CENTER = 60;
 
-export const ABOUT_HUB = { rx: 5, size: 28, stroke: 3.5 };
+/** Maps the brand mark's 512 grid onto this 120 box, so the shared window and
+ * globe land where the spokes expect them: a 150 unit arm becomes 44. */
+export const ABOUT_BRAND_TRANSFORM = `translate(${ABOUT_CENTER} ${ABOUT_CENTER}) scale(${44 / 150}) translate(-256 -256)`;
 export const ABOUT_NODE = { rx: 4, size: 20, stroke: 3 };
 export const ABOUT_SPOKE_WIDTH = 4;
 
@@ -26,6 +28,9 @@ export const ABOUT_SPOKES: AboutSpoke[] = [
 ];
 
 export const ABOUT_HUB_RANGE = [0, 0.14] as const;
+
+/** The globe lands once the last node has. */
+export const ABOUT_GLOBE_RANGE = [0.72, 0.84] as const;
 
 export const ABOUT_SPOKE_WINDOW: StaggerWindow = {
   duration: 0.16,
