@@ -43,7 +43,7 @@ and how to submit them.
 | Unused code detection | Knip                                                                                                                            |
 | Testing               | Vitest, node environment                                                                                                        |
 | Git hooks             | Lefthook                                                                                                                        |
-| Package manager       | pnpm (`pnpm@11.11.0`, workspace-enabled)                                                                                        |
+| Package manager       | pnpm (`pnpm@12.26.0`, workspace-enabled)                                                                                        |
 
 The project has no traditional backend. Course data is served from a generated JSON index
 (`src/data/drive-index.json`) that is crawled from Google Drive by a scheduled GitHub Action and
@@ -56,12 +56,14 @@ src/
   routes/         TanStack Router file-based routes. Compose layouts and sections, no logic.
   components/
     ui/           shadcn/Base UI primitives. Never modify these directly, use shadcn CLI to update.
-    <domain>/     Shared presentational components (about, contact, course, curriculum, drive,
-                  exams, faq, footer, gpa, legal, marketing, nav, providers, recent,
-                  resources, seo, sitemap). JSX only, no data fetching.
+    <domain>/     Shared presentational components (about, admissions, cce, contact, course,
+                  curriculum, drive, exams, faq, footer, gpa, legal, links, marketing, nav,
+                  pdf-editor, providers, recent, resources, saved, seo, sitemap, thesis,
+                  tuition). JSX only, no data fetching.
   hooks/          Custom hooks. All stateful logic and side effects live here.
   lib/            Pure utilities and server-side data access (TanStack Start server functions).
-                  No JSX. Grouped by domain (contact, curriculum, drive, gpa, resources, seo).
+                  No JSX. Grouped by domain (analytics, cce, contact, curriculum, drive, gpa,
+                  pdf-editor, resources, seo, student-perks, thesis, tuition).
   config/         Named constants and static config, grouped by domain. The resource hub
                   catalog is authored here, under config/resources/catalog and repos.
   data/           Generated data artifacts (the Drive index, the resources index).
@@ -122,7 +124,9 @@ runs `ultracite fix` on staged JS/TS/JSON/CSS files automatically.
 | `pnpm organize:drive`  | Dry-run the Drive folder and file name normalisation. Pass `apply` to write, `rollback` to undo                                                                        |
 | `pnpm cf-typegen`      | Generate Cloudflare Worker types from `wrangler.jsonc`                                                                                                                 |
 
-Run `pnpm fullcheck` before opening a pull request. It is the same set of checks CI runs.
+Run `pnpm fullcheck` before opening a pull request. CI runs the same checks, and also runs
+`pnpm build`, which prerenders every page and fails on a prerender error, so run `pnpm build` too
+when a change touches routes, loaders, or head metadata.
 
 ## Environment variables
 
@@ -221,7 +225,8 @@ no component or hook tests, so a test that needs one would have to set that up f
 - Assertions belong inside `it()`/`test()` blocks.
 - No `.only` or `.skip` in committed code.
 - Keep `describe` nesting flat.
-- Tests build plain fixtures and call the code directly. Nothing in the suite mocks a module.
+- Tests build plain fixtures and call the code directly. Module mocks are the rare exception, for
+  code that owns a module-level singleton.
 - New logic in `src/lib/` should ship with tests when it has meaningful branching or edge cases.
 
 Run the suite with:
