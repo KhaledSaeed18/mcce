@@ -1,5 +1,9 @@
 import { useCallback } from "react";
-import { shiftAnnotation } from "@/lib/pdf-editor/move";
+import {
+  moveAnnotation,
+  removeAnnotation,
+  replaceAnnotation,
+} from "@/lib/pdf-editor/annotation-edits";
 import type { Annotation, EditorSnapshot } from "@/lib/pdf-editor/types";
 
 type Commit = (next: (current: EditorSnapshot) => EditorSnapshot) => void;
@@ -41,32 +45,18 @@ export function useAnnotationActions(commit: Commit) {
 
   const move = useCallback(
     (id: string, dx: number, dy: number) =>
-      withAnnotations((current) =>
-        current.map((annotation) =>
-          annotation.id === id
-            ? shiftAnnotation(annotation, dx, dy)
-            : annotation
-        )
-      ),
+      withAnnotations((current) => moveAnnotation(current, id, dx, dy)),
     [withAnnotations]
   );
 
   const remove = useCallback(
-    (id: string) =>
-      withAnnotations((current) =>
-        current.filter((annotation) => annotation.id !== id)
-      ),
+    (id: string) => withAnnotations((current) => removeAnnotation(current, id)),
     [withAnnotations]
   );
 
-  /** Editing keeps the annotation's id, so the rewritten text stays in drawing order. */
   const replace = useCallback(
     (next: Annotation) =>
-      withAnnotations((current) =>
-        current.map((annotation) =>
-          annotation.id === next.id ? next : annotation
-        )
-      ),
+      withAnnotations((current) => replaceAnnotation(current, next)),
     [withAnnotations]
   );
 

@@ -28,7 +28,11 @@ export function useKeepSelectedOnPage(
       box.y + box.height > size.height;
     if (isOver) {
       const { x, y } = clampDelta(box, { x: 0, y: 0 }, size);
-      onReplace(shiftAnnotation(selected, x, y));
+      // Markup larger than the page cannot be brought inside it; replacing it
+      // with an unmoved copy would commit a step on every render.
+      if (x !== 0 || y !== 0) {
+        onReplace(shiftAnnotation(selected, x, y));
+      }
     }
   }, [isMeasured, onReplace, selected, size]);
 }
