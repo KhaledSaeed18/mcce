@@ -22,12 +22,17 @@ function isTheme(value: string | null): value is Theme {
   return value === "light" || value === "dark" || value === "system";
 }
 
+/** Reading throws outright when the browser blocks site data, and this runs while the app first renders. */
 function getStoredTheme(): Theme {
   if (typeof window === "undefined") {
     return "system";
   }
-  const stored = localStorage.getItem(THEME_STORAGE_KEY);
-  return isTheme(stored) ? stored : "system";
+  try {
+    const stored = localStorage.getItem(THEME_STORAGE_KEY);
+    return isTheme(stored) ? stored : "system";
+  } catch {
+    return "system";
+  }
 }
 
 function getSystemTheme(): "light" | "dark" {
@@ -63,7 +68,11 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   }, [theme]);
 
   const setTheme = useCallback((next: Theme) => {
-    localStorage.setItem(THEME_STORAGE_KEY, next);
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, next);
+    } catch {
+      // A blocked store only costs remembering the choice; the theme still applies.
+    }
     setThemeState(next);
   }, []);
 

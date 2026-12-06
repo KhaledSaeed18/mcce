@@ -7,6 +7,7 @@ import type {
   GpaExportSection,
   GpaExportSections,
 } from "@/lib/gpa/export/types";
+import { writeJson } from "@/lib/storage";
 
 function read(): GpaExportSections {
   try {
@@ -30,7 +31,7 @@ export function useGpaExportSections() {
     if (sections === null) {
       return;
     }
-    localStorage.setItem(GPA_EXPORT_STORAGE_KEY, JSON.stringify(sections));
+    writeJson(GPA_EXPORT_STORAGE_KEY, sections);
   }, [sections]);
 
   const toggleSection = useCallback(
