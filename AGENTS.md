@@ -42,7 +42,7 @@ These are the most common AI-generated design choices that produce generic, low-
 
 <!-- END:craft-rules -->
 
-!-- BEGIN:code-architecture-rules -->
+<!-- BEGIN:code-architecture-rules -->
 
 # Code Architecture Rules
 
@@ -59,14 +59,14 @@ These are the most common AI-generated design choices that produce generic, low-
 
 ## File Size Limits (approximate)
 
-| File type               | Max lines | Reason                                       |
-| ----------------------- | --------- | -------------------------------------------- |
-| Page (`page.tsx`)       | 80        | Pages compose -- they do not implement       |
-| Component (`.tsx`)      | 150       | Beyond this, it is doing more than one thing |
-| Custom hook (`use*.ts`) | 100       | Extract sub-hooks if growing                 |
-| Utility / helper        | 60        | One responsibility per utility file          |
-| Constants file          | No limit  | But group by domain, not one global dump     |
-| Type definition file    | No limit  | But group by domain                          |
+| File type                  | Max lines | Reason                                       |
+| -------------------------- | --------- | -------------------------------------------- |
+| Route (`src/routes/*.tsx`) | 80        | Routes compose -- they do not implement      |
+| Component (`.tsx`)         | 150       | Beyond this, it is doing more than one thing |
+| Custom hook (`use*.ts`)    | 100       | Extract sub-hooks if growing                 |
+| Utility / helper           | 60        | One responsibility per utility file          |
+| Constants file             | No limit  | But group by domain, not one global dump     |
+| Type definition file       | No limit  | But group by domain                          |
 
 When a file exceeds its limit, split it -- do not suppress the rule.
 
@@ -80,7 +80,7 @@ Every piece of code has exactly one home. Never mix these layers.
 
 ```
 src/routes/           TanStack Router file-based routes -- compose layouts and sections, no logic
-src/components/ui/    shadcn/neobrutalism primitives -- never modified directly
+src/components/ui/    shadcn/Base UI primitives -- never modified directly
 src/components/       Shared presentational components -- JSX only, no data fetching
 src/hooks/            Custom hooks -- all stateful logic and side effects
 src/lib/               Pure utilities and server-side data access (TanStack Start server functions) -- no JSX
@@ -114,7 +114,7 @@ The threshold is two. Not three, not "several". Two occurrences means extract.
 
 ## Component Design
 
-- One component per file. The file name matches the component name exactly.
+- One component per file. The file is named after the component in kebab-case, so `UserProfileCard` lives in `user-profile-card.tsx`.
 - Components are presentational by default. If a component needs to know where data comes from, it should receive it as props.
 - Props interfaces are always explicitly typed. No `any`, no implicit object shapes.
 - A component that renders a list item is different from the component that renders the list. Both should exist as separate files.
@@ -134,20 +134,20 @@ The threshold is two. Not three, not "several". Two occurrences means extract.
 
 ## Naming Conventions
 
-| Thing                        | Convention                          | Example                                |
-| ---------------------------- | ----------------------------------- | -------------------------------------- |
-| Component                    | PascalCase noun                     | `UserProfileCard`, `OrderStatusBadge`  |
-| Hook                         | camelCase, `use` prefix             | `useCartItems`, `useFormValidation`    |
-| Utility function             | camelCase verb phrase               | `formatCurrency`, `parseISODate`       |
-| Service function             | camelCase verb phrase               | `fetchOrders`, `updateUserProfile`     |
-| Boolean variable             | `is`, `has`, `can`, `should` prefix | `isLoading`, `hasError`, `canSubmit`   |
-| Event handler prop           | `on` prefix                         | `onSubmit`, `onChange`, `onClose`      |
-| Event handler implementation | `handle` prefix                     | `handleSubmit`, `handleClose`          |
-| Constant                     | UPPER_SNAKE_CASE                    | `MAX_RETRY_COUNT`, `API_BASE_URL`      |
-| Type / Interface             | PascalCase noun                     | `UserProfile`, `ApiResponse<T>`        |
-| Enum                         | PascalCase, singular                | `OrderStatus`, `UserRole`              |
-| File (component)             | PascalCase                          | `UserProfileCard.tsx`                  |
-| File (hook, util, service)   | camelCase                           | `useCartItems.ts`, `formatCurrency.ts` |
+| Thing                        | Convention                          | Example                                   |
+| ---------------------------- | ----------------------------------- | ----------------------------------------- |
+| Component                    | PascalCase noun                     | `UserProfileCard`, `OrderStatusBadge`     |
+| Hook                         | camelCase, `use` prefix             | `useCartItems`, `useFormValidation`       |
+| Utility function             | camelCase verb phrase               | `formatCurrency`, `parseISODate`          |
+| Service function             | camelCase verb phrase               | `fetchOrders`, `updateUserProfile`        |
+| Boolean variable             | `is`, `has`, `can`, `should` prefix | `isLoading`, `hasError`, `canSubmit`      |
+| Event handler prop           | `on` prefix                         | `onSubmit`, `onChange`, `onClose`         |
+| Event handler implementation | `handle` prefix                     | `handleSubmit`, `handleClose`             |
+| Constant                     | UPPER_SNAKE_CASE                    | `MAX_RETRY_COUNT`, `API_BASE_URL`         |
+| Type / Interface             | PascalCase noun                     | `UserProfile`, `ApiResponse<T>`           |
+| Enum                         | PascalCase, singular                | `OrderStatus`, `UserRole`                 |
+| File (component)             | kebab-case                          | `user-profile-card.tsx`                   |
+| File (hook, util, service)   | kebab-case                          | `use-cart-items.ts`, `format-currency.ts` |
 
 Names describe what a thing IS or DOES, not how it is implemented. `getFilteredAndSortedActiveUsers` is a bad name. `getActiveUsers` is better. `activeUsers` (if it is a derived value) is best.
 
@@ -165,14 +165,15 @@ Names describe what a thing IS or DOES, not how it is implemented. `getFilteredA
 
 ## Constants and Configuration
 
-Every project-level constant lives in `constants/`. Organize by domain:
+Every project-level constant lives in `src/config/`. Organize by domain:
 
 ```
-constants/
-  api.ts          API endpoints, timeouts, retry limits
-  routes.ts       Application route strings
-  validation.ts   Regex patterns, length limits, error messages
-  ui.ts           Animation durations, breakpoints, z-index scale
+src/config/
+  site.ts          Site URL, name, and shared metadata
+  navigation.ts    Header, menu, and command palette entries
+  gpa.ts           Grading scale, thresholds, storage keys
+  pdf-editor.ts    Editor tools, limits, shortcuts, storage keys
+  resources/       The tools catalog, authored by category
 ```
 
 No inline literals for things that could change or that appear more than once.
@@ -208,9 +209,9 @@ This project uses **Ultracite**, a zero-config preset that enforces strict code 
 
 ## Quick Reference
 
-- **Format code**: `pnpm dlx ultracite fix`
-- **Check for issues**: `pnpm dlx ultracite check`
-- **Diagnose setup**: `pnpm dlx ultracite doctor`
+- **Format code**: `pnpm fix`
+- **Check for issues**: `pnpm check`
+- **Diagnose setup**: `pnpm exec ultracite doctor`
 
 Biome (the underlying engine) provides robust linting and formatting. Most issues are automatically fixable.
 
@@ -327,7 +328,7 @@ Biome's linter will catch most issues automatically. Focus your attention on:
 
 ---
 
-Most formatting and common issues are automatically fixed by Biome. Run `pnpm dlx ultracite fix` before committing to ensure compliance.
+Most formatting and common issues are automatically fixed by Biome. Run `pnpm fix` before committing to ensure compliance.
 <!-- END:ultracite-agent-rules -->
 
 <!-- BEGIN:git-rules -->
@@ -400,7 +401,7 @@ Scope names should match the domain or directory being changed:
 feat(auth): add session expiry handling
 fix(orders): correct status badge color for cancelled state
 refactor(hooks): extract useOrderFilters from OrderList component
-chore(deps): update next to 15.3.1
+chore(deps): update vite to 8.4.1
 style(globals): reorder CSS custom property declarations
 perf(images): convert hero assets to webp
 ```
@@ -472,7 +473,7 @@ chore/update-dependencies
 - Temporary debugging code (`console.log`, `debugger`, `alert`)
 - Commented-out blocks of old code
 - `.env` files or any file containing secrets or credentials
-- Build output (`/.next`, `/dist`, `/build`)
+- Build output (`/dist`, `/.output`, `/.wrangler`)
 - Editor config that belongs in `.gitignore`
 
 ---
