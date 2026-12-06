@@ -76,6 +76,12 @@ export const CHART_WIDTH_PER_POINT = 170;
 
 export const GPA_DECIMAL_PLACES = 2;
 /**
+ * Quality points are tenths divided by a credit total, so a true GPA never
+ * needs more than a few decimals. Rounding to nine removes the binary float
+ * error (1.9999999999999998 for an exact 2.0) without moving any real value.
+ */
+export const GPA_SETTLE_FACTOR = 1_000_000_000;
+/**
  * A single course moves the cumulative figure by hundredths, so two decimals
  * would print every contribution as 0.00.
  */

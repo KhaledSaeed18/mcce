@@ -189,3 +189,35 @@ describe("academic standing", () => {
     expect(canGraduate(1.99)).toBe(false);
   });
 });
+
+describe("float error at the band boundaries", () => {
+  it("prints a single 73 average as 2.30", () => {
+    const { gpa } = getSemesterTotals([entry(3, 73)]);
+
+    expect(formatGpa(gpa ?? 0)).toBe("2.30");
+  });
+
+  it("treats an exact 2.0 as Fair and able to graduate", () => {
+    const { gpa } = getSemesterTotals([
+      entry(3, 60),
+      entry(3, 78),
+      entry(2, 73),
+    ]);
+
+    expect(formatGpa(gpa ?? 0)).toBe("2.00");
+    expect(getStanding(gpa ?? 0).label).toBe("Fair");
+    expect(canGraduate(gpa ?? 0)).toBe(true);
+  });
+
+  it("prints 60 and 62 on equal credits as 1.10", () => {
+    const { gpa } = getSemesterTotals([entry(3, 60), entry(3, 62)]);
+
+    expect(formatGpa(gpa ?? 0)).toBe("1.10");
+  });
+
+  it("still keeps a value just under a band below it", () => {
+    expect(getStanding(1.999).label).toBe("Probation");
+    expect(canGraduate(1.999)).toBe(false);
+    expect(formatGpa(1.999)).toBe("1.99");
+  });
+});
