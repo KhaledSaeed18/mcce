@@ -51,7 +51,9 @@ function nudge(
     { x: direction.x * step, y: direction.y * step },
     size
   );
-  actions.moveText(selected.id, delta.x, delta.y);
+  if (delta.x !== 0 || delta.y !== 0) {
+    actions.moveText(selected.id, delta.x, delta.y);
+  }
   return true;
 }
 
