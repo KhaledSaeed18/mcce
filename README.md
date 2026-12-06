@@ -36,21 +36,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KhaledSaeed18/mcce/actions"
-    ><img
-      src="https://shieldcn.dev/github/ci/KhaledSaeed18/mcce.svg"
-      alt="CI"
-    ></a
+  <a href="https://github.com/mcce-lab/mcce/actions"
+    ><img src="https://shieldcn.dev/github/ci/mcce-lab/mcce.svg" alt="CI"></a
   >
-  <a href="https://github.com/KhaledSaeed18/mcce/blob/main/LICENSE"
+  <a href="https://github.com/mcce-lab/mcce/blob/main/LICENSE"
     ><img
-      src="https://shieldcn.dev/github/license/KhaledSaeed18/mcce.svg"
+      src="https://shieldcn.dev/github/license/mcce-lab/mcce.svg"
       alt="License"
     ></a
   >
-  <a href="https://github.com/KhaledSaeed18/mcce/commits/main"
+  <a href="https://github.com/mcce-lab/mcce/commits/main"
     ><img
-      src="https://shieldcn.dev/github/last-commit/KhaledSaeed18/mcce.svg"
+      src="https://shieldcn.dev/github/last-commit/mcce-lab/mcce.svg"
       alt="Last commit"
     ></a
   >

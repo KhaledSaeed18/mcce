@@ -64,13 +64,13 @@ export const FOOTER_SHARE_OPEN_LABEL = "Open";
 
 export const FOOTER_CONTACT_EMAIL = "uni@khaledsaeed.tech";
 
-export const FOOTER_GITHUB_URL = "https://github.com/KhaledSaeed18/mcce";
+export const FOOTER_GITHUB_URL = "https://github.com/mcce-lab/mcce";
 
 export const FOOTER_BUG_REPORT_URL =
-  "https://github.com/KhaledSaeed18/mcce/issues/new?template=bug_report.yml";
+  "https://github.com/mcce-lab/mcce/issues/new?template=bug_report.yml";
 
 export const FOOTER_FEATURE_REQUEST_URL =
-  "https://github.com/KhaledSaeed18/mcce/issues/new?template=feature_request.yml";
+  "https://github.com/mcce-lab/mcce/issues/new?template=feature_request.yml";
 
 export const FOOTER_NAV_COLUMNS: FooterNavColumn[] = [
   {
