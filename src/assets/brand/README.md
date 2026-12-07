@@ -27,6 +27,9 @@ The plain orange square hub, with no corner mark, belongs to the organization.
 - `mark.svg`: the mark without its tile, cropped to `52 52 408 408`. The README
   showcase uses it.
 - `og-image.svg`: the source of `public/og-image.png`.
+- `social-preview.png`: 1280 x 640, the repository's social preview on GitHub
+  (Settings, General, Social preview). It follows the family's card: the icon,
+  a label, the name, one line, and "Part of MCCE Lab".
 - `public/favicon.svg`: the full tile. Every PNG and the ICO come from it.
 - `public/mask-icon.svg`: the one-colour Safari pinned-tab version. The window
   keeps its content area cut out so it still reads as a window.
