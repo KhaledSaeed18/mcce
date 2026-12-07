@@ -72,7 +72,7 @@
       "prior-theses": 7,
       "integrity": 10
     },
-    "generatedAt": "2026-11-30T19:55:35.819Z",
+    "generatedAt": "2026-12-07T20:28:18.165Z",
     "repoCount": 285,
     "toolCount": 401
   },
@@ -818,7 +818,7 @@
         "kind": "monogram",
         "text": "JU"
       },
-      "linkStatus": "ok",
+      "linkStatus": "redirect",
       "url": "https://github.com/Juris-M/citeproc-js"
     },
     {
@@ -9029,7 +9029,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "ok"
+      "linkStatus": "broken"
     },
     {
       "access": "free",
@@ -13454,7 +13454,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "redirect"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
