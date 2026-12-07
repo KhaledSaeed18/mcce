@@ -1,22 +1,21 @@
-<h1 align="center">MCCE</h1>
-
 <p align="center">
-  An independent index and study toolkit for the LIU M.S. in Computer and
-  Communication Engineering program.
-</p>
-
-<p align="center">
-  <a href="https://mcce.khaledsaeed.tech"
-    ><img
-      src=".github/assets/mcce-showcase.webp"
-      alt="MCCE, the whole program indexed: real views of the prerequisite roadmap, file search, the PDF editor, and the GPA calculator."
-      width="1600"
-      height="720"
-    ></a
+  <img
+    src="public/favicon.svg"
+    alt="The site's icon: a browser window joined to four coloured nodes, with a globe in the corner"
+    width="144"
+    height="144"
   >
 </p>
 
+<h1 align="center">mcce</h1>
+
 <p align="center">
+  An independent index and study toolkit for the LIU M.S. in Computer and
+  Communication Engineering.
+</p>
+
+<p align="center">
+  <a href="https://mcce.khaledsaeed.tech"><b>Open the site</b></a> ·
   <a href="https://mcce.khaledsaeed.tech/search">Find files</a> ·
   <a href="https://mcce.khaledsaeed.tech/exams">Past exams</a> ·
   <a href="https://mcce.khaledsaeed.tech/plan-of-study?tab=roadmap"
@@ -27,63 +26,19 @@
 </p>
 
 <p align="center">
+  <sub>Part of <a href="https://github.com/mcce-lab">MCCE Lab</a></sub>
+</p>
+
+<p align="center">
   <a href="https://mcce.khaledsaeed.tech"
     ><img
-      src="https://shieldcn.dev/badge/site-mcce.khaledsaeed.tech-ffb454.svg?logo=lu:Globe&variant=branded&animate=shimmer"
-      alt="Site"
+      src=".github/assets/mcce-showcase.webp"
+      alt="Real views of the site: the prerequisite roadmap, file search, the PDF editor, and the GPA calculator."
+      width="1600"
+      height="720"
     ></a
   >
 </p>
-
-<p align="center">
-  <a href="https://github.com/mcce-lab/mcce/actions"
-    ><img src="https://shieldcn.dev/github/ci/mcce-lab/mcce.svg" alt="CI"></a
-  >
-  <a href="https://github.com/mcce-lab/mcce/blob/main/LICENSE"
-    ><img
-      src="https://shieldcn.dev/github/license/mcce-lab/mcce.svg"
-      alt="License"
-    ></a
-  >
-  <a href="https://github.com/mcce-lab/mcce/commits/main"
-    ><img
-      src="https://shieldcn.dev/github/last-commit/mcce-lab/mcce.svg"
-      alt="Last commit"
-    ></a
-  >
-  <a href="./CONTRIBUTING.md"
-    ><img
-      src="https://shieldcn.dev/badge/PRs-welcome-16a34a.svg?logo=lu:GitPullRequest"
-      alt="PRs welcome"
-    ></a
-  >
-</p>
-
-<p align="center">
-  <a
-    href="https://drive.google.com/drive/folders/15A8bxA33GichTPcZkyXxaZnP_dRyryTq"
-    ><img
-      src="https://shieldcn.dev/badge/First_Year-ff9f1c.svg?logo=googledrive"
-      alt="First Year Drive"
-    ></a
-  >
-  <a
-    href="https://drive.google.com/drive/folders/1O5i5a7CgmPEwQ7G6MFyM75zIfmtDi5pt"
-    ><img
-      src="https://shieldcn.dev/badge/Second_Year_(Fall)-ff9f1c.svg?logo=googledrive"
-      alt="Second Year Fall Drive"
-    ></a
-  >
-  <a
-    href="https://drive.google.com/drive/folders/1Ed1qu98go160SHcte4FstkPVhxX9pRK1"
-    ><img
-      src="https://shieldcn.dev/badge/Second_Year_(Spring)-ff9f1c.svg?logo=googledrive"
-      alt="Second Year Spring Drive"
-    ></a
-  >
-</p>
-
----
 
 ## What this is
 

@@ -1,9 +1,10 @@
 # README showcase
 
-The README uses `../mcce-showcase.webp`, a static 1600 × 720 header exported at
-2x (3200 × 1440). The editable composition is `showcase.html` with
-`showcase.css`. Fonts and the brand mark come from the project. The four WebP
-tiles are 3x captures of the live site taken on October 19, 2026:
+The README uses `../mcce-showcase.webp`, a static 1600 × 720 picture exported at 2x
+(3200 × 1440). It sits below the README header (icon, name, summary, links), so it carries no
+title or text of its own, only the four tiles. The editable composition is `showcase.html` with
+`showcase.css`, and fonts come from the project. The four WebP tiles are 3x captures of the live
+site taken on October 19, 2026:
 
 - `roadmap-trace.webp`: `/plan-of-study?tab=roadmap` with the pointer over
   EENG527 so its unlock paths are highlighted, cropped to the graph.

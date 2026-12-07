@@ -28,62 +28,22 @@ body {
   color: var(--ink);
   background: var(--paper);
 }
-p,
-h1,
 figure {
   margin: 0;
 }
 .board {
   display: grid;
-  grid-template-columns: 400px 1fr;
-  gap: 64px;
+  grid-template-rows: minmax(0, 1fr);
   width: 1600px;
   height: 720px;
-  padding: 64px 80px;
+  padding: 56px 72px;
   overflow: hidden;
   background: var(--paper);
   border: 3px solid var(--ink);
 }
-.intro {
-  display: flex;
-  flex-direction: column;
-}
-.brand {
-  display: flex;
-  gap: 14px;
-  align-items: center;
-  font-family: Archivo, sans-serif;
-  font-size: 28px;
-}
-h1 {
-  margin-top: auto;
-  font-family: Archivo, sans-serif;
-  font-size: 64px;
-  font-weight: 400;
-  line-height: 1.04;
-  letter-spacing: -2px;
-}
-.underline {
-  text-decoration: underline 9px var(--orange);
-  text-decoration-skip-ink: none;
-  text-underline-offset: 7px;
-}
-.lede {
-  margin-top: 24px;
-  font-size: 20px;
-  line-height: 1.45;
-  color: var(--muted);
-}
-.address {
-  margin-top: auto;
-  font-size: 15px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
 .tiles {
   display: grid;
-  grid-template-rows: 260px 1fr;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
   grid-template-columns: repeat(12, 1fr);
   gap: 32px 28px;
   padding: 14px 8px 8px 0;
