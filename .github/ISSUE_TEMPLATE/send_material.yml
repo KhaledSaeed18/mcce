@@ -1,0 +1,90 @@
+name: Send material
+description: Share course material for the index, or flag a missing, wrong, or broken file
+title: "[Material]: "
+labels: [ "materials", "needs-triage" ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing. Everything you send here is reviewed before it is added to the index and the shared Drive folders.
+
+        This issue is public. Do not include names, student IDs, grades, or other personal information. No GitHub account? Send it through the [contact page](https://mcce.khaledsaeed.tech/contact) instead.
+
+  - type: dropdown
+    id: course
+    attributes:
+      label: Course
+      options:
+        - CENG507 Embedded Systems
+        - EENG527 Digital Signal Processing
+        - EENG537 Digital Communications
+        - ENGG515 Advanced Engineering Mathematics
+        - CENG557 Advanced Network Architectures
+        - EENG587 Wireless Communication
+        - CENG675 Multimedia Networks
+        - CENG566 Machine Learning
+        - CENG566L Machine Learning Laboratory
+        - CENG695A Master Thesis Project (Part I)
+        - ENGG550 Engineering Project Management and Control
+        - CENG625 Cryptography & Advanced Computer Security
+        - CENG645 Mobile Communication
+        - CENG646 Data Mining
+        - CENG695B Master Thesis Project (Part II)
+        - CENG685 Information Security
+        - CENG678 Image Processing and Computer Vision
+        - CENG679 Satellite and Space Communications
+        - More than one course
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Past exam or quiz
+        - Exam or quiz solutions
+        - Lecture slides
+        - Lecture recording
+        - Notes, cheat sheet, or study guide
+        - Exercises or assignments
+        - A missing, wrong, or broken file
+        - Something else
+    validations:
+      required: true
+
+  - type: input
+    id: term
+    attributes:
+      label: Term
+      description: When the material is from. For exams, the term the exam was sat.
+      placeholder: e.g. Fall 2025
+    validations:
+      required: false
+
+  - type: textarea
+    id: files
+    attributes:
+      label: Files or link
+      description: Drag the files here, or paste a shared link (Google Drive, OneDrive, or similar) that anyone with the link can open. For a file to fix, paste its link on the site.
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything that helps place it, such as the instructor, the chapter, or what is wrong with an existing file.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The files contain no personal information, such as names, student IDs, or grades
+          required: true
+        - label: This is material I can share, not a published textbook or paid content
+          required: true

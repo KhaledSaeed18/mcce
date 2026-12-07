@@ -148,7 +148,9 @@ course.
 - **Installable**: works as a standalone app on desktop and mobile through the site manifest.
 - **Light and dark themes**: follows the system setting, or toggle it with the `D` key.
 - **Community-sourced contributions**: anyone in the program can send exams, notes, slides, or
-  recordings through the contact page to be added to the index.
+  recordings through the contact page, or the
+  [Send material](https://github.com/mcce-lab/mcce/issues/new?template=send_material.yml) form on
+  GitHub, to be added to the index.
 - **FAQ and about pages**: how the program is structured, and how syncing, search, and file
   access work here.
 - **Contact page**: send materials, report a bug, or ask a question.

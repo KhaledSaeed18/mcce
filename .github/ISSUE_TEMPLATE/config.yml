@@ -1,1 +1,8 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Send material without a GitHub account
+    url: https://mcce.khaledsaeed.tech/contact
+    about: Use the contact page on the site. Everything is reviewed before it is added.
+  - name: Report a security vulnerability privately
+    url: https://github.com/mcce-lab/.github/blob/main/SECURITY.md
+    about: Follow the security policy. Do not post vulnerability details in public issues.

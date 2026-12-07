@@ -328,5 +328,8 @@ Open an issue using the appropriate template:
 - **Bug report**: description, reproduction steps, expected behavior, browser and environment.
 - **Feature request**: the problem being solved, the proposed solution, and any alternatives
   considered.
+- **Send material**: course material for the index, or a missing, wrong, or broken file: the
+  course, what it is, the term, and the files or a shared link. Without a GitHub account, use the
+  [contact page](https://mcce.khaledsaeed.tech/contact).
 
 Search existing issues first to avoid duplicates.
