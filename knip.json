@@ -3,7 +3,7 @@
   "tags": ["-lintignore"],
   "ignoreExportsUsedInFile": true,
   "ignore": [
-    ".github/assets/readme/showcase.css",
+    ".github/assets/readme/feature-map.css",
     "src/components/ui/**",
     "public/sw.js"
   ]

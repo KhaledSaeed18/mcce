@@ -16,13 +16,9 @@
 
 <p align="center">
   <a href="https://mcce.khaledsaeed.tech"><b>Open the site</b></a> ·
-  <a href="https://mcce.khaledsaeed.tech/search">Find files</a> ·
-  <a href="https://mcce.khaledsaeed.tech/exams">Past exams</a> ·
-  <a href="https://mcce.khaledsaeed.tech/plan-of-study?tab=roadmap"
-    >Course roadmap</a
-  >
-  ·
-  <a href="https://mcce.khaledsaeed.tech/gpa-calculator">GPA calculator</a>
+  <a href="#features">Features</a> ·
+  <a href="#shared-drive-folders">Drive folders</a> ·
+  <a href="#contributing">Contributing</a>
 </p>
 
 <p align="center">
@@ -32,10 +28,10 @@
 <p align="center">
   <a href="https://mcce.khaledsaeed.tech"
     ><img
-      src=".github/assets/mcce-showcase.webp"
-      alt="Real views of the site: the prerequisite roadmap, file search, the PDF editor, and the GPA calculator."
+      src=".github/assets/mcce-feature-map.webp"
+      alt="The site's features in four groups. Files: browse by course, search with filters, command palette, file previews, past exams, course pages, saved files, recently added, Drive folders. Program: plan of study, prerequisite roadmap, GPA calculator, tuition and fees, admissions guide, thesis guide, CCE undergraduate. Tools: PDF editor, 400 tools directory, thesis toolkit, open source index, PDF and CSV exports. Everywhere: weekly Drive sync, works offline, installable app, light and dark, student contributions, FAQ and about."
       width="1600"
-      height="720"
+      height="641"
     ></a
   >
 </p>
