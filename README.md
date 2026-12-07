@@ -72,23 +72,29 @@ course.
 
 ## Features
 
+### Files
+
 - **Browse by source and course**: program materials organized by Drive source, semester, and
   course, with folder and file counts at a glance.
 - **Search**: find material by name, filtered by semester, course, material type, or file type.
 - **Command palette**: press `Cmd+K` or `Ctrl+K` to jump straight to a file from anywhere on the
   site, with recently opened files listed before you type.
 - **File previews**: preview documents, slides, sheets, and text files without leaving the site.
-- **PDF editor**: open any indexed PDF in the browser and draw, type, and add boxes and circles,
-  in five colours with undo and redo. Rotate, reorder, copy, or remove pages from a thumbnail
-  rail, then save a marked-up copy. Markup is kept per file in the browser, and the file in Drive
-  never changes. Opens from any PDF preview or from the menu, works full screen, has keyboard
-  shortcuts for every tool, and needs a desktop-width screen.
 - **Past exams**: every indexed midterm, final, and assessment in one view, grouped by course and
   by the term it was sat, with papers that record no year kept at the end of each course.
-- **Saved files**: keep a shortlist of files while browsing. It stays in the browser.
 - **Course pages**: one page per course with its description, objectives, topics, credits,
   prerequisites and corequisites, the other courses sat in the same semester, and every indexed
   file for it.
+- **Saved files**: keep a shortlist of files while browsing. It stays in the browser.
+- **Recently added**: what each sync picked up, grouped by course, with an RSS feed to follow.
+- **Open in Drive**: direct links into the shared Drive folders, from the home page, the footer,
+  the sitemap, each course year, and any folder being browsed, for when the index is not the
+  fastest way in.
+- **Drive folders page**: a standalone page at `/links` listing every semester folder with its
+  courses, built to be shared, with a share button and the time of the last sync.
+
+### Program
+
 - **Plan of study**: a year-by-year curriculum view with semester groups, course requirements,
   and prerequisite notes.
 - **Curriculum roadmap**: a traceable prerequisite graph across the full program, with credit
@@ -97,6 +103,10 @@ course.
   an end-of-program projection, and the course average needed to reach a target. A share link
   carries a set of averages to someone else. Entries stay in the browser, nothing is sent
   anywhere.
+- **Tuition and fees**: the official per credit and per year rates in both USD and LBP, plus a
+  planner that turns the credits you intend to take each semester into semester and year totals,
+  with registration and NSSF charges, a financial aid percent applied the way LIU bills it, and
+  an option to convert the LBP side at a rate you set.
 - **Admissions guide**: the graduate admissions flow in one place, with the documents and fees
   required, separate step-by-step tracks for LIU and non-LIU bachelor graduates, the GPA bar for
   each, the application window, and the offices to contact.
@@ -104,35 +114,36 @@ course.
   registration conditions, what each part delivers and how Part A is graded, the eight chapters
   of the department template, a step-by-step method for finding a topic with prompts to copy, the
   systematic literature review, and the template's formatting rules.
-- **Tuition and fees**: the official per credit and per year rates in both USD and LBP, plus a
-  planner that turns the credits you intend to take each semester into semester and year totals,
-  with registration and NSSF charges, a financial aid percent applied the way LIU bills it, and
-  an option to convert the LBP side at a rate you set.
 - **CCE undergraduate programs**: a reference page for the department's two bachelor programs,
   Computer Engineering (CENG) and Communications Engineering (TENG), with both plans of study,
   the electives, and the one course where the two tracks differ.
+
+### Tools
+
+- **PDF editor**: open any indexed PDF in the browser and draw, type, and add boxes and circles,
+  in five colours with undo and redo. Rotate, reorder, copy, or remove pages from a thumbnail
+  rail, then save a marked-up copy. Markup is kept per file in the browser, and the file in Drive
+  never changes. Opens from any PDF preview or from the menu, works full screen, has keyboard
+  shortcuts for every tool, and needs a desktop-width screen.
 - **Tools directory**: about 400 external tools for the program in 25 categories, each with a
   cost badge (Free, Freemium, Trial, Paid, Student) and an Open Source flag, filterable by badge
   and searchable, with a thesis toolkit ordered by stage and an index of about 280 public GitHub
   repositories with their licence class and maintenance state.
 - **Exports**: download, preview, or share the plan of study, a GPA report, or a tuition plan as
   a PDF. The GPA report and the tuition plan also export as CSV or JSON.
+
+### Everywhere
+
 - **Weekly auto-sync**: a scheduled job re-crawls the source Drive and updates the index, so
   material doesn't go stale.
-- **Recently added**: what each sync picked up, grouped by course, with an RSS feed to follow.
-- **Open in Drive**: direct links into the shared Drive folders, from the home page, the footer,
-  the sitemap, each course year, and any folder being browsed, for when the index is not the
-  fastest way in.
-- **Drive folders page**: a standalone page at `/links` listing every semester folder with its
-  courses, built to be shared, with a share button and the time of the last sync.
-- **FAQ and about pages**: how the program is structured, and how syncing, search, and file
-  access work here.
-- **Community-sourced contributions**: anyone in the program can send exams, notes, slides, or
-  recordings through the contact page to be added to the index.
 - **Works offline**: the index is cached on first visit, so browsing and search keep working with
   no connection, no sign-in, and no tracking.
 - **Installable**: works as a standalone app on desktop and mobile through the site manifest.
 - **Light and dark themes**: follows the system setting, or toggle it with the `D` key.
+- **Community-sourced contributions**: anyone in the program can send exams, notes, slides, or
+  recordings through the contact page to be added to the index.
+- **FAQ and about pages**: how the program is structured, and how syncing, search, and file
+  access work here.
 
 ## Contributing
 
