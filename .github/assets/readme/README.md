@@ -1,7 +1,7 @@
 # README feature map
 
-The README uses `../mcce-feature-map.webp`, a static 1600 × 641 picture exported at 2x
-(3200 × 1282). It sits below the README header (icon, name, summary, links) and lists the site's
+The README uses `../mcce-feature-map.webp`, a static 1600 × 690 picture exported at 2x
+(3200 × 1380). It sits below the README header (icon, name, summary, links) and lists the site's
 features in the four groups of the README's Features section: Files, Program, Tools, and
 Everywhere. It follows the MCCE icon family: the cream dotted ground, ink outlines, Archivo Black
 and Space Grotesk, and one palette colour per group. It uses text rather than screenshots so it

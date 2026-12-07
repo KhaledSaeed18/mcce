@@ -29,9 +29,9 @@
   <a href="https://mcce.khaledsaeed.tech"
     ><img
       src=".github/assets/mcce-feature-map.webp"
-      alt="The site's features in four groups. Files: browse by course, search with filters, command palette, file previews, past exams, course pages, saved files, recently added, Drive folders. Program: plan of study, prerequisite roadmap, GPA calculator, tuition and fees, admissions guide, thesis guide, CCE undergraduate. Tools: PDF editor, 400 tools directory, thesis toolkit, open source index, PDF and CSV exports. Everywhere: weekly Drive sync, works offline, installable app, light and dark, student contributions, FAQ and about."
+      alt="The site's features in four groups. Files: browse by course, search with filters, command palette, file previews, past exams, course pages, all courses, saved files, recently added, Drive folders. Program: plan of study, prerequisite roadmap, GPA calculator, tuition and fees, admissions guide, thesis guide, CCE undergraduate, official links. Tools: PDF editor, 400 tools directory, thesis toolkit, open source index, student plans, PDF and CSV exports. Everywhere: weekly Drive sync, works offline, installable app, light and dark, student contributions, FAQ and about, contact, privacy and terms, sitemap."
       width="1600"
-      height="641"
+      height="690"
     ></a
   >
 </p>
@@ -85,6 +85,8 @@ course.
 - **Course pages**: one page per course with its description, objectives, topics, credits,
   prerequisites and corequisites, the other courses sat in the same semester, and every indexed
   file for it.
+- **All courses**: every course in the program on one page, grouped by year and semester, each
+  linking to its course page.
 - **Saved files**: keep a shortlist of files while browsing. It stays in the browser.
 - **Recently added**: what each sync picked up, grouped by course, with an RSS feed to follow.
 - **Open in Drive**: direct links into the shared Drive folders, from the home page, the footer,
@@ -117,6 +119,8 @@ course.
 - **CCE undergraduate programs**: a reference page for the department's two bachelor programs,
   Computer Engineering (CENG) and Communications Engineering (TENG), with both plans of study,
   the electives, and the one course where the two tracks differ.
+- **Official links**: the department's published plan of study (PDF) and its graduate program
+  page, one click from the menu.
 
 ### Tools
 
@@ -129,6 +133,9 @@ course.
   cost badge (Free, Freemium, Trial, Paid, Student) and an Open Source flag, filterable by badge
   and searchable, with a thesis toolkit ordered by stage and an index of about 280 public GitHub
   repositories with their licence class and maintenance state.
+- **Student plans**: five free plans for enrolled students (GitHub Student Developer Pack, Google
+  AI student plans, Zed, Perplexity Education Pro, and JetBrains Student Pack), each on its own
+  page with what it includes, how long it lasts, common questions, and where to apply.
 - **Exports**: download, preview, or share the plan of study, a GPA report, or a tuition plan as
   a PDF. The GPA report and the tuition plan also export as CSV or JSON.
 
@@ -144,6 +151,9 @@ course.
   recordings through the contact page to be added to the index.
 - **FAQ and about pages**: how the program is structured, and how syncing, search, and file
   access work here.
+- **Contact page**: send materials, report a bug, or ask a question.
+- **Privacy and terms**: privacy, cookies, analytics, terms, and takedowns on one page.
+- **Sitemap**: every page on the site, listed on one page.
 
 ## Contributing
 
