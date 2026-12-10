@@ -4,6 +4,7 @@ import {
   CompassIcon,
   ExternalLinkIcon,
   FolderTreeIcon,
+  GraduationCapIcon,
   ScaleIcon,
   ToolCaseIcon,
 } from "lucide-react";
@@ -110,12 +111,6 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
       },
       {
         description:
-          "How CENG695A and CENG695B run: eligibility, deliverables, the template chapters, topic selection, and the literature review.",
-        label: "Thesis guide",
-        to: THESIS_GUIDE_PATH,
-      },
-      {
-        description:
           "The CENG and TENG bachelor programs in the same department, with the full plan of study.",
         label: "CCE undergraduate programs",
         to: "/cce",
@@ -141,12 +136,6 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
         to: RESOURCES_PAGE_PATH,
       },
       {
-        description:
-          "The thesis stage by stage, from framing the topic to the defense.",
-        label: "Thesis resources",
-        to: THESIS_RESOURCES_PATH,
-      },
-      {
         description: "Free student plans with claim steps and renewal terms.",
         label: "Student plans",
         to: RESOURCES_STUDENT_PATH,
@@ -161,6 +150,26 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
     icon: ToolCaseIcon,
     label: "Resources",
     value: "resources",
+  },
+  {
+    color: "chart-2",
+    entries: [
+      {
+        description:
+          "How CENG695A and CENG695B run: eligibility, deliverables, the template chapters, topic selection, and the literature review.",
+        label: "Thesis guide",
+        to: THESIS_GUIDE_PATH,
+      },
+      {
+        description:
+          "The thesis stage by stage, from framing the topic to the defense.",
+        label: "Thesis resources",
+        to: THESIS_RESOURCES_PATH,
+      },
+    ],
+    icon: GraduationCapIcon,
+    label: "Thesis",
+    value: "thesis",
   },
   {
     color: "chart-5",
