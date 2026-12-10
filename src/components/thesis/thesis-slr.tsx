@@ -1,4 +1,5 @@
 import { ThesisSection } from "@/components/thesis/thesis-section";
+import { ThesisKitStageBacklink } from "@/components/thesis-kit/thesis-kit-stage-backlink";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { THESIS_GUIDE_SECTIONS, THESIS_SLR_PHASES } from "@/config/thesis";
 
@@ -32,6 +33,7 @@ export function ThesisSlr() {
           </li>
         ))}
       </ol>
+      <ThesisKitStageBacklink />
     </ThesisSection>
   );
 }

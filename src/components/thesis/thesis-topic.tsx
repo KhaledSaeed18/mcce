@@ -5,6 +5,7 @@ import { ThesisSection } from "@/components/thesis/thesis-section";
 import { ThesisTopicChecks } from "@/components/thesis/thesis-topic-checks";
 import { ThesisTopicDomains } from "@/components/thesis/thesis-topic-domains";
 import { ThesisTopicSteps } from "@/components/thesis/thesis-topic-steps";
+import { ThesisKitStageBacklink } from "@/components/thesis-kit/thesis-kit-stage-backlink";
 import { THESIS_GUIDE_SECTIONS } from "@/config/thesis";
 
 export function ThesisTopic() {
@@ -20,6 +21,7 @@ export function ThesisTopic() {
       <ThesisDatabaseSearch />
       <ThesisContributionTypes />
       <ThesisTopicChecks />
+      <ThesisKitStageBacklink />
     </ThesisSection>
   );
 }

@@ -502,5 +502,17 @@ export const THESIS_KIT_SCHEMA = {
   operatingSystem: "Windows",
 } as const;
 
+export const THESIS_KIT_LINK_LABEL = "Thesis kit";
+
+/** Shown on the guide and the resources page, which link here. */
+export const THESIS_KIT_CALLOUT = {
+  linkLabel: "See the thesis kit",
+  text: "agentic-thesis-kit is a set of Claude Code skills for this project. It checks topic ideas, finds and verifies sources, drafts chapters from checked sources, records experiments, and builds the report in LIU's Word template. The choices stay with you.",
+  title: "The thesis kit",
+} as const;
+
+export const THESIS_KIT_STAGE_BACKLINK =
+  "Skills for this stage in the thesis kit";
+
 export const THESIS_KIT_FOOTER_NOTE =
   "agentic-thesis-kit is a student project, part of MCCE Lab. It is not affiliated with or endorsed by Lebanese International University or any other university.";

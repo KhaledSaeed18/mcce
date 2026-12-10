@@ -12,6 +12,7 @@ import { ThesisParts } from "@/components/thesis/thesis-parts";
 import { ThesisSlr } from "@/components/thesis/thesis-slr";
 import { ThesisTemplateRules } from "@/components/thesis/thesis-template-rules";
 import { ThesisTopic } from "@/components/thesis/thesis-topic";
+import { ThesisKitCallout } from "@/components/thesis-kit/thesis-kit-callout";
 import { SITE_NAME, SITE_URL } from "@/config/site";
 import { THESIS_GUIDE_ORDER, THESIS_GUIDE_PATH } from "@/config/thesis";
 import { buildBreadcrumbSchema } from "@/lib/seo/schema";
@@ -37,6 +38,7 @@ function ThesisGuidePage() {
       <ThesisFirstMeeting />
       <SectionDividerDots />
       <ThesisTemplateRules />
+      <ThesisKitCallout />
       <ThesisGuideFooter />
 
       <JsonLd
