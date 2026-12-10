@@ -18,9 +18,10 @@ import type {
   ResourceFilterValues,
   ResourcesIndex,
 } from "@/lib/resources/types";
-import { RESOURCES_THESIS_URL, RESOURCES_URL } from "@/lib/seo/resources-head";
+
 import { buildThesisSchema } from "@/lib/seo/resources-schema";
 import { buildBreadcrumbSchema } from "@/lib/seo/schema";
+import { THESIS_GUIDE_URL, THESIS_RESOURCES_URL } from "@/lib/seo/thesis-head";
 
 interface ResourcesThesisPageProps {
   index: ResourcesIndex;
@@ -52,7 +53,7 @@ export function ResourcesThesisPage({
   );
 
   return (
-    <main className="mx-auto flex max-w-6xl flex-col gap-10 p-4 py-8 sm:p-6 sm:py-14">
+    <div className="flex flex-col gap-10">
       <ResourcesHero
         badge={THESIS_HERO.badge}
         description="CENG695A and CENG695B in order, from framing the topic to the defense. Each stage names its first picks, then the alternates."
@@ -92,16 +93,16 @@ export function ResourcesThesisPage({
             picks: section.tools.filter((tool) => tool.featured),
             stage: section.stage,
           })),
-          RESOURCES_THESIS_URL
+          THESIS_RESOURCES_URL
         )}
       />
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: SITE_NAME, url: SITE_URL },
-          { name: "Tools", url: RESOURCES_URL },
-          { name: "Thesis toolkit", url: RESOURCES_THESIS_URL },
+          { name: "Thesis", url: THESIS_GUIDE_URL },
+          { name: "Resources", url: THESIS_RESOURCES_URL },
         ])}
       />
-    </main>
+    </div>
   );
 }

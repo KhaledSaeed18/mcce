@@ -31,11 +31,10 @@ import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
   RESOURCES_STUDENT_PATH,
-  RESOURCES_THESIS_PATH,
 } from "@/config/resources/copy";
 import { PROGRAM_OFFICIAL_POS_URL, PROGRAM_OFFICIAL_URL } from "@/config/site";
 import { DRIVE_SOURCES } from "@/config/sources";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
+import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
 
 /** The command palette shows a shortlist; the search page is where everything is. */
 export const COMMAND_RESULT_LIMIT = 8;
@@ -52,13 +51,13 @@ export type NavRoute =
   | "/saved"
   | "/admissions"
   | "/thesis"
+  | "/thesis/resources"
   | "/tuition-fees"
   | "/plan-of-study"
   | "/gpa-calculator"
   | "/cce"
   | "/editor"
   | "/resources"
-  | "/resources/thesis"
   | "/resources/open-source"
   | "/resources/student"
   | "/about"
@@ -209,8 +208,8 @@ const RESOURCE_ENTRIES: NavEntry[] = [
   {
     description: "CENG695A and CENG695B in order, one tool at a time.",
     icon: GraduationCapIcon,
-    label: "Thesis toolkit",
-    to: RESOURCES_THESIS_PATH,
+    label: "Thesis resources",
+    to: THESIS_RESOURCES_PATH,
   },
   {
     description: "Free student plans, each with its claim steps.",

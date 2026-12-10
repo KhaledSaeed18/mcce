@@ -13,24 +13,12 @@ import { ThesisSlr } from "@/components/thesis/thesis-slr";
 import { ThesisTemplateRules } from "@/components/thesis/thesis-template-rules";
 import { ThesisTopic } from "@/components/thesis/thesis-topic";
 import { SITE_NAME, SITE_URL } from "@/config/site";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
-import { buildPageMeta } from "@/lib/seo/meta";
-import { formatPageTitle } from "@/lib/seo/page-title";
 import { buildBreadcrumbSchema } from "@/lib/seo/schema";
-
-const THESIS_GUIDE_URL = `${SITE_URL}${THESIS_GUIDE_PATH}`;
+import { buildThesisGuideHead, THESIS_GUIDE_URL } from "@/lib/seo/thesis-head";
 
 export const Route = createFileRoute("/thesis/")({
   component: ThesisGuidePage,
-  head: () => ({
-    links: [{ href: THESIS_GUIDE_URL, rel: "canonical" }],
-    meta: buildPageMeta({
-      description:
-        "The MCCE master thesis at LIU: CENG695A and CENG695B eligibility, deliverables and grading, template chapters, topic selection, and the literature review.",
-      title: formatPageTitle("Master Thesis Guide", SITE_NAME),
-      url: THESIS_GUIDE_URL,
-    }),
-  }),
+  head: buildThesisGuideHead,
 });
 
 function ThesisGuidePage() {

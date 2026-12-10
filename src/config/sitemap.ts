@@ -15,10 +15,9 @@ import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
   RESOURCES_STUDENT_PATH,
-  RESOURCES_THESIS_PATH,
 } from "@/config/resources/copy";
 import { DRIVE_SOURCES } from "@/config/sources";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
+import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
 
 export interface SitemapEntry {
   description: string;
@@ -144,8 +143,8 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
       {
         description:
           "The thesis stage by stage, from framing the topic to the defense.",
-        label: "Thesis toolkit",
-        to: RESOURCES_THESIS_PATH,
+        label: "Thesis resources",
+        to: THESIS_RESOURCES_PATH,
       },
       {
         description: "Free student plans with claim steps and renewal terms.",

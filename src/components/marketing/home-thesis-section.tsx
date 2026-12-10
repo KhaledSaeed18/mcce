@@ -3,8 +3,11 @@ import { ArrowRightIcon, GraduationCapIcon } from "lucide-react";
 import { m } from "motion/react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { RESOURCES_THESIS_PATH } from "@/config/resources/copy";
-import { THESIS_GUIDE_PATH, THESIS_PARTS } from "@/config/thesis";
+import {
+  THESIS_GUIDE_PATH,
+  THESIS_PARTS,
+  THESIS_RESOURCES_PATH,
+} from "@/config/thesis";
 import { useReveal } from "@/hooks/use-reveal";
 
 const LINK_CLASS =
@@ -40,8 +43,8 @@ export function HomeThesisSection() {
                     {part.code} {part.label}
                   </Link>
                 ))}
-                <Link className={LINK_CLASS} to={RESOURCES_THESIS_PATH}>
-                  Thesis toolkit
+                <Link className={LINK_CLASS} to={THESIS_RESOURCES_PATH}>
+                  Thesis resources
                 </Link>
               </div>
             </div>
