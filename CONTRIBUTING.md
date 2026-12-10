@@ -119,6 +119,7 @@ runs `ultracite fix` on staged JS/TS/JSON/CSS files automatically.
 | `pnpm knip`            | Detect unused files, exports, and dependencies                                                                                                                         |
 | `pnpm fullcheck`       | Run typecheck, knip, check, and test together                                                                                                                          |
 | `pnpm sync:drive`      | Crawl Google Drive and regenerate the index, sitemap, and feed                                                                                                         |
+| `pnpm sync:kit`        | Read the thesis kit's latest release, version, and skills into `src/data/thesis-kit.json`. Keeps the file on any failure                                               |
 | `pnpm build:resources` | Validate the resource catalog and regenerate its index and icons. Pass `--skip-links` or `--skip-icons` to stay offline, `--check` to compare with the committed index |
 | `pnpm readmes:drive`   | Dry-run the Drive README docs. Pass `apply` to overwrite them. Run `pnpm sync:drive` first                                                                             |
 | `pnpm organize:drive`  | Dry-run the Drive folder and file name normalisation. Pass `apply` to write, `rollback` to undo                                                                        |
