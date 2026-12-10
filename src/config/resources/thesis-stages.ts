@@ -145,3 +145,6 @@ export const THESIS_ROUTE_MAP: ThesisRouteMapRow[] = [
     weeks: "12 to 14",
   },
 ];
+
+export const THESIS_ROUTE_MAP_MEETINGS =
+  "Weekly supervisor meetings run through both terms.";

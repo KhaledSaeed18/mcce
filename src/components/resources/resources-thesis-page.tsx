@@ -6,6 +6,7 @@ import { ResourcesHero } from "@/components/resources/resources-hero";
 import { ThesisDefaultStack } from "@/components/resources/thesis-default-stack";
 import { ThesisGuideLink } from "@/components/resources/thesis-guide-link";
 import { ThesisRouteMap } from "@/components/resources/thesis-route-map";
+import { ThesisRouteMapNote } from "@/components/resources/thesis-route-map-note";
 import { ThesisStageJump } from "@/components/resources/thesis-stage-jump";
 import { ThesisStageSection } from "@/components/resources/thesis-stage-section";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -63,6 +64,7 @@ export function ResourcesThesisPage({
       >
         <ThesisGuideLink />
         <ThesisRouteMap />
+        <ThesisRouteMapNote />
         <ResourceFilters
           badgeCounts={badgeCounts}
           hasCriteria={hasCriteria}
