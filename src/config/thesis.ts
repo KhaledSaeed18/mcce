@@ -8,6 +8,7 @@ import type {
 
 export const THESIS_GUIDE_PATH = "/thesis";
 export const THESIS_RESOURCES_PATH = "/thesis/resources";
+export const THESIS_KIT_PATH = "/thesis/kit";
 
 export type ThesisSectionPath =
   | typeof THESIS_GUIDE_PATH

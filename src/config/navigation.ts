@@ -59,6 +59,7 @@ export type NavRoute =
   | "/admissions"
   | "/thesis"
   | "/thesis/resources"
+  | "/thesis/kit"
   | "/tuition-fees"
   | "/plan-of-study"
   | "/gpa-calculator"

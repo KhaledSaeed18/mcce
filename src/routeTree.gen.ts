@@ -36,6 +36,7 @@ import { Route as ResourcesOpenSourceRouteImport } from './routes/resources.open
 import { Route as ResourcesStudentRouteImport } from './routes/resources.student'
 import { Route as ResourcesThesisRouteImport } from './routes/resources.thesis'
 import { Route as ThesisIndexRouteImport } from './routes/thesis.index'
+import { Route as ThesisKitRouteImport } from './routes/thesis.kit'
 import { Route as ThesisResourcesRouteImport } from './routes/thesis.resources'
 import { Route as ResourcesStudentIndexRouteImport } from './routes/resources.student.index'
 import { Route as ResourcesStudentPerkIdRouteImport } from './routes/resources.student.$perkId'
@@ -175,6 +176,11 @@ const ThesisIndexRoute = ThesisIndexRouteImport.update({
   path: '/',
   getParentRoute: () => ThesisRoute,
 } as any)
+const ThesisKitRoute = ThesisKitRouteImport.update({
+  id: '/kit',
+  path: '/kit',
+  getParentRoute: () => ThesisRoute,
+} as any)
 const ThesisResourcesRoute = ThesisResourcesRouteImport.update({
   id: '/resources',
   path: '/resources',
@@ -216,6 +222,7 @@ export interface FileRoutesByFullPath {
   '/resources/open-source': typeof ResourcesOpenSourceRoute
   '/resources/student': typeof ResourcesStudentRouteWithChildren
   '/resources/thesis': typeof ResourcesThesisRoute
+  '/thesis/kit': typeof ThesisKitRoute
   '/thesis/resources': typeof ThesisResourcesRoute
   '/course/': typeof CourseIndexRoute
   '/resources/': typeof ResourcesIndexRoute
@@ -246,6 +253,7 @@ export interface FileRoutesByTo {
   '/resources/$category': typeof ResourcesCategoryRoute
   '/resources/open-source': typeof ResourcesOpenSourceRoute
   '/resources/thesis': typeof ResourcesThesisRoute
+  '/thesis/kit': typeof ThesisKitRoute
   '/thesis/resources': typeof ThesisResourcesRoute
   '/course': typeof CourseIndexRoute
   '/resources': typeof ResourcesIndexRoute
@@ -279,6 +287,7 @@ export interface FileRoutesById {
   '/resources/open-source': typeof ResourcesOpenSourceRoute
   '/resources/student': typeof ResourcesStudentRouteWithChildren
   '/resources/thesis': typeof ResourcesThesisRoute
+  '/thesis/kit': typeof ThesisKitRoute
   '/thesis/resources': typeof ThesisResourcesRoute
   '/course/': typeof CourseIndexRoute
   '/resources/': typeof ResourcesIndexRoute
@@ -313,6 +322,7 @@ export interface FileRouteTypes {
     | '/resources/open-source'
     | '/resources/student'
     | '/resources/thesis'
+    | '/thesis/kit'
     | '/thesis/resources'
     | '/course/'
     | '/resources/'
@@ -343,6 +353,7 @@ export interface FileRouteTypes {
     | '/resources/$category'
     | '/resources/open-source'
     | '/resources/thesis'
+    | '/thesis/kit'
     | '/thesis/resources'
     | '/course'
     | '/resources'
@@ -375,6 +386,7 @@ export interface FileRouteTypes {
     | '/resources/open-source'
     | '/resources/student'
     | '/resources/thesis'
+    | '/thesis/kit'
     | '/thesis/resources'
     | '/course/'
     | '/resources/'
@@ -603,6 +615,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThesisIndexRouteImport
       parentRoute: typeof ThesisRoute
     }
+    '/thesis/kit': {
+      id: '/thesis/kit'
+      path: '/kit'
+      fullPath: '/thesis/kit'
+      preLoaderRoute: typeof ThesisKitRouteImport
+      parentRoute: typeof ThesisRoute
+    }
     '/thesis/resources': {
       id: '/thesis/resources'
       path: '/resources'
@@ -628,11 +647,13 @@ declare module '@tanstack/react-router' {
 }
 
 interface ThesisRouteChildren {
+  ThesisKitRoute: typeof ThesisKitRoute
   ThesisResourcesRoute: typeof ThesisResourcesRoute
   ThesisIndexRoute: typeof ThesisIndexRoute
 }
 
 const ThesisRouteChildren: ThesisRouteChildren = {
+  ThesisKitRoute: ThesisKitRoute,
   ThesisResourcesRoute: ThesisResourcesRoute,
   ThesisIndexRoute: ThesisIndexRoute,
 }
