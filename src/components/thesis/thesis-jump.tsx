@@ -1,15 +1,21 @@
 import { Link } from "@tanstack/react-router";
-import { THESIS_GUIDE_ORDER, THESIS_GUIDE_PATH } from "@/config/thesis";
+import type { NavRoute } from "@/config/navigation";
 
-export function ThesisGuideJump() {
+interface ThesisJumpProps {
+  sections: readonly { id: string; label: string }[];
+  /** The page itself, so the links never resolve with a trailing slash. */
+  to: NavRoute;
+}
+
+export function ThesisJump({ sections, to }: ThesisJumpProps) {
   return (
     <nav aria-label="Jump to a section" className="flex flex-wrap gap-2">
-      {THESIS_GUIDE_ORDER.map((section) => (
+      {sections.map((section) => (
         <Link
           className="hover:bg-primary rounded border-2 px-2 py-1 text-xs font-medium transition"
           hash={section.id}
           key={section.id}
-          to={THESIS_GUIDE_PATH}
+          to={to}
         >
           {section.label}
         </Link>
