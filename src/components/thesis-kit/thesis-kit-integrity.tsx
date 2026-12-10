@@ -18,7 +18,7 @@ export function ThesisKitIntegrity() {
         <ShieldCheckIcon aria-hidden="true" className="size-8 shrink-0" />
         <div className="flex flex-col gap-1">
           <h3 className="font-head text-lg sm:text-xl">{LEAD.title}</h3>
-          <p className="max-w-3xl text-sm sm:text-base">{LEAD.detail}</p>
+          <p className="text-sm sm:text-base">{LEAD.detail}</p>
         </div>
       </div>
       <ThesisNamedGrid items={REST} />

@@ -6,7 +6,7 @@ interface ThesisKitStepTextProps {
 
 export function ThesisKitStepText({ text }: ThesisKitStepTextProps) {
   return (
-    <p className="text-muted-foreground max-w-3xl text-sm">
+    <p className="text-muted-foreground text-sm">
       <InlineCodeText text={text} />
     </p>
   );

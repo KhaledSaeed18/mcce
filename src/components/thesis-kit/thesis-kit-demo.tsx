@@ -16,8 +16,8 @@ export function ThesisKitDemo() {
       id={section.id}
       title={section.title}
     >
-      <p className="max-w-3xl text-sm">{THESIS_KIT_DEMO.description}</p>
-      <ul className="flex max-w-3xl list-disc flex-col gap-1 pl-5 text-sm">
+      <p className="text-sm">{THESIS_KIT_DEMO.description}</p>
+      <ul className="flex list-disc flex-col gap-1 pl-5 text-sm">
         {THESIS_KIT_DEMO.points.map((point) => (
           <li key={point}>{point}</li>
         ))}

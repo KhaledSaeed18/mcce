@@ -13,7 +13,7 @@ export function ThesisKitCallout() {
         </span>
         <div className="flex flex-col gap-2">
           <h2 className="font-head text-lg">{THESIS_KIT_CALLOUT.title}</h2>
-          <p className="max-w-3xl text-sm">{THESIS_KIT_CALLOUT.text}</p>
+          <p className="text-sm">{THESIS_KIT_CALLOUT.text}</p>
           <Link
             className="hover:text-primary inline-flex w-fit items-center gap-1.5 text-sm underline underline-offset-2"
             to={THESIS_KIT_PATH}
