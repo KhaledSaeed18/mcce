@@ -1,8 +1,10 @@
 import { useQuery } from "@tanstack/react-query";
 import { useNavigate } from "@tanstack/react-router";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import { useRecentNodes } from "@/components/providers/recent-nodes-provider";
 import { COMMAND_RESULT_LIMIT } from "@/config/navigation";
+import { useCommandPages } from "@/hooks/use-command-pages";
+import { useCommandPaletteHotkey } from "@/hooks/use-command-palette-hotkey";
 import { useSound } from "@/hooks/use-sound";
 import { clickSoftSound } from "@/lib/click-soft";
 import { resolveNodeIds } from "@/lib/drive/by-id";
@@ -31,16 +33,7 @@ export function useCommandPalette() {
     [playClick]
   );
 
-  useEffect(() => {
-    function handleKeyDown(event: KeyboardEvent) {
-      if ((event.metaKey || event.ctrlKey) && event.key === "k") {
-        event.preventDefault();
-        handleOpenChange(!open);
-      }
-    }
-    document.addEventListener("keydown", handleKeyDown);
-    return () => document.removeEventListener("keydown", handleKeyDown);
-  }, [open, handleOpenChange]);
+  useCommandPaletteHotkey(open, handleOpenChange);
 
   const results = useMemo(() => {
     if (!(driveIndex && query.trim())) {
@@ -59,10 +52,15 @@ export function useCommandPalette() {
     [driveIndex, query, recentIds]
   );
 
+  const close = useCallback(() => {
+    setOpen(false);
+    setQuery("");
+  }, []);
+  const { goToPage, pages } = useCommandPages(query, close);
+
   const goToNode = useCallback(
     (node: DriveNode) => {
-      setOpen(false);
-      setQuery("");
+      close();
       if (node.kind === "folder") {
         navigate({ params: { folderId: node.id }, to: "/browse/$folderId" });
       } else if (node.parentId) {
@@ -77,20 +75,21 @@ export function useCommandPalette() {
         window.open(node.webViewLink, "_blank", "noopener");
       }
     },
-    [navigate]
+    [close, navigate]
   );
 
   const goToFullSearch = useCallback(() => {
-    setOpen(false);
-    setQuery("");
+    close();
     navigate({ search: { q: query }, to: "/search" });
-  }, [query, navigate]);
+  }, [close, query, navigate]);
 
   return {
     goToFullSearch,
     goToNode,
+    goToPage,
     handleOpenChange,
     open,
+    pages,
     query,
     recent,
     results,

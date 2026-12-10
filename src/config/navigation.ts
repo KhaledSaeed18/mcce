@@ -41,6 +41,11 @@ import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
 /** The command palette shows a shortlist; the search page is where everything is. */
 export const COMMAND_RESULT_LIMIT = 8;
 
+export const COMMAND_PALETTE_LABEL = "Search pages, files, and folders";
+
+/** Pages sit above the file results, so they get a shorter list. */
+export const COMMAND_PAGE_LIMIT = 4;
+
 /** Bare "d", or Cmd/Ctrl+Shift+D, toggles light and dark. */
 export const THEME_HOTKEY_KEY = "d";
 
@@ -72,6 +77,8 @@ export type NavRoute =
 interface NavEntryBase {
   description: string;
   icon: LucideIcon;
+  /** Extra words the command palette matches, for terms the label and description leave out. */
+  keywords?: string[];
   label: string;
 }
 
@@ -224,12 +231,14 @@ export const THESIS_NAV_ENTRIES: (NavPageEntry & { to: ThesisSectionPath })[] =
       description:
         "CENG695A and CENG695B: rules, chapters, and finding a topic.",
       icon: BookOpenTextIcon,
+      keywords: ["eligibility", "grading", "supervisor", "template"],
       label: "Guide",
       to: THESIS_GUIDE_PATH,
     },
     {
       description: "The tools for each stage, from the topic to the defense.",
       icon: RouteIcon,
+      keywords: ["tools", "software", "screening", "citing"],
       label: "Resources",
       to: THESIS_RESOURCES_PATH,
     },
