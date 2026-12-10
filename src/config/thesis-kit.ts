@@ -373,8 +373,18 @@ export const THESIS_KIT_CHECKS_NOTE =
 export const THESIS_KIT_INTEGRITY: ThesisNamedItem[] = [
   {
     detail:
-      "The kit finds sources, checks claims, and keeps the format right. The choices and the judgement stay with you, and drafts mark the places only you can fill.",
+      "The kit is there to assist. It finds sources, checks claims, and keeps the format right, but it does not make decisions for you or finish the work for you. The choices and the judgement stay with you, and drafts mark the places only you can fill.",
     title: "The thesis is your work",
+  },
+  {
+    detail:
+      "Read every source the kit cites, every draft it writes, and every result it reports before you use them. Its checks help, but they do not replace your own reading or your supervisor's review.",
+    title: "Check everything yourself",
+  },
+  {
+    detail:
+      "The LIU pack follows the CCE 2025-2026 template and this site's thesis guide. Rules, deadlines, and the template can change from one year or semester to the next, so confirm them with your supervisor or the thesis coordinator.",
+    title: "Rules and templates change",
   },
   {
     detail:
@@ -493,7 +503,7 @@ export const THESIS_KIT_CONTRIBUTE_LINKS: ThesisKitLink[] = [
 export const THESIS_KIT_FAQ: ThesisKitQuestion[] = [
   {
     answer:
-      "No. It finds sources, checks claims, and keeps the format right. The choices and the judgement stay with you, and drafts mark the places only you can fill. Follow LIU's policy on AI use.",
+      "No. It assists: it finds sources, checks claims, and keeps the format right. It does not make decisions or finish the work for you. Check and validate everything it produces yourself, and follow LIU's policy on AI use.",
     question: "Does the kit write my thesis for me?",
   },
   {
@@ -518,7 +528,7 @@ export const THESIS_KIT_FAQ: ThesisKitQuestion[] = [
   },
   {
     answer:
-      "No. It is a student project, not affiliated with or endorsed by LIU. The LIU template in its pack belongs to the university.",
+      "No. It is a student project, not affiliated with or endorsed by LIU. The LIU template in its pack belongs to the university, and the rules and template can change between years, so confirm them with your supervisor or the thesis coordinator.",
     question: "Is it an official LIU tool?",
   },
 ];
