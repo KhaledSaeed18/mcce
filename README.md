@@ -116,7 +116,10 @@ course.
   registration conditions, what each part delivers and how Part A is graded, the eight chapters
   of the department template, a step-by-step method for finding a topic with prompts to copy, the
   systematic literature review, and the template's formatting rules. It opens the Thesis section,
-  next to the thesis resources: the tools for each stage, in order.
+  next to the thesis resources (the tools for each stage, in order) and the thesis kit.
+- **Thesis kit**: a page for [agentic-thesis-kit](https://github.com/mcce-lab/agentic-thesis-kit),
+  agent skills and a Claude Code plugin for the thesis. Its version, release, and skills are
+  synced daily from the kit's latest release into `src/data/thesis-kit.json`.
 - **CCE undergraduate programs**: a reference page for the department's two bachelor programs,
   Computer Engineering (CENG) and Communications Engineering (TENG), with both plans of study,
   the electives, and the one course where the two tracks differ.
