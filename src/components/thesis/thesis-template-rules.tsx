@@ -1,5 +1,6 @@
 import { ThesisNamedGrid } from "@/components/thesis/thesis-named-grid";
 import { ThesisSection } from "@/components/thesis/thesis-section";
+import { ThesisKitStageBacklink } from "@/components/thesis-kit/thesis-kit-stage-backlink";
 import {
   THESIS_GUIDE_SECTIONS,
   THESIS_TEMPLATE_RULES,
@@ -14,6 +15,7 @@ export function ThesisTemplateRules() {
       title="Working in the template"
     >
       <ThesisNamedGrid items={THESIS_TEMPLATE_RULES} />
+      <ThesisKitStageBacklink />
     </ThesisSection>
   );
 }

@@ -1,4 +1,5 @@
 import { ThesisSection } from "@/components/thesis/thesis-section";
+import { ThesisKitStageBacklink } from "@/components/thesis-kit/thesis-kit-stage-backlink";
 import { Badge } from "@/components/ui/badge";
 import {
   THESIS_CHAPTER_TERM_LABELS,
@@ -60,6 +61,7 @@ export function ThesisChapters() {
           </tbody>
         </table>
       </div>
+      <ThesisKitStageBacklink />
     </ThesisSection>
   );
 }

@@ -4,7 +4,6 @@ import {
   ABOUT_CENTER,
   ABOUT_NODE,
   ABOUT_NODE_WINDOW,
-  ABOUT_SPOKE_FADE,
   ABOUT_SPOKE_WIDTH,
   ABOUT_SPOKE_WINDOW,
   ABOUT_SPOKES,
@@ -17,30 +16,26 @@ interface AboutBrandSpokeProps {
 }
 
 /** One arm of the mark: the line reaches out from the hub, then its node lands
- * on the end of it. */
+ * on the end of it. The line grows by moving its end point, not by pathLength:
+ * pathLength draws with a dasharray that paints a stray cap at the far end
+ * while the length is still 0. Butt caps keep a zero-length line invisible. */
 export function AboutBrandSpoke({ index, progress }: AboutBrandSpokeProps) {
   const spoke = ABOUT_SPOKES[index];
   const reach = useStaggeredEntry(progress, index, ABOUT_SPOKE_WINDOW);
   const land = useStaggeredEntry(progress, index, ABOUT_NODE_WINDOW);
-
-  const drawsAt = ABOUT_SPOKE_WINDOW.start + index * ABOUT_SPOKE_WINDOW.stagger;
-  const lineOpacity = useTransform(
-    progress,
-    [drawsAt - ABOUT_SPOKE_FADE, drawsAt],
-    [0, 1]
-  );
+  const x2 = useTransform(reach, [0, 1], [ABOUT_CENTER, spoke.x]);
+  const y2 = useTransform(reach, [0, 1], [ABOUT_CENTER, spoke.y]);
 
   return (
     <g>
       <m.line
         stroke="var(--border)"
-        strokeLinecap="square"
+        strokeLinecap="butt"
         strokeWidth={ABOUT_SPOKE_WIDTH}
-        style={{ opacity: lineOpacity, pathLength: reach }}
         x1={ABOUT_CENTER}
-        x2={spoke.x}
+        x2={x2}
         y1={ABOUT_CENTER}
-        y2={spoke.y}
+        y2={y2}
       />
       <m.rect
         fill={`var(--${spoke.color})`}

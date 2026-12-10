@@ -29,7 +29,7 @@ export function ThesisStageSection({
           </h2>
           <Badge variant="outline">{THESIS_TERM_LABELS[stage.term]}</Badge>
         </div>
-        <p className="text-muted-foreground max-w-3xl text-sm">{stage.note}</p>
+        <p className="text-muted-foreground text-sm">{stage.note}</p>
       </div>
 
       <ResourceGrid tools={tools} />

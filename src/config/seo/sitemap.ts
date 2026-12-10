@@ -2,7 +2,11 @@ import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
 } from "@/config/resources/copy";
-import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
+import {
+  THESIS_GUIDE_PATH,
+  THESIS_KIT_PATH,
+  THESIS_RESOURCES_PATH,
+} from "@/config/thesis";
 /**
  * Stands in for a date on pages whose content is the Drive index itself. They
  * follow the newest indexed file instead of a date written here.
@@ -81,6 +85,12 @@ export const STATIC_PAGES: StaticPage[] = [
     changefreq: "monthly",
     lastmod: TRACKS_RESOURCES,
     path: THESIS_RESOURCES_PATH,
+    priority: "0.7",
+  },
+  {
+    changefreq: "weekly",
+    lastmod: "2026-12-11",
+    path: THESIS_KIT_PATH,
     priority: "0.7",
   },
   {

@@ -9,6 +9,7 @@ import { ThesisRouteMap } from "@/components/resources/thesis-route-map";
 import { ThesisStageJump } from "@/components/resources/thesis-stage-jump";
 import { ThesisStageSection } from "@/components/resources/thesis-stage-section";
 import { JsonLd } from "@/components/seo/json-ld";
+import { ThesisKitCallout } from "@/components/thesis-kit/thesis-kit-callout";
 import { THESIS_HERO } from "@/config/resources/copy";
 import { THESIS_STAGES } from "@/config/resources/thesis-stages";
 import { SITE_NAME, SITE_URL } from "@/config/site";
@@ -86,6 +87,7 @@ export function ResourcesThesisPage({
 
       <SectionDividerDots />
       <ThesisDefaultStack toolsById={toolsById} />
+      <ThesisKitCallout />
 
       <JsonLd
         data={buildThesisSchema(

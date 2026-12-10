@@ -1,0 +1,91 @@
+{
+  "license": "Apache-2.0",
+  "pluginName": "thesis",
+  "release": {
+    "name": "v0.5.1: Accessible tables and report fixes",
+    "publishedAt": "2026-12-07T13:49:13Z",
+    "tag": "v0.5.1",
+    "url": "https://github.com/mcce-lab/agentic-thesis-kit/releases/tag/v0.5.1"
+  },
+  "skills": [
+    {
+      "description": "Start a thesis workspace in the current folder with agentic-thesis-kit. Use when a student says they want to start their thesis, set up the kit, or begin a new thesis folder. Asks where the students are and which program pack to use, checks the machine (Word, Python, packages), then creates the workspace (thesis.yaml, the brief, folders, a read-only copy of the university's Word template and a working report). Never overwrites anything.",
+      "givesYou": "a private thesis workspace: settings, folders, a read-only copy of the university's template and a working report",
+      "name": "start",
+      "startsFrom": "an empty folder"
+    },
+    {
+      "description": "Find and check thesis topic candidates, in a workspace made by agentic-thesis-kit. Use when students have no topic yet, want topic ideas from a program course or an interest, want their own ideas checked, or prepare their first supervisor meeting. Drafts three to five candidates, checks each against recent papers (through the literature engine) and the program's topic checks, ranks them, writes one-page summaries of the shortlist, and records the students' choice. Never calls a topic novel and never chooses for the students.",
+      "givesYou": "three to five topic candidates, each checked against recent papers and the program's topic checks, with one-page summaries for the first supervisor meeting",
+      "name": "ideate",
+      "startsFrom": "a course or an interest"
+    },
+    {
+      "description": "Write a thesis proposal from a chosen topic, in a workspace made by agentic-thesis-kit. Use when the students have chosen a topic (with the ideate skill, or their own idea) and need a proposal for their supervisor, want research questions for it, or bring in a proposal they already wrote to have its sources and claims checked. Includes the topic's first sources (checked, in the bib, with notes), agrees two to four research questions, and writes drafts/proposal.md in the program's sections, checked like a chapter. Ends ready for the literature skill.",
+      "givesYou": "the proposal in the program's sections, with research questions and its first checked sources",
+      "name": "proposal",
+      "startsFrom": "a chosen topic"
+    },
+    {
+      "description": "Find, check, file and read a thesis's sources, in a workspace made by agentic-thesis-kit. Use when a student wants to find papers on a topic, review the literature, add a source or a DOI, bring in a folder of PDFs or a BibTeX or Zotero export, download open-access copies, take notes from papers, or find the gaps in the field. Every source is checked against its registered record before it gets a bib entry; only legal open-access copies are downloaded. Ends with filed papers, a catalogue, notes with exact numbers and pages, a gap list and a survey report.",
+      "givesYou": "searched, screened and catalogued papers, legal open-access copies, notes with exact numbers and pages, the gaps in the field and a survey report",
+      "name": "literature",
+      "startsFrom": "a topic"
+    },
+    {
+      "description": "Check a thesis's sources and claims, in a workspace made by agentic-thesis-kit. Use before a draft is handed in or placed in the report, when a student asks whether their references are right, whether a source really exists or says what the text claims, whether a paper was retracted, or how well their sources cover the field. Checks each bib entry against its registered record, every number in the drafts against the cited sources, the notes and the gap list, and the coverage of the field. Reports only; changes nothing without the students' agreement.",
+      "givesYou": "a check that every source is real and correctly cited, that it was not retracted, and that every number in the text matches its source",
+      "name": "audit",
+      "startsFrom": "a set of sources and drafts"
+    },
+    {
+      "description": "Write or revise a thesis chapter or section from the students' sources, in a thesis workspace made by agentic-thesis-kit. Use for drafting, revising, editing how the text reads, checking claims against sources, or checking a draft for copied wording. Every section goes through five steps - read the rules, draft from sources, verify, edit for reading, overlap check - and ends as a Markdown draft in drafts/ that the report skill can place in Word.",
+      "givesYou": "chapter drafts that are sourced, verified, edited for reading and checked for copied wording",
+      "name": "write",
+      "startsFrom": "an outline and the notes"
+    },
+    {
+      "description": "Plan, run, record and report a thesis's experiments, in a workspace made by agentic-thesis-kit. Use when students design their experiments, register a dataset, run or bring in a training or evaluation run, want a results table, or write results into Chapter 7 (\"run the baseline\", \"I trained it on Colab\", \"make the results table\", \"is this number right\"). Writes the plan before the runs, records every run (failed ones too) with its code commit, data hashes and environment, and checks that every result in the drafts matches its run. Never writes a result the students did not get.",
+      "givesYou": "a plan written before the runs, a register of datasets with their licences and hashes, every run recorded (failed ones too), results tables made from the runs, and a check that every result in the text matches its run",
+      "name": "experiments",
+      "startsFrom": "the research questions, the data and the students' code"
+    },
+    {
+      "description": "Make, bring in and check a thesis's figures, in a workspace made by agentic-thesis-kit. Use when students need a plot of their results, a diagram of their design (Chapter 6), a figure redrawn from a paper, a photo or screenshot in the report, or ask why a figure looks wrong (\"plot the F1 scores\", \"add our architecture diagram\", \"the text in the figure is too small\"). Writes each made figure as a script with a record of its inputs, uses a style from the university's template, and checks for stale, blurry, unrecorded, unused or uncredited figures. Never cuts a figure out of a paper.",
+      "givesYou": "plots made by scripts in the template's font and size, diagrams scripted or drawn, each with a record of what it was made from, and a check for stale, blurry, uncredited or unused figures",
+      "name": "figures",
+      "startsFrom": "the recorded runs, a design, the students' own drawings"
+    },
+    {
+      "description": "Build and check the thesis report in the university's Word template, in a workspace made by agentic-thesis-kit (Windows with desktop Word). Use to place a chapter draft into the report, audit the report against the template, check every cross-reference and citation, add a citation, rebuild the reference list, export PDF pages to look at, or save a snapshot. Works only through Word itself; never edits a .docx file directly and never changes the template.",
+      "givesYou": "the report in the university's Word template: styles, captions, cross-references and the reference list done by Word, then audited, with PDF pages to look at and dated snapshots",
+      "name": "report",
+      "startsFrom": "finished drafts"
+    },
+    {
+      "description": "Keep what the supervisor says and sends, in a workspace made by agentic-thesis-kit. Use after a meeting, an email, a message, a voice note or a report returned with comments (\"the supervisor said ...\", \"here are my meeting notes\", \"he sent the chapter back\"), and before one (\"prepare for the meeting\", \"what do we send\"). Writes one dated record per exchange, turns decisions into rules the other skills follow (each with its scope, check and source), keeps the questions and the actions, and drafts what to send. Never sends anything and never adds a rule the students did not agree to.",
+      "givesYou": "one record per exchange, the open questions and actions, and feedback turned into rules the other skills follow; before a meeting, what to send and a draft message for the students to send",
+      "name": "supervisor",
+      "startsFrom": "meetings, emails, messages, a report returned with comments"
+    },
+    {
+      "description": "Write the week's progress summary from what the workspace logged, in a workspace made by agentic-thesis-kit. Use when students ask \"what did we do this week\", need a weekly progress report for their supervisor or their grade, or want an agenda for the next meeting. Every item points to its evidence (a log line, a commit, a file); nothing is estimated or invented.",
+      "givesYou": "the week's progress summary, every item with its evidence, which doubles as the next meeting's agenda",
+      "name": "progress",
+      "startsFrom": "what the workspace logged"
+    },
+    {
+      "description": "Say where a thesis workspace stands and what to do next. Use when a student asks \"where am I\", \"what's next\", \"what's left for Part A\", or opens their thesis folder after a break. Reads thesis.yaml, the pack's deliverables, the drafts, the logs, the supervisor's rules and the report's last check, and checks that the template is unchanged. Changes nothing unless the student agrees.",
+      "givesYou": "where the thesis stands, what is left for the current part, and what to do next",
+      "name": "status",
+      "startsFrom": "the workspace"
+    },
+    {
+      "description": "Check that this computer can run the thesis kit (Windows, Python, the Python packages, desktop Microsoft Word, Git) and fix what is missing. Use when a kit command fails with an import or Word error, when a student sets up a new computer, or when asked whether everything is installed. Installs packages only after the student agrees.",
+      "givesYou": "a check of Windows, Python, the Python packages, Word and Git, with the fixes",
+      "name": "doctor",
+      "startsFrom": "the computer"
+    }
+  ],
+  "version": "0.5.1"
+}

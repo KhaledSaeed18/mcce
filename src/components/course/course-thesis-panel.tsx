@@ -1,12 +1,14 @@
 import { Link } from "@tanstack/react-router";
-import { BookOpenTextIcon, RouteIcon } from "lucide-react";
+import { BookOpenTextIcon, RouteIcon, SquareTerminalIcon } from "lucide-react";
 import { ThesisPartCard } from "@/components/thesis/thesis-part-card";
 import { Button } from "@/components/ui/button";
 import {
   THESIS_GUIDE_PATH,
+  THESIS_KIT_PATH,
   THESIS_PARTS,
   THESIS_RESOURCES_PATH,
 } from "@/config/thesis";
+import { THESIS_KIT_LINK_LABEL } from "@/config/thesis-kit";
 
 interface CourseThesisPanelProps {
   code: string;
@@ -29,6 +31,14 @@ export function CourseThesisPanel({ code }: CourseThesisPanelProps) {
         <Button nativeButton={false} render={<Link to={THESIS_GUIDE_PATH} />}>
           <BookOpenTextIcon data-icon="inline-start" />
           Thesis guide
+        </Button>
+        <Button
+          nativeButton={false}
+          render={<Link to={THESIS_KIT_PATH} />}
+          variant="outline"
+        >
+          <SquareTerminalIcon data-icon="inline-start" />
+          {THESIS_KIT_LINK_LABEL}
         </Button>
         <Button
           nativeButton={false}

@@ -5,14 +5,16 @@ import { ThesisChapters } from "@/components/thesis/thesis-chapters";
 import { ThesisFacts } from "@/components/thesis/thesis-facts";
 import { ThesisFirstMeeting } from "@/components/thesis/thesis-first-meeting";
 import { ThesisGuideFooter } from "@/components/thesis/thesis-guide-footer";
-import { ThesisGuideJump } from "@/components/thesis/thesis-guide-jump";
 import { ThesisHero } from "@/components/thesis/thesis-hero";
+import { ThesisJump } from "@/components/thesis/thesis-jump";
 import { ThesisNonTechnical } from "@/components/thesis/thesis-non-technical";
 import { ThesisParts } from "@/components/thesis/thesis-parts";
 import { ThesisSlr } from "@/components/thesis/thesis-slr";
 import { ThesisTemplateRules } from "@/components/thesis/thesis-template-rules";
 import { ThesisTopic } from "@/components/thesis/thesis-topic";
+import { ThesisKitCallout } from "@/components/thesis-kit/thesis-kit-callout";
 import { SITE_NAME, SITE_URL } from "@/config/site";
+import { THESIS_GUIDE_ORDER, THESIS_GUIDE_PATH } from "@/config/thesis";
 import { buildBreadcrumbSchema } from "@/lib/seo/schema";
 import { buildThesisGuideHead, THESIS_GUIDE_URL } from "@/lib/seo/thesis-head";
 
@@ -25,7 +27,7 @@ function ThesisGuidePage() {
   return (
     <div className="flex flex-col gap-10">
       <ThesisHero />
-      <ThesisGuideJump />
+      <ThesisJump sections={THESIS_GUIDE_ORDER} to={THESIS_GUIDE_PATH} />
       <ThesisFacts />
       <ThesisParts />
       <ThesisChapters />
@@ -36,6 +38,7 @@ function ThesisGuidePage() {
       <ThesisFirstMeeting />
       <SectionDividerDots />
       <ThesisTemplateRules />
+      <ThesisKitCallout />
       <ThesisGuideFooter />
 
       <JsonLd

@@ -197,6 +197,7 @@ describe("buildSitemapXml", () => {
     "/resources",
     "/thesis",
     "/thesis/resources",
+    "/thesis/kit",
     "/resources/open-source",
     "/resources/dsp",
   ])("lists %s", (path) => {

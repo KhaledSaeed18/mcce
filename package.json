@@ -17,6 +17,7 @@
     "preview": "vite build && wrangler dev",
     "readmes:drive": "tsx scripts/write-readmes/index.ts",
     "sync:drive": "tsx scripts/sync-drive/index.ts",
+    "sync:kit": "tsx scripts/sync-thesis-kit/index.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

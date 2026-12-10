@@ -1,7 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRightIcon } from "lucide-react";
 import { PageHero } from "@/components/marketing/page-hero";
-import { THESIS_PARTS, THESIS_RESOURCES_PATH } from "@/config/thesis";
+import {
+  THESIS_KIT_PATH,
+  THESIS_PARTS,
+  THESIS_RESOURCES_PATH,
+} from "@/config/thesis";
+import { THESIS_KIT_LINK_LABEL } from "@/config/thesis-kit";
 
 const HERO_LINK_CLASS =
   "inline-flex items-center gap-1.5 underline underline-offset-2 hover:text-primary";
@@ -26,6 +31,10 @@ export function ThesisHero() {
             <ArrowRightIcon className="size-3.5" />
           </Link>
         ))}
+        <Link className={HERO_LINK_CLASS} to={THESIS_KIT_PATH}>
+          {THESIS_KIT_LINK_LABEL}
+          <ArrowRightIcon className="size-3.5" />
+        </Link>
         <Link className={HERO_LINK_CLASS} to={THESIS_RESOURCES_PATH}>
           Thesis resources
           <ArrowRightIcon className="size-3.5" />
