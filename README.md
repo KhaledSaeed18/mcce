@@ -115,7 +115,8 @@ course.
 - **Thesis guide**: how the two-part master thesis (CENG695A and CENG695B) runs, with the
   registration conditions, what each part delivers and how Part A is graded, the eight chapters
   of the department template, a step-by-step method for finding a topic with prompts to copy, the
-  systematic literature review, and the template's formatting rules.
+  systematic literature review, and the template's formatting rules. It opens the Thesis section,
+  next to the thesis resources: the tools for each stage, in order.
 - **CCE undergraduate programs**: a reference page for the department's two bachelor programs,
   Computer Engineering (CENG) and Communications Engineering (TENG), with both plans of study,
   the electives, and the one course where the two tracks differ.
@@ -131,8 +132,8 @@ course.
   shortcuts for every tool, and needs a desktop-width screen.
 - **Tools directory**: about 400 external tools for the program in 25 categories, each with a
   cost badge (Free, Freemium, Trial, Paid, Student) and an Open Source flag, filterable by badge
-  and searchable, with a thesis toolkit ordered by stage and an index of about 280 public GitHub
-  repositories with their licence class and maintenance state.
+  and searchable, with an index of about 280 public GitHub repositories with their licence class
+  and maintenance state.
 - **Student plans**: five free plans for enrolled students (GitHub Student Developer Pack, Google
   AI student plans, Zed, Perplexity Education Pro, and JetBrains Student Pack), each on its own
   page with what it includes, how long it lasts, common questions, and where to apply.
