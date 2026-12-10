@@ -34,7 +34,7 @@ export function ThesisKitHero({ kit }: ThesisKitHeroProps) {
       <div className="flex flex-wrap gap-3 pt-1">
         <Button
           nativeButton={false}
-          render={<a href={`#${THESIS_KIT_SECTIONS.install.id}`} />}
+          render={<a href={`#${THESIS_KIT_SECTIONS.setup.id}`} />}
           size="lg"
         >
           {THESIS_KIT_HERO.installLabel}

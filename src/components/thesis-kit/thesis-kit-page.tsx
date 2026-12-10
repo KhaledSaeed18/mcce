@@ -10,6 +10,7 @@ import { ThesisKitInstall } from "@/components/thesis-kit/thesis-kit-install";
 import { ThesisKitIntegrity } from "@/components/thesis-kit/thesis-kit-integrity";
 import { ThesisKitJsonLd } from "@/components/thesis-kit/thesis-kit-json-ld";
 import { ThesisKitPacks } from "@/components/thesis-kit/thesis-kit-packs";
+import { ThesisKitSetup } from "@/components/thesis-kit/thesis-kit-setup";
 import { ThesisKitSkillList } from "@/components/thesis-kit/thesis-kit-skill-list";
 import { ThesisKitStageMap } from "@/components/thesis-kit/thesis-kit-stage-map";
 import { ThesisKitStartPoints } from "@/components/thesis-kit/thesis-kit-start-points";
@@ -35,6 +36,7 @@ export function ThesisKitPage({ kit }: ThesisKitPageProps) {
       <ThesisJump sections={THESIS_KIT_ORDER} to={THESIS_KIT_PATH} />
       <ThesisKitStartPoints kit={kit} />
       <ThesisKitStageMap kit={kit} />
+      <ThesisKitSetup />
       <ThesisKitInstall kit={kit} />
       <SectionDividerDots />
       <ThesisKitSkillList kit={kit} />

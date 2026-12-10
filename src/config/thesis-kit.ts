@@ -49,7 +49,7 @@ export const THESIS_KIT_SECTIONS = {
   faq: { description: "", id: "faq", label: "FAQ", title: "Questions" },
   install: {
     description:
-      "Install the plugin once, then keep the thesis in a folder of its own.",
+      "The same steps by hand: install the plugin once, then keep the thesis in a folder of its own.",
     id: "install",
     label: "Install",
     title: "Install and first session",
@@ -80,6 +80,13 @@ export const THESIS_KIT_SECTIONS = {
     label: "Privacy",
     title: "Privacy",
   },
+  setup: {
+    description:
+      "Open Claude Code in an empty folder and paste this. The agent checks the computer, installs the kit, and starts the thesis, and asks before it installs anything.",
+    id: "setup",
+    label: "Setup prompt",
+    title: "Set up with one prompt",
+  },
   skills: {
     description:
       'Each skill is one command, or a plain request such as "find papers on my topic".',
@@ -106,6 +113,7 @@ export const THESIS_KIT_SECTIONS = {
 export const THESIS_KIT_ORDER = [
   THESIS_KIT_SECTIONS.start,
   THESIS_KIT_SECTIONS.stages,
+  THESIS_KIT_SECTIONS.setup,
   THESIS_KIT_SECTIONS.install,
   THESIS_KIT_SECTIONS.skills,
   THESIS_KIT_SECTIONS.checks,
@@ -225,6 +233,35 @@ export const THESIS_KIT_ANYTIME_NOTE =
   "At any point, where the thesis stands and whether the computer is ready:";
 
 export const THESIS_KIT_GUIDE_LINK_PREFIX = "In the guide:";
+
+/** Steps and commands from the kit's README and its doctor skill. */
+export const THESIS_KIT_SETUP_PROMPT: ThesisKitCommand = {
+  copyLabel: "Copy the setup prompt",
+  label: "Claude Code",
+  lines: [
+    `I want to start my master thesis with agentic-thesis-kit (${THESIS_KIT_REPO_URL}). This empty folder will hold my thesis workspace. Set it up with me step by step. Ask me before you install, download, or change anything, and do not clone the kit's repository into this folder.`,
+    "",
+    "1. Check this computer and tell me what you find:",
+    "   - Windows",
+    "   - desktop Microsoft Word (Microsoft 365, or Office 2016 or later), not Word for the web",
+    "   - Python 3.11 or later, with the py launcher (py --version)",
+    "   - Git for Windows (recommended, not required)",
+    "   For anything missing, tell me where to get it, wait until I have installed it, then check again.",
+    "",
+    "2. When Windows, Word, and Python are ready, install the kit as a Claude Code plugin:",
+    `   claude plugin marketplace add ${THESIS_KIT_REPO}`,
+    "   claude plugin install thesis@agentic-thesis-kit",
+    "",
+    '3. Explain in a few lines how I work with the kit: each skill is one command, /thesis:<skill>, or a plain request such as "find papers on my topic". /thesis:doctor checks the computer and installs the Python packages it needs after asking, and /thesis:status says where the thesis stands.',
+    "",
+    "4. Run /thesis:start to set up the workspace. If the thesis skills are not available in this session yet, tell me to restart Claude Code in this folder and type /thesis:start.",
+    "",
+    "For the whole thesis: the decisions are mine. Do not choose for me, show me what you could not check, and remind me to confirm the university's rules and template with my supervisor, since they can change between years.",
+  ],
+};
+
+export const THESIS_KIT_SETUP_NOTE =
+  "You stay in charge: read what the agent reports at each step and answer its questions. If a `/thesis` command is not found after the install, restart Claude Code in the same folder and type `/thesis:start`.";
 
 export const THESIS_KIT_INSTALL_PLUGIN: ThesisKitCommand = {
   copyLabel: "Copy the install command for Claude Code",
