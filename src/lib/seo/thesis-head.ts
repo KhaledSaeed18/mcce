@@ -4,7 +4,7 @@ import {
   THESIS_KIT_PATH,
   THESIS_RESOURCES_PATH,
 } from "@/config/thesis";
-import { THESIS_KIT_HEAD } from "@/config/thesis-kit";
+import { THESIS_KIT_HEAD, THESIS_KIT_OG_IMAGE_PATH } from "@/config/thesis-kit";
 import { buildPageMeta } from "@/lib/seo/meta";
 import { formatPageTitle } from "@/lib/seo/page-title";
 
@@ -42,6 +42,10 @@ export function buildThesisKitHead() {
     links: [{ href: THESIS_KIT_URL, rel: "canonical" }],
     meta: buildPageMeta({
       description: THESIS_KIT_HEAD.description,
+      image: {
+        alt: THESIS_KIT_HEAD.imageAlt,
+        url: `${SITE_URL}${THESIS_KIT_OG_IMAGE_PATH}`,
+      },
       title: formatPageTitle(THESIS_KIT_HEAD.title, SITE_NAME),
       url: THESIS_KIT_URL,
     }),
