@@ -106,4 +106,20 @@ export const AI_ASSISTANTS: Resource[] = [
     url: "https://copilot.microsoft.com",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
+  {
+    access: "free",
+    brandIcon: "Ollama",
+    category: "ai-assistants",
+    description:
+      "Runs open-weight language models on your own machine, so drafts and data never leave it.",
+    id: "ollama",
+    isOpenSource: true,
+    name: "Ollama",
+    note: "Larger models need a recent GPU or plenty of memory.",
+    platform: ["desktop", "cli"],
+    tags: ["llm", "local", "privacy"],
+    thesisStages: ["experiment", "write"],
+    url: "https://ollama.com",
+    verifiedOn: CATALOG_VERIFIED_ON,
+  },
 ];

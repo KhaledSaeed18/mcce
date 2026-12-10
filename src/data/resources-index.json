@@ -1,43 +1,43 @@
 {
   "meta": {
     "countsByBadge": {
-      "freemium": 76,
-      "free": 309,
-      "open-source": 233,
-      "paid": 10,
+      "freemium": 78,
+      "free": 318,
+      "open-source": 239,
+      "paid": 11,
       "trial": 2
     },
     "countsByCategory": {
-      "ai-assistants": 6,
+      "ai-assistants": 7,
       "file-utilities": 13,
       "diagramming": 11,
-      "presentations": 18,
+      "presentations": 19,
       "productivity": 16,
-      "dev": 13,
+      "dev": 14,
       "learning": 9,
       "math": 17,
-      "data-analysis": 16,
+      "data-analysis": 17,
       "dsp": 15,
       "wireless": 19,
       "satellite": 16,
       "networking": 18,
       "multimedia": 6,
-      "ml": 27,
+      "ml": 28,
       "data-mining": 12,
       "vision": 17,
       "security": 33,
       "embedded": 24,
-      "literature": 31,
-      "references": 8,
+      "literature": 35,
+      "references": 9,
       "writing": 24,
       "review": 11,
-      "thesis-archives": 6,
-      "integrity-archiving": 11
+      "thesis-archives": 7,
+      "integrity-archiving": 12
     },
     "countsByDomain": {
       "writing": 17,
       "templates": 6,
-      "references": 8,
+      "references": 9,
       "review": 11,
       "scholarly-apis": 6,
       "reading": 4,
@@ -60,21 +60,21 @@
     },
     "countsByStage": {
       "screen": 20,
-      "defend": 20,
-      "search": 14,
-      "analyse": 15,
-      "experiment": 27,
-      "frame": 9,
+      "defend": 23,
+      "search": 18,
+      "experiment": 34,
+      "write": 23,
+      "analyse": 18,
+      "frame": 10,
       "retrieve": 3,
-      "map": 5,
-      "cite": 7,
-      "write": 22,
-      "prior-theses": 6,
-      "integrity": 10
+      "map": 6,
+      "cite": 8,
+      "prior-theses": 7,
+      "integrity": 11
     },
-    "generatedAt": "2026-12-10T23:41:11.687Z",
-    "repoCount": 282,
-    "toolCount": 397
+    "generatedAt": "2026-12-10T23:41:32.373Z",
+    "repoCount": 283,
+    "toolCount": 409
   },
   "repos": [
     {
@@ -688,6 +688,28 @@
       },
       "linkStatus": "ok",
       "url": "https://github.com/citation-js/citation-js"
+    },
+    {
+      "description": "Fills DOIs and fixes item metadata.",
+      "domain": "references",
+      "id": "northword-zotero-format-metadata",
+      "languages": [
+        "TypeScript"
+      ],
+      "license": "AGPL-3.0",
+      "maintenance": "active",
+      "name": "zotero-format-metadata",
+      "owner": "northword",
+      "resourceId": "linter-for-zotero",
+      "reuseClass": "copyleft",
+      "verifiedOn": "2026-09-20",
+      "haystack": "northword/zotero-format-metadata zotero-format-metadata typescript references agpl-3.0 fills dois and fixes item metadata.",
+      "icon": {
+        "kind": "monogram",
+        "text": "NO"
+      },
+      "linkStatus": "unchecked",
+      "url": "https://github.com/northword/zotero-format-metadata"
     },
     {
       "description": "The CSL style repository.",
@@ -6585,6 +6607,10 @@
         "flowchart",
         "network"
       ],
+      "thesisStages": [
+        "analyse",
+        "defend"
+      ],
       "url": "https://app.diagrams.net",
       "verifiedOn": "2026-09-20",
       "haystack": "diagrams.net draw.io diagramming flowchart network diagramming full stencil sets for network and architecture diagrams.",
@@ -7111,6 +7137,9 @@
         "models",
         "dataset"
       ],
+      "thesisStages": [
+        "experiment"
+      ],
       "url": "https://huggingface.co",
       "verifiedOn": "2026-09-20",
       "haystack": "hugging face models dataset ml pretrained models, datasets, and spaces for demos.",
@@ -7496,6 +7525,35 @@
         "light": "/resources/icons/mermaid-live.svg"
       },
       "linkStatus": "ok"
+    },
+    {
+      "access": "freemium",
+      "brandIcon": "Microsoft PowerPoint",
+      "category": "presentations",
+      "description": "The standard slide editor for the Part A and Part B presentations to the committee.",
+      "featured": true,
+      "id": "microsoft-powerpoint",
+      "isOpenSource": false,
+      "name": "Microsoft PowerPoint",
+      "note": "PowerPoint for the web is free with a school account; the desktop app comes with Microsoft 365.",
+      "platform": [
+        "desktop",
+        "web"
+      ],
+      "tags": [
+        "slides"
+      ],
+      "thesisStages": [
+        "defend"
+      ],
+      "url": "https://www.microsoft.com/en-us/microsoft-365/powerpoint",
+      "verifiedOn": "2026-09-20",
+      "haystack": "microsoft powerpoint slides presentations the standard slide editor for the part a and part b presentations to the committee.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/microsoft-powerpoint.svg"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "freemium",
@@ -8702,6 +8760,7 @@
       "id": "unpaywall",
       "isOpenSource": true,
       "name": "Unpaywall",
+      "note": "Also a browser extension that shows the open copy while you read a paywalled page.",
       "platform": [
         "web"
       ],
@@ -9793,6 +9852,9 @@
         "emulator",
         "containers"
       ],
+      "thesisStages": [
+        "experiment"
+      ],
       "url": "https://containerlab.dev",
       "verifiedOn": "2026-09-20",
       "haystack": "containerlab emulator containers networking declarative container topologies with real routing images.",
@@ -9890,6 +9952,7 @@
       "id": "core",
       "isOpenSource": false,
       "name": "CORE",
+      "note": "The CORE Discovery browser extension finds open copies as you browse.",
       "platform": [
         "web"
       ],
@@ -10235,6 +10298,35 @@
       "url": "https://network.bepress.com",
       "verifiedOn": "2026-09-20",
       "haystack": "digital commons network open access repositories thesis-archives institutional repository content across universities.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "freemium",
+      "category": "literature",
+      "description": "Publication and citation search with free personal use and exports of up to 500 records.",
+      "id": "dimensions",
+      "isOpenSource": false,
+      "name": "Dimensions",
+      "note": "Analytics tiers are licensed by institutions.",
+      "platform": [
+        "web"
+      ],
+      "requiresAccount": true,
+      "tags": [
+        "database",
+        "citations",
+        "papers"
+      ],
+      "thesisStages": [
+        "search",
+        "map"
+      ],
+      "url": "https://app.dimensions.ai",
+      "verifiedOn": "2026-09-20",
+      "haystack": "dimensions database citations papers literature publication and citation search with free personal use and exports of up to 500 records.",
       "icon": {
         "kind": "category"
       },
@@ -10771,6 +10863,9 @@
       ],
       "tags": [
         "git"
+      ],
+      "thesisStages": [
+        "experiment"
       ],
       "url": "https://git-scm.com",
       "verifiedOn": "2026-09-20",
@@ -12262,6 +12357,33 @@
       "linkStatus": "ok"
     },
     {
+      "access": "free",
+      "category": "references",
+      "description": "Zotero plugin that fills missing DOIs and fixes item metadata before you cite.",
+      "id": "linter-for-zotero",
+      "isOpenSource": true,
+      "name": "Linter for Zotero",
+      "platform": [
+        "desktop"
+      ],
+      "tags": [
+        "doi",
+        "zotero",
+        "plugin"
+      ],
+      "thesisStages": [
+        "cite"
+      ],
+      "url": "https://github.com/northword/zotero-format-metadata",
+      "verifiedOn": "2026-09-20",
+      "haystack": "linter for zotero doi zotero plugin references zotero plugin that fills missing dois and fixes item metadata before you cite.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked",
+      "repoId": "northword-zotero-format-metadata"
+    },
+    {
       "access": "freemium",
       "category": "literature",
       "description": "Timeline view of a citation network.",
@@ -13170,6 +13292,37 @@
     },
     {
       "access": "free",
+      "brandIcon": "Ollama",
+      "category": "ai-assistants",
+      "description": "Runs open-weight language models on your own machine, so drafts and data never leave it.",
+      "id": "ollama",
+      "isOpenSource": true,
+      "name": "Ollama",
+      "note": "Larger models need a recent GPU or plenty of memory.",
+      "platform": [
+        "desktop",
+        "cli"
+      ],
+      "tags": [
+        "llm",
+        "local",
+        "privacy"
+      ],
+      "thesisStages": [
+        "experiment",
+        "write"
+      ],
+      "url": "https://ollama.com",
+      "verifiedOn": "2026-09-20",
+      "haystack": "ollama llm local privacy ai-assistants runs open-weight language models on your own machine, so drafts and data never leave it.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/ollama.svg"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "free",
       "aliases": [
         "INET"
       ],
@@ -13184,6 +13337,9 @@
       ],
       "tags": [
         "simulation"
+      ],
+      "thesisStages": [
+        "experiment"
       ],
       "url": "https://omnetpp.org",
       "verifiedOn": "2026-09-20",
@@ -14042,6 +14198,34 @@
       "linkStatus": "ok"
     },
     {
+      "access": "paid",
+      "aliases": [
+        "PQDT"
+      ],
+      "category": "thesis-archives",
+      "description": "The largest dissertation database, usually reached through a university library.",
+      "id": "proquest-dissertations",
+      "isOpenSource": false,
+      "name": "ProQuest Dissertations & Theses Global",
+      "note": "Ask the library whether your account includes it.",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "theses"
+      ],
+      "thesisStages": [
+        "prior-theses"
+      ],
+      "url": "https://about.proquest.com/en/products-services/pqdtglobal",
+      "verifiedOn": "2026-09-20",
+      "haystack": "proquest dissertations & theses global pqdt theses thesis-archives the largest dissertation database, usually reached through a university library.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
       "access": "free",
       "category": "data-analysis",
       "description": "SPSS-compatible free alternative.",
@@ -14062,6 +14246,33 @@
         "kind": "category"
       },
       "linkStatus": "redirect"
+    },
+    {
+      "access": "free",
+      "category": "literature",
+      "description": "Desktop app that pulls citation data from several sources to check venues and authors.",
+      "id": "publish-or-perish",
+      "isOpenSource": false,
+      "name": "Publish or Perish",
+      "note": "Windows and macOS.",
+      "platform": [
+        "desktop"
+      ],
+      "tags": [
+        "citations",
+        "metrics"
+      ],
+      "thesisStages": [
+        "frame",
+        "search"
+      ],
+      "url": "https://harzing.com/resources/publish-or-perish",
+      "verifiedOn": "2026-09-20",
+      "haystack": "publish or perish citations metrics literature desktop app that pulls citation data from several sources to check venues and authors.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",
@@ -14671,6 +14882,34 @@
       "repoId": "secdev-scapy"
     },
     {
+      "access": "free",
+      "category": "literature",
+      "description": "Daily arXiv and conference paper picks, trained on your own ratings.",
+      "id": "scholar-inbox",
+      "isOpenSource": false,
+      "name": "Scholar Inbox",
+      "note": "Run by the University of Tübingen.",
+      "platform": [
+        "web"
+      ],
+      "requiresAccount": true,
+      "tags": [
+        "alerts",
+        "arxiv",
+        "papers"
+      ],
+      "thesisStages": [
+        "search"
+      ],
+      "url": "https://www.scholar-inbox.com",
+      "verifiedOn": "2026-09-20",
+      "haystack": "scholar inbox alerts arxiv papers literature daily arxiv and conference paper picks, trained on your own ratings.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
       "access": "freemium",
       "category": "literature",
       "description": "Elsevier journals, strong in signals and control.",
@@ -14695,6 +14934,32 @@
         "kind": "category"
       },
       "linkStatus": "broken"
+    },
+    {
+      "access": "free",
+      "category": "data-analysis",
+      "description": "Matplotlib styles sized for IEEE columns, so figures match the page without rework.",
+      "id": "scienceplots",
+      "isOpenSource": true,
+      "name": "SciencePlots",
+      "platform": [
+        "library"
+      ],
+      "tags": [
+        "figures",
+        "matplotlib",
+        "ieee"
+      ],
+      "thesisStages": [
+        "analyse"
+      ],
+      "url": "https://github.com/garrettj403/SciencePlots",
+      "verifiedOn": "2026-09-20",
+      "haystack": "scienceplots figures matplotlib ieee data-analysis matplotlib styles sized for ieee columns, so figures match the page without rework.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",
@@ -15243,6 +15508,32 @@
     },
     {
       "access": "free",
+      "category": "integrity-archiving",
+      "description": "Permanent archive of public code repositories with stable identifiers to cite.",
+      "id": "software-heritage",
+      "isOpenSource": true,
+      "name": "Software Heritage",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "archive",
+        "code",
+        "citation"
+      ],
+      "thesisStages": [
+        "integrity"
+      ],
+      "url": "https://www.softwareheritage.org",
+      "verifiedOn": "2026-09-20",
+      "haystack": "software heritage archive code citation integrity-archiving permanent archive of public code repositories with stable identifiers to cite.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "free",
       "category": "dsp",
       "description": "Layered audio analysis with spectrogram and pitch.",
       "id": "sonic-visualiser",
@@ -15407,6 +15698,32 @@
       "linkStatus": "redirect"
     },
     {
+      "access": "free",
+      "category": "ml",
+      "description": "Turns a Python script into an interactive demo page for the final presentation.",
+      "id": "streamlit",
+      "isOpenSource": true,
+      "name": "Streamlit",
+      "platform": [
+        "library",
+        "web"
+      ],
+      "tags": [
+        "demo",
+        "python"
+      ],
+      "thesisStages": [
+        "defend"
+      ],
+      "url": "https://streamlit.io",
+      "verifiedOn": "2026-09-20",
+      "haystack": "streamlit demo python ml turns a python script into an interactive demo page for the final presentation.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
       "access": "freemium",
       "category": "math",
       "description": "Step-by-step solver for homework checks.",
@@ -15554,6 +15871,10 @@
       "tags": [
         "tracking",
         "visualiser"
+      ],
+      "thesisStages": [
+        "experiment",
+        "analyse"
       ],
       "url": "https://www.tensorflow.org/tensorboard",
       "verifiedOn": "2026-09-20",
@@ -15722,6 +16043,35 @@
         "kind": "category"
       },
       "linkStatus": "ok"
+    },
+    {
+      "access": "free",
+      "aliases": [
+        "Lens.org"
+      ],
+      "category": "literature",
+      "description": "Free index of scholarly works and patents, useful for prior art on engineering topics.",
+      "id": "lens",
+      "isOpenSource": false,
+      "name": "The Lens",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "database",
+        "patents",
+        "papers"
+      ],
+      "thesisStages": [
+        "search"
+      ],
+      "url": "https://www.lens.org",
+      "verifiedOn": "2026-09-20",
+      "haystack": "the lens lens.org database patents papers literature free index of scholarly works and patents, useful for prior art on engineering topics.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",
@@ -15993,6 +16343,34 @@
         "kind": "category"
       },
       "linkStatus": "ok"
+    },
+    {
+      "access": "free",
+      "brandIcon": "UV",
+      "category": "dev",
+      "description": "Fast Python environments with a lockfile, so every experiment reruns on the same packages.",
+      "id": "uv",
+      "isOpenSource": true,
+      "name": "uv",
+      "platform": [
+        "cli"
+      ],
+      "tags": [
+        "python",
+        "environments",
+        "reproducibility"
+      ],
+      "thesisStages": [
+        "experiment"
+      ],
+      "url": "https://docs.astral.sh/uv",
+      "verifiedOn": "2026-09-20",
+      "haystack": "uv python environments reproducibility dev fast python environments with a lockfile, so every experiment reruns on the same packages.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/uv.svg"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",

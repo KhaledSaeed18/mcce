@@ -83,4 +83,20 @@ export const THESIS_ARCHIVES: Resource[] = [
     url: "https://hal.science",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
+  {
+    access: "paid",
+    aliases: ["PQDT"],
+    category: "thesis-archives",
+    description:
+      "The largest dissertation database, usually reached through a university library.",
+    id: "proquest-dissertations",
+    isOpenSource: false,
+    name: "ProQuest Dissertations & Theses Global",
+    note: "Ask the library whether your account includes it.",
+    platform: ["web"],
+    tags: ["theses"],
+    thesisStages: ["prior-theses"],
+    url: "https://about.proquest.com/en/products-services/pqdtglobal",
+    verifiedOn: CATALOG_VERIFIED_ON,
+  },
 ];

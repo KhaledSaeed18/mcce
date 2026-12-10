@@ -42,6 +42,7 @@ export const DIAGRAMMING: Resource[] = [
     name: "diagrams.net",
     platform: ["web", "desktop"],
     tags: ["diagramming", "flowchart", "network"],
+    thesisStages: ["analyse", "defend"],
     url: "https://app.diagrams.net",
     verifiedOn: CATALOG_VERIFIED_ON,
   },

@@ -113,4 +113,18 @@ export const REFERENCES: Resource[] = [
     url: "https://doi.org",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
+  {
+    access: "free",
+    category: "references",
+    description:
+      "Zotero plugin that fills missing DOIs and fixes item metadata before you cite.",
+    id: "linter-for-zotero",
+    isOpenSource: true,
+    name: "Linter for Zotero",
+    platform: ["desktop"],
+    tags: ["doi", "zotero", "plugin"],
+    thesisStages: ["cite"],
+    url: "https://github.com/northword/zotero-format-metadata",
+    verifiedOn: CATALOG_VERIFIED_ON,
+  },
 ];

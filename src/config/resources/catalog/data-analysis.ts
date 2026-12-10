@@ -219,4 +219,18 @@ export const DATA_ANALYSIS: Resource[] = [
     url: "https://observablehq.com",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
+  {
+    access: "free",
+    category: "data-analysis",
+    description:
+      "Matplotlib styles sized for IEEE columns, so figures match the page without rework.",
+    id: "scienceplots",
+    isOpenSource: true,
+    name: "SciencePlots",
+    platform: ["library"],
+    tags: ["figures", "matplotlib", "ieee"],
+    thesisStages: ["analyse"],
+    url: "https://github.com/garrettj403/SciencePlots",
+    verifiedOn: CATALOG_VERIFIED_ON,
+  },
 ];

@@ -277,4 +277,21 @@ export const PRESENTATIONS: Resource[] = [
     url: "https://revealjs.com",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
+  {
+    access: "freemium",
+    brandIcon: "Microsoft PowerPoint",
+    category: "presentations",
+    description:
+      "The standard slide editor for the Part A and Part B presentations to the committee.",
+    featured: true,
+    id: "microsoft-powerpoint",
+    isOpenSource: false,
+    name: "Microsoft PowerPoint",
+    note: "PowerPoint for the web is free with a school account; the desktop app comes with Microsoft 365.",
+    platform: ["desktop", "web"],
+    tags: ["slides"],
+    thesisStages: ["defend"],
+    url: "https://www.microsoft.com/en-us/microsoft-365/powerpoint",
+    verifiedOn: CATALOG_VERIFIED_ON,
+  },
 ];

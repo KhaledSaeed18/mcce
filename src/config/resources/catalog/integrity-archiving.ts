@@ -158,4 +158,18 @@ export const INTEGRITY_ARCHIVING: Resource[] = [
     url: "https://github.com/fair-software/howfairis",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
+  {
+    access: "free",
+    category: "integrity-archiving",
+    description:
+      "Permanent archive of public code repositories with stable identifiers to cite.",
+    id: "software-heritage",
+    isOpenSource: true,
+    name: "Software Heritage",
+    platform: ["web"],
+    tags: ["archive", "code", "citation"],
+    thesisStages: ["integrity"],
+    url: "https://www.softwareheritage.org",
+    verifiedOn: CATALOG_VERIFIED_ON,
+  },
 ];
