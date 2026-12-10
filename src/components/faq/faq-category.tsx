@@ -16,7 +16,7 @@ const ITEM_STAGGER_MS = 60;
 interface FaqCategoryProps {
   color: string;
   icon: LucideIcon;
-  items: FaqItem[];
+  items: Pick<FaqItem, "answer" | "question">[];
   label: string;
 }
 
