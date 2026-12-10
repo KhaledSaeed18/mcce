@@ -1,3 +1,7 @@
+import {
+  THESIS_GUIDE_PATH,
+  THESIS_RESOURCES_PATH,
+} from "../../src/config/thesis";
 import type { ResourceCategoryId } from "../../src/lib/resources/types";
 
 export const ROOT_README_NAME = "README (start here)";
@@ -81,13 +85,13 @@ export const SITE_PAGES: [path: string, label: string, purpose: string][] = [
     "Software and references picked per subject: DSP, networking, ML, security, and more",
   ],
   [
-    "/thesis",
+    THESIS_GUIDE_PATH,
     "Thesis guide",
     "How CENG695A and CENG695B run: eligibility, deliverables, chapters, and finding a topic",
   ],
   [
-    "/resources/thesis",
-    "Thesis toolkit",
+    THESIS_RESOURCES_PATH,
+    "Thesis resources",
     "Stages of the master thesis, with tools for each one",
   ],
   [
