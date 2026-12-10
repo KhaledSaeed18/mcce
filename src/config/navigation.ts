@@ -18,6 +18,7 @@ import {
   MailIcon,
   MapIcon,
   NetworkIcon,
+  RouteIcon,
   ScaleIcon,
   SearchIcon,
   ShieldQuestionIcon,
@@ -73,8 +74,10 @@ interface NavEntryBase {
   label: string;
 }
 
+export type NavPageEntry = NavEntryBase & { to: NavRoute };
+
 export type NavEntry =
-  | (NavEntryBase & { to: NavRoute })
+  | NavPageEntry
   | (NavEntryBase & { folderId: string; to: "/browse/$folderId" })
   | (NavEntryBase & { href: string });
 
@@ -167,12 +170,6 @@ const PROGRAM_ENTRIES: NavEntry[] = [
     to: "/admissions",
   },
   {
-    description: "CENG695A and CENG695B: rules, chapters, and finding a topic.",
-    icon: BookOpenTextIcon,
-    label: "Thesis guide",
-    to: THESIS_GUIDE_PATH,
-  },
-  {
     description: "The CENG and TENG bachelor programs in the same department.",
     icon: LibraryIcon,
     label: "CCE undergraduate",
@@ -206,12 +203,6 @@ const RESOURCE_ENTRIES: NavEntry[] = [
     to: RESOURCES_PAGE_PATH,
   },
   {
-    description: "CENG695A and CENG695B in order, one tool at a time.",
-    icon: GraduationCapIcon,
-    label: "Thesis resources",
-    to: THESIS_RESOURCES_PATH,
-  },
-  {
     description: "Free student plans, each with its claim steps.",
     icon: BadgeCheckIcon,
     label: "Student plans",
@@ -222,6 +213,22 @@ const RESOURCE_ENTRIES: NavEntry[] = [
     icon: ToolCaseIcon,
     label: "Open source index",
     to: RESOURCES_OPEN_SOURCE_PATH,
+  },
+];
+
+/** Also the thesis section's tabs and the home page's thesis cards. */
+export const THESIS_NAV_ENTRIES: NavPageEntry[] = [
+  {
+    description: "CENG695A and CENG695B: rules, chapters, and finding a topic.",
+    icon: BookOpenTextIcon,
+    label: "Guide",
+    to: THESIS_GUIDE_PATH,
+  },
+  {
+    description: "The tools for each stage, from the topic to the defense.",
+    icon: RouteIcon,
+    label: "Resources",
+    to: THESIS_RESOURCES_PATH,
   },
 ];
 
@@ -259,6 +266,15 @@ const SITE_ENTRIES: NavEntry[] = [
   },
 ];
 
+export const THESIS_NAV_GROUP: NavGroup = {
+  color: "chart-2",
+  entries: THESIS_NAV_ENTRIES,
+  icon: GraduationCapIcon,
+  label: "Thesis",
+  tagline: "One project over two terms, and what helps at each stage.",
+  value: "thesis",
+};
+
 export const NAV_GROUPS: NavGroup[] = [
   {
     color: "chart-1",
@@ -285,6 +301,7 @@ export const NAV_GROUPS: NavGroup[] = [
       "A PDF editor built in, plus outside tools with what each one costs.",
     value: "resources",
   },
+  THESIS_NAV_GROUP,
   {
     color: "chart-5",
     entries: SITE_ENTRIES,
