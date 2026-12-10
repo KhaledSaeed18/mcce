@@ -173,7 +173,7 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
       },
       {
         description:
-          "The thesis stage by stage, from framing the topic to the defense.",
+          "The thesis stage by stage, from framing the topic to the final presentation.",
         label: "Thesis resources",
         to: THESIS_RESOURCES_PATH,
       },

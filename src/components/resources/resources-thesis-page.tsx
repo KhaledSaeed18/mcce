@@ -57,7 +57,7 @@ export function ResourcesThesisPage({
     <div className="flex flex-col gap-10">
       <ResourcesHero
         badge={THESIS_HERO.badge}
-        description="CENG695A and CENG695B in order, from framing the topic to the defense. Each stage names its first picks, then the alternates."
+        description="CENG695A and CENG695B in order, from framing the topic to the final presentation. Each stage names its first picks, then the alternates."
         highlight={THESIS_HERO.highlight}
         title={THESIS_HERO.title}
       >

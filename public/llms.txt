@@ -81,7 +81,7 @@ Direct links to the shared folder for each semester. Files open in Google Drive.
 - [Plan of study](https://mcce.khaledsaeed.tech/plan-of-study): The full two-year curriculum, semester by semester.
 - [GPA calculator](https://mcce.khaledsaeed.tech/gpa-calculator): Calculate a GPA against the program's grading scale.
 - [Thesis guide](https://mcce.khaledsaeed.tech/thesis): How the master thesis runs over CENG695A and CENG695B: eligibility, deliverables and grading, the template chapters, finding a topic, and the literature review.
-- [Thesis resources](https://mcce.khaledsaeed.tech/thesis/resources): Tools for CENG695A and CENG695B in thesis order, from framing the topic to the defense.
+- [Thesis resources](https://mcce.khaledsaeed.tech/thesis/resources): Tools for CENG695A and CENG695B in thesis order, from framing the topic to the final presentation.
 - [Thesis kit](https://mcce.khaledsaeed.tech/thesis/kit): agentic-thesis-kit, agent skills and a Claude Code plugin for the thesis: where to start, the skills for each stage, install commands, what it checks, academic integrity, privacy, and limits.
 - [Admissions guide](https://mcce.khaledsaeed.tech/admissions): Graduate admissions requirements, LIU and non-LIU tracks, and official contacts.
 - [Tuition and fees](https://mcce.khaledsaeed.tech/tuition-fees): Reference tuition numbers and a year fee planner for the program, with financial aid.
