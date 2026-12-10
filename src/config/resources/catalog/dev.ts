@@ -83,11 +83,12 @@ export const DEV: Resource[] = [
     brandIcon: "Docker",
     category: "dev",
     description:
-      "Reproducible environments that pin the toolchain. Desktop is free for education.",
+      "Containers that pin the toolchain so experiments rerun the same way.",
     featured: true,
     id: "docker",
     isOpenSource: true,
     name: "Docker",
+    note: "Docker Desktop is free for individual academic and research use under Docker's terms.",
     platform: ["desktop", "cli"],
     tags: ["containers", "reproducibility"],
     thesisStages: ["experiment"],

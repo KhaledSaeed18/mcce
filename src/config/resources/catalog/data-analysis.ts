@@ -35,7 +35,7 @@ export const DATA_ANALYSIS: Resource[] = [
     aliases: ["scipy.signal"],
     category: "data-analysis",
     description:
-      "Optimisation, statistics, and signal routines. scipy.signal covers filter design.",
+      "Optimisation, statistics, and signal routines, including filter design in scipy.signal.",
     featured: true,
     id: "scipy",
     isOpenSource: true,

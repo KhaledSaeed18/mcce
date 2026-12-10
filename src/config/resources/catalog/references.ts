@@ -29,7 +29,7 @@ export const REFERENCES: Resource[] = [
     platform: ["desktop"],
     tags: ["bibtex", "zotero", "plugin"],
     thesisStages: ["cite"],
-    url: "https://retorquere.github.io/zotero-better-bibtex",
+    url: "https://retorque.re/zotero-better-bibtex",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
   {
@@ -111,19 +111,6 @@ export const REFERENCES: Resource[] = [
     tags: ["doi"],
     thesisStages: ["cite"],
     url: "https://doi.org",
-    verifiedOn: CATALOG_VERIFIED_ON,
-  },
-  {
-    access: "free",
-    category: "references",
-    description: "Fetches and verifies DOIs for imported items.",
-    id: "zotero-shortdoi",
-    isOpenSource: true,
-    name: "Zotero DOI Manager",
-    platform: ["desktop"],
-    tags: ["doi", "zotero", "plugin"],
-    thesisStages: ["cite"],
-    url: "https://github.com/bwiernik/zotero-shortdoi",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
 ];
