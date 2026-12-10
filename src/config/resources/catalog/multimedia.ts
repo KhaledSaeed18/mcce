@@ -69,7 +69,7 @@ export const MULTIMEDIA: Resource[] = [
     access: "free",
     brandIcon: "OBS",
     category: "multimedia",
-    description: "Record lab demos and defense dry runs.",
+    description: "Record lab demos and rehearsals of the final presentation.",
     id: "obs-studio",
     isOpenSource: true,
     name: "OBS Studio",

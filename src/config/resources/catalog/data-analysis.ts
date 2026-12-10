@@ -35,7 +35,7 @@ export const DATA_ANALYSIS: Resource[] = [
     aliases: ["scipy.signal"],
     category: "data-analysis",
     description:
-      "Optimisation, statistics, and signal routines. scipy.signal covers filter design.",
+      "Optimisation, statistics, and signal routines, including filter design in scipy.signal.",
     featured: true,
     id: "scipy",
     isOpenSource: true,
@@ -217,6 +217,20 @@ export const DATA_ANALYSIS: Resource[] = [
     requiresAccount: true,
     tags: ["notebook", "plot"],
     url: "https://observablehq.com",
+    verifiedOn: CATALOG_VERIFIED_ON,
+  },
+  {
+    access: "free",
+    category: "data-analysis",
+    description:
+      "Matplotlib styles sized for IEEE columns, so figures match the page without rework.",
+    id: "scienceplots",
+    isOpenSource: true,
+    name: "SciencePlots",
+    platform: ["library"],
+    tags: ["figures", "matplotlib", "ieee"],
+    thesisStages: ["analyse"],
+    url: "https://github.com/garrettj403/SciencePlots",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
 ];

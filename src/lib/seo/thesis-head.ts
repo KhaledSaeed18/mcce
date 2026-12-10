@@ -30,7 +30,7 @@ export function buildThesisResourcesHead() {
     links: [{ href: THESIS_RESOURCES_URL, rel: "canonical" }],
     meta: buildPageMeta({
       description:
-        "Tools for CENG695A and CENG695B in thesis order: framing, search, screening, citing, experiments, writing, and defense.",
+        "Tools for CENG695A and CENG695B in thesis order: framing, search, screening, citing, writing, experiments, and the final presentation.",
       title: formatPageTitle("Thesis resources", SITE_NAME),
       url: THESIS_RESOURCES_URL,
     }),

@@ -6,6 +6,7 @@ import { ResourcesHero } from "@/components/resources/resources-hero";
 import { ThesisDefaultStack } from "@/components/resources/thesis-default-stack";
 import { ThesisGuideLink } from "@/components/resources/thesis-guide-link";
 import { ThesisRouteMap } from "@/components/resources/thesis-route-map";
+import { ThesisRouteMapNote } from "@/components/resources/thesis-route-map-note";
 import { ThesisStageJump } from "@/components/resources/thesis-stage-jump";
 import { ThesisStageSection } from "@/components/resources/thesis-stage-section";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -57,12 +58,13 @@ export function ResourcesThesisPage({
     <div className="flex flex-col gap-10">
       <ResourcesHero
         badge={THESIS_HERO.badge}
-        description="CENG695A and CENG695B in order, from framing the topic to the defense. Each stage names its first picks, then the alternates."
+        description="CENG695A and CENG695B in order, from framing the topic to the final presentation. Each stage names its first picks, then the alternates."
         highlight={THESIS_HERO.highlight}
         title={THESIS_HERO.title}
       >
         <ThesisGuideLink />
         <ThesisRouteMap />
+        <ThesisRouteMapNote />
         <ResourceFilters
           badgeCounts={badgeCounts}
           hasCriteria={hasCriteria}

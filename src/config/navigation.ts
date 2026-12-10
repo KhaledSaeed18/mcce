@@ -256,7 +256,8 @@ export const THESIS_NAV_ENTRIES: (NavPageEntry & { to: ThesisSectionPath })[] =
       to: THESIS_KIT_PATH,
     },
     {
-      description: "The tools for each stage, from the topic to the defense.",
+      description:
+        "The tools for each stage, from the topic to the final presentation.",
       icon: RouteIcon,
       keywords: ["tools", "software", "screening", "citing"],
       label: "Resources",

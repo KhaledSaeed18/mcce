@@ -359,7 +359,7 @@ const YEAR_2_SPRING: CurriculumYear["semesters"][number] = {
         "Implementation",
         "Results and evaluation",
         "Conclusion and future work",
-        "Final report and defense",
+        "Final report and presentation",
       ],
     },
     {

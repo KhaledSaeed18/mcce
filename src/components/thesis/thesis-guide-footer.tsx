@@ -10,7 +10,7 @@ export function ThesisGuideFooter() {
         <h2 className="font-head text-lg">The tools for each stage</h2>
         <p className="text-sm">
           The thesis resources page lists a first pick and alternates for every
-          step above, from the database search to the defense deck.
+          step above, from the database search to the final presentation.
         </p>
         <Link
           className="hover:text-primary inline-flex w-fit items-center gap-1.5 text-sm underline underline-offset-2"

@@ -1,41 +1,41 @@
 {
   "meta": {
     "countsByBadge": {
-      "freemium": 76,
-      "free": 314,
-      "open-source": 236,
-      "paid": 9,
+      "freemium": 78,
+      "free": 318,
+      "open-source": 239,
+      "paid": 11,
       "trial": 2
     },
     "countsByCategory": {
-      "ai-assistants": 6,
+      "ai-assistants": 7,
       "file-utilities": 13,
       "diagramming": 11,
-      "presentations": 18,
+      "presentations": 19,
       "productivity": 16,
-      "dev": 13,
+      "dev": 14,
       "learning": 9,
       "math": 17,
-      "data-analysis": 16,
+      "data-analysis": 17,
       "dsp": 15,
       "wireless": 19,
       "satellite": 16,
       "networking": 18,
       "multimedia": 6,
-      "ml": 27,
+      "ml": 28,
       "data-mining": 12,
       "vision": 17,
       "security": 33,
       "embedded": 24,
-      "literature": 32,
+      "literature": 35,
       "references": 9,
-      "writing": 25,
+      "writing": 24,
       "review": 11,
       "thesis-archives": 7,
-      "integrity-archiving": 11
+      "integrity-archiving": 12
     },
     "countsByDomain": {
-      "writing": 19,
+      "writing": 17,
       "templates": 6,
       "references": 9,
       "review": 11,
@@ -60,21 +60,21 @@
     },
     "countsByStage": {
       "screen": 20,
-      "defend": 20,
-      "search": 14,
-      "analyse": 15,
-      "experiment": 27,
-      "frame": 9,
-      "retrieve": 4,
-      "map": 5,
-      "cite": 8,
+      "defend": 23,
+      "search": 18,
+      "experiment": 34,
       "write": 23,
+      "analyse": 18,
+      "frame": 10,
+      "retrieve": 3,
+      "map": 6,
+      "cite": 8,
       "prior-theses": 7,
-      "integrity": 10
+      "integrity": 11
     },
-    "generatedAt": "2026-11-30T19:55:35.819Z",
-    "repoCount": 285,
-    "toolCount": 401
+    "generatedAt": "2026-12-10T23:42:58.007Z",
+    "repoCount": 283,
+    "toolCount": 409
   },
   "repos": [
     {
@@ -411,29 +411,6 @@
       "url": "https://github.com/swimmingbrain/texbrain"
     },
     {
-      "description": "LaTeX plus AI workspace.",
-      "domain": "writing",
-      "id": "opendcai-openprism",
-      "languages": [
-        "TypeScript"
-      ],
-      "license": "MIT",
-      "maintenance": "active",
-      "name": "OpenPrism",
-      "note": "New in 2026.",
-      "owner": "OpenDCAI",
-      "resourceId": "openprism",
-      "reuseClass": "permissive",
-      "verifiedOn": "2026-09-20",
-      "haystack": "opendcai/openprism openprism typescript writing mit latex plus ai workspace.",
-      "icon": {
-        "kind": "monogram",
-        "text": "OP"
-      },
-      "linkStatus": "ok",
-      "url": "https://github.com/OpenDCAI/OpenPrism"
-    },
-    {
       "description": "Collaborative self-hosted LaTeX.",
       "domain": "writing",
       "id": "stolucc-flowtex",
@@ -443,7 +420,7 @@
       "license": "custom",
       "maintenance": "active",
       "name": "flowtex",
-      "note": "Single maintainer; evaluate before a timeline-critical thesis.",
+      "note": "Single maintainer; the README says MIT but there is no licence file.",
       "owner": "stolucc",
       "resourceId": "flowtex",
       "reuseClass": "check",
@@ -457,50 +434,26 @@
       "url": "https://github.com/stolucc/flowtex"
     },
     {
-      "description": "Section-by-section writing skill.",
-      "domain": "writing",
-      "id": "shiyangzheng-scholarly",
-      "languages": [
-        "Markdown"
-      ],
-      "license": "MIT",
-      "maintenance": "active",
-      "name": "scholarly",
-      "note": "New in 2026.",
-      "owner": "ShiyangZheng",
-      "resourceId": "scholarly-writing-skill",
-      "reuseClass": "permissive",
-      "verifiedOn": "2026-09-20",
-      "haystack": "shiyangzheng/scholarly scholarly markdown writing mit section-by-section writing skill.",
-      "icon": {
-        "kind": "monogram",
-        "text": "SH"
-      },
-      "linkStatus": "ok",
-      "url": "https://github.com/ShiyangZheng/scholarly"
-    },
-    {
       "description": "Multi-agent draft generator.",
       "domain": "writing",
-      "id": "philioai-opendraft",
+      "id": "federicodeponte-opendraft",
       "languages": [
         "Python"
       ],
       "license": "MIT",
       "maintenance": "active",
       "name": "opendraft",
-      "note": "Owner to confirm; federicodeponte/opendraft may be a different project.",
-      "owner": "PhilioAI",
+      "owner": "federicodeponte",
       "resourceId": "opendraft",
       "reuseClass": "permissive",
       "verifiedOn": "2026-09-20",
-      "haystack": "philioai/opendraft opendraft python writing mit multi-agent draft generator.",
+      "haystack": "federicodeponte/opendraft opendraft python writing mit multi-agent draft generator.",
       "icon": {
         "kind": "monogram",
-        "text": "PH"
+        "text": "FE"
       },
-      "linkStatus": "ok",
-      "url": "https://github.com/PhilioAI/opendraft"
+      "linkStatus": "unchecked",
+      "url": "https://github.com/federicodeponte/opendraft"
     },
     {
       "description": "Typst thesis scaffold.",
@@ -737,26 +690,26 @@
       "url": "https://github.com/citation-js/citation-js"
     },
     {
-      "description": "DOI fetch and check plugin.",
+      "description": "Fills DOIs and fixes item metadata.",
       "domain": "references",
-      "id": "bwiernik-zotero-shortdoi",
+      "id": "northword-zotero-format-metadata",
       "languages": [
-        "JavaScript"
+        "TypeScript"
       ],
-      "license": "MIT",
-      "maintenance": "steady",
-      "name": "zotero-shortdoi",
-      "owner": "bwiernik",
-      "resourceId": "zotero-shortdoi",
-      "reuseClass": "permissive",
+      "license": "AGPL-3.0",
+      "maintenance": "active",
+      "name": "zotero-format-metadata",
+      "owner": "northword",
+      "resourceId": "linter-for-zotero",
+      "reuseClass": "copyleft",
       "verifiedOn": "2026-09-20",
-      "haystack": "bwiernik/zotero-shortdoi zotero-shortdoi javascript references mit doi fetch and check plugin.",
+      "haystack": "northword/zotero-format-metadata zotero-format-metadata typescript references agpl-3.0 fills dois and fixes item metadata.",
       "icon": {
         "kind": "monogram",
-        "text": "BW"
+        "text": "NO"
       },
-      "linkStatus": "ok",
-      "url": "https://github.com/bwiernik/zotero-shortdoi"
+      "linkStatus": "unchecked",
+      "url": "https://github.com/northword/zotero-format-metadata"
     },
     {
       "description": "The CSL style repository.",
@@ -6430,13 +6383,13 @@
       "thesisStages": [
         "cite"
       ],
-      "url": "https://retorquere.github.io/zotero-better-bibtex",
+      "url": "https://retorque.re/zotero-better-bibtex",
       "verifiedOn": "2026-09-20",
       "haystack": "better bibtex for zotero bbt bibtex zotero plugin references stable citation keys and automatic bibtex export.",
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "redirect",
+      "linkStatus": "unchecked",
       "repoId": "retorquere-zotero-better-bibtex"
     },
     {
@@ -6446,7 +6399,7 @@
       ],
       "brandIcon": "OpenAI",
       "category": "ai-assistants",
-      "description": "General assistant with the largest plugin ecosystem.",
+      "description": "General assistant with web search, file uploads, and custom GPTs.",
       "featured": true,
       "id": "chatgpt",
       "isOpenSource": false,
@@ -6465,7 +6418,7 @@
       ],
       "url": "https://chatgpt.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "chatgpt openai assistant llm ai-assistants general assistant with the largest plugin ecosystem.",
+      "haystack": "chatgpt openai assistant llm ai-assistants general assistant with web search, file uploads, and custom gpts.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/chatgpt.svg"
@@ -6654,6 +6607,10 @@
         "flowchart",
         "network"
       ],
+      "thesisStages": [
+        "analyse",
+        "defend"
+      ],
       "url": "https://app.diagrams.net",
       "verifiedOn": "2026-09-20",
       "haystack": "diagrams.net draw.io diagramming flowchart network diagramming full stencil sets for network and architecture diagrams.",
@@ -6666,11 +6623,12 @@
       "access": "free",
       "brandIcon": "Docker",
       "category": "dev",
-      "description": "Reproducible environments that pin the toolchain. Desktop is free for education.",
+      "description": "Containers that pin the toolchain so experiments rerun the same way.",
       "featured": true,
       "id": "docker",
       "isOpenSource": true,
       "name": "Docker",
+      "note": "Docker Desktop is free for individual academic and research use under Docker's terms.",
       "platform": [
         "desktop",
         "cli"
@@ -6684,7 +6642,7 @@
       ],
       "url": "https://www.docker.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "docker containers reproducibility dev reproducible environments that pin the toolchain. desktop is free for education.",
+      "haystack": "docker containers reproducibility dev containers that pin the toolchain so experiments rerun the same way.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/docker.svg"
@@ -6745,11 +6703,12 @@
     {
       "access": "freemium",
       "category": "literature",
-      "description": "Extracts methods and findings into a comparison table.",
+      "description": "Finds and summarizes papers; extraction tables come with the paid plans.",
       "featured": true,
       "id": "elicit",
       "isOpenSource": false,
       "name": "Elicit",
+      "note": "Free Basic covers search, summaries, and chat; column extraction starts at Pro.",
       "platform": [
         "web"
       ],
@@ -6765,7 +6724,7 @@
       ],
       "url": "https://elicit.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "elicit extraction ai review literature extracts methods and findings into a comparison table.",
+      "haystack": "elicit extraction ai review literature finds and summarizes papers; extraction tables come with the paid plans.",
       "icon": {
         "kind": "category"
       },
@@ -6899,6 +6858,41 @@
       "url": "https://gamma.app",
       "verifiedOn": "2026-09-20",
       "haystack": "gamma slides deck ai generator presentations generates a full deck from a prompt or a pasted document, editable card by card.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "free",
+      "aliases": [
+        "NotebookLM"
+      ],
+      "category": "ai-assistants",
+      "description": "Answers only from the sources you upload, and turns them into a slide deck you can export as PowerPoint.",
+      "featured": true,
+      "id": "gemini-notebook",
+      "isOpenSource": false,
+      "name": "Gemini Notebook",
+      "note": "Called NotebookLM until July 2026.",
+      "platform": [
+        "web"
+      ],
+      "privacyNote": "Do not upload unpublished thesis material without your advisor's approval.",
+      "requiresAccount": true,
+      "tags": [
+        "assistant",
+        "llm",
+        "summary",
+        "slides"
+      ],
+      "thesisStages": [
+        "screen",
+        "defend"
+      ],
+      "url": "https://notebook.google.com",
+      "verifiedOn": "2026-09-20",
+      "haystack": "gemini notebook notebooklm assistant llm summary slides ai-assistants answers only from the sources you upload, and turns them into a slide deck you can export as powerpoint.",
       "icon": {
         "kind": "category"
       },
@@ -7142,6 +7136,9 @@
       "tags": [
         "models",
         "dataset"
+      ],
+      "thesisStages": [
+        "experiment"
       ],
       "url": "https://huggingface.co",
       "verifiedOn": "2026-09-20",
@@ -7530,6 +7527,65 @@
       "linkStatus": "ok"
     },
     {
+      "access": "freemium",
+      "brandIcon": "Microsoft PowerPoint",
+      "category": "presentations",
+      "description": "The standard slide editor for the Part A and Part B presentations to the committee.",
+      "featured": true,
+      "id": "microsoft-powerpoint",
+      "isOpenSource": false,
+      "name": "Microsoft PowerPoint",
+      "note": "PowerPoint for the web is free with a school account; the desktop app comes with Microsoft 365.",
+      "platform": [
+        "desktop",
+        "web"
+      ],
+      "tags": [
+        "slides"
+      ],
+      "thesisStages": [
+        "defend"
+      ],
+      "url": "https://www.microsoft.com/en-us/microsoft-365/powerpoint",
+      "verifiedOn": "2026-09-20",
+      "haystack": "microsoft powerpoint slides presentations the standard slide editor for the part a and part b presentations to the committee.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/microsoft-powerpoint.svg"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "freemium",
+      "brandIcon": "Microsoft Word",
+      "category": "writing",
+      "description": "The editor the department template is built for, with styles, captions, and IEEE numbered references.",
+      "featured": true,
+      "id": "microsoft-word",
+      "isOpenSource": false,
+      "name": "Microsoft Word",
+      "note": "Word for the web is free with a school account; desktop Word, which the template and the thesis kit expect, comes with Microsoft 365.",
+      "platform": [
+        "desktop",
+        "web"
+      ],
+      "tags": [
+        "template",
+        "docx"
+      ],
+      "thesisStages": [
+        "write"
+      ],
+      "url": "https://www.microsoft.com/en-us/microsoft-365/word",
+      "verifiedOn": "2026-09-20",
+      "haystack": "microsoft word template docx writing the editor the department template is built for, with styles, captions, and ieee numbered references.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/microsoft-word.svg"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
       "access": "free",
       "category": "ml",
       "description": "Self-hosted run tracking and model registry.",
@@ -7557,70 +7613,15 @@
       "repoId": "mlflow-mlflow"
     },
     {
-      "access": "free",
-      "category": "thesis-archives",
-      "description": "Global thesis library network.",
-      "featured": true,
-      "id": "ndltd",
-      "isOpenSource": false,
-      "name": "NDLTD",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "theses"
-      ],
-      "thesisStages": [
-        "prior-theses"
-      ],
-      "url": "https://ndltd.org",
-      "verifiedOn": "2026-09-20",
-      "haystack": "ndltd theses thesis-archives global thesis library network.",
-      "icon": {
-        "kind": "category"
-      },
-      "linkStatus": "ok"
-    },
-    {
-      "access": "free",
-      "category": "ai-assistants",
-      "description": "Answers only from the sources you upload, and turns them into a slide deck you can export as PowerPoint.",
-      "featured": true,
-      "id": "notebooklm",
-      "isOpenSource": false,
-      "name": "NotebookLM",
-      "platform": [
-        "web"
-      ],
-      "privacyNote": "Do not upload unpublished thesis material without your advisor's approval.",
-      "requiresAccount": true,
-      "tags": [
-        "assistant",
-        "llm",
-        "summary",
-        "slides"
-      ],
-      "thesisStages": [
-        "screen",
-        "defend"
-      ],
-      "url": "https://notebooklm.google.com",
-      "verifiedOn": "2026-09-20",
-      "haystack": "notebooklm assistant llm summary slides ai-assistants answers only from the sources you upload, and turns them into a slide deck you can export as powerpoint.",
-      "icon": {
-        "kind": "category"
-      },
-      "linkStatus": "redirect"
-    },
-    {
       "access": "freemium",
       "brandIcon": "Notion",
       "category": "productivity",
-      "description": "Notes, databases, and boards in one workspace. Free Plus plan for students.",
+      "description": "Notes, databases, and boards in one workspace.",
       "featured": true,
       "id": "notion",
       "isOpenSource": false,
       "name": "Notion",
+      "note": "The Plus plan is free with a school email from a recognised university.",
       "platform": [
         "web",
         "desktop"
@@ -7634,14 +7635,14 @@
       "thesisStages": [
         "defend"
       ],
-      "url": "https://www.notion.so",
+      "url": "https://www.notion.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "notion notes kanban wiki productivity notes, databases, and boards in one workspace. free plus plan for students.",
+      "haystack": "notion notes kanban wiki productivity notes, databases, and boards in one workspace.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/notion.svg"
       },
-      "linkStatus": "redirect"
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",
@@ -7732,6 +7733,7 @@
       "id": "openalex",
       "isOpenSource": true,
       "name": "OpenAlex",
+      "note": "The API needs a free key with a daily usage budget; the website and data stay free.",
       "platform": [
         "web"
       ],
@@ -7893,6 +7895,7 @@
       "id": "overleaf",
       "isOpenSource": false,
       "name": "Overleaf",
+      "note": "The free plan allows one collaborator per project, a 10-second compile timeout, and no track changes.",
       "platform": [
         "web"
       ],
@@ -8308,16 +8311,17 @@
       "repoId": "renode-renode"
     },
     {
-      "access": "free",
+      "access": "freemium",
       "aliases": [
         "Research Rabbit"
       ],
       "category": "literature",
-      "description": "Citation network mapping from seed papers with Zotero sync.",
+      "description": "Citation network mapping from seed papers, with Zotero import.",
       "featured": true,
       "id": "research-rabbit",
       "isOpenSource": false,
       "name": "ResearchRabbit",
+      "note": "The free tier allows up to 50 seed papers; ongoing Zotero sync needs the paid RR+ plan.",
       "platform": [
         "web"
       ],
@@ -8331,7 +8335,7 @@
       ],
       "url": "https://www.researchrabbit.ai",
       "verifiedOn": "2026-09-20",
-      "haystack": "researchrabbit research rabbit citation graph mapping literature citation network mapping from seed papers with zotero sync.",
+      "haystack": "researchrabbit research rabbit citation graph mapping literature citation network mapping from seed papers, with zotero import.",
       "icon": {
         "kind": "category"
       },
@@ -8482,7 +8486,7 @@
         "scipy.signal"
       ],
       "category": "data-analysis",
-      "description": "Optimisation, statistics, and signal routines. scipy.signal covers filter design.",
+      "description": "Optimisation, statistics, and signal routines, including filter design in scipy.signal.",
       "featured": true,
       "id": "scipy",
       "isOpenSource": true,
@@ -8500,7 +8504,7 @@
       ],
       "url": "https://scipy.org",
       "verifiedOn": "2026-09-20",
-      "haystack": "scipy scipy.signal python signal statistics data-analysis optimisation, statistics, and signal routines. scipy.signal covers filter design.",
+      "haystack": "scipy scipy.signal python signal statistics data-analysis optimisation, statistics, and signal routines, including filter design in scipy.signal.",
       "icon": {
         "kind": "category"
       },
@@ -8756,6 +8760,7 @@
       "id": "unpaywall",
       "isOpenSource": true,
       "name": "Unpaywall",
+      "note": "Also a browser extension that shows the open copy while you read a paywalled page.",
       "platform": [
         "web"
       ],
@@ -9516,10 +9521,11 @@
       "access": "freemium",
       "brandIcon": "Canva",
       "category": "presentations",
-      "description": "Slides, posters, and simple figures. Magic Design drafts a deck from a prompt.",
+      "description": "Slides, posters, and simple figures, with AI deck drafts from a prompt.",
       "id": "canva",
       "isOpenSource": false,
       "name": "Canva",
+      "note": "Canva for Education excludes university students; premium is free only where the university has Canva Campus.",
       "platform": [
         "web"
       ],
@@ -9534,7 +9540,7 @@
       ],
       "url": "https://www.canva.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "canva slides deck design presentations slides, posters, and simple figures. magic design drafts a deck from a prompt.",
+      "haystack": "canva slides deck design presentations slides, posters, and simple figures, with ai deck drafts from a prompt.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/canva.svg"
@@ -9846,6 +9852,9 @@
         "emulator",
         "containers"
       ],
+      "thesisStages": [
+        "experiment"
+      ],
       "url": "https://containerlab.dev",
       "verifiedOn": "2026-09-20",
       "haystack": "containerlab emulator containers networking declarative container topologies with real routing images.",
@@ -9863,7 +9872,7 @@
       "id": "copilot-in-powerpoint",
       "isOpenSource": false,
       "name": "Copilot in PowerPoint",
-      "note": "Included with Microsoft 365 Personal and Family plans; check what the university Microsoft 365 plan includes.",
+      "note": "Included with Microsoft 365 Personal, Family, Premium, and Pro. University A1 and A3 plans include Copilot Chat, not Copilot inside PowerPoint.",
       "platform": [
         "desktop",
         "web"
@@ -9943,6 +9952,7 @@
       "id": "core",
       "isOpenSource": false,
       "name": "CORE",
+      "note": "The CORE Discovery browser extension finds open copies as you browse.",
       "platform": [
         "web"
       ],
@@ -10081,30 +10091,6 @@
     },
     {
       "access": "free",
-      "category": "thesis-archives",
-      "description": "European thesis portal with full text.",
-      "id": "dart-europe",
-      "isOpenSource": false,
-      "name": "DART-Europe",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "theses"
-      ],
-      "thesisStages": [
-        "prior-theses"
-      ],
-      "url": "https://www.dart-europe.org",
-      "verifiedOn": "2026-09-20",
-      "haystack": "dart-europe theses thesis-archives european thesis portal with full text.",
-      "icon": {
-        "kind": "category"
-      },
-      "linkStatus": "redirect"
-    },
-    {
-      "access": "free",
       "category": "data-mining",
       "description": "Parallel pandas and NumPy for datasets beyond RAM.",
       "id": "dask",
@@ -10158,6 +10144,7 @@
       "id": "deepl-write",
       "isOpenSource": false,
       "name": "DeepL Write",
+      "note": "Free use checks 1,500 characters at a time.",
       "platform": [
         "web"
       ],
@@ -10311,6 +10298,35 @@
       "url": "https://network.bepress.com",
       "verifiedOn": "2026-09-20",
       "haystack": "digital commons network open access repositories thesis-archives institutional repository content across universities.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "freemium",
+      "category": "literature",
+      "description": "Publication and citation search with free personal use and exports of up to 500 records.",
+      "id": "dimensions",
+      "isOpenSource": false,
+      "name": "Dimensions",
+      "note": "Analytics tiers are licensed by institutions.",
+      "platform": [
+        "web"
+      ],
+      "requiresAccount": true,
+      "tags": [
+        "database",
+        "citations",
+        "papers"
+      ],
+      "thesisStages": [
+        "search",
+        "map"
+      ],
+      "url": "https://app.dimensions.ai",
+      "verifiedOn": "2026-09-20",
+      "haystack": "dimensions database citations papers literature publication and citation search with free personal use and exports of up to 500 records.",
       "icon": {
         "kind": "category"
       },
@@ -10610,10 +10626,11 @@
     {
       "access": "free",
       "category": "writing",
-      "description": "Self-hosted collaborative LaTeX with tracked changes. Single maintainer.",
+      "description": "Self-hosted collaborative LaTeX editor with tracked changes and comments.",
       "id": "flowtex",
       "isOpenSource": true,
       "name": "FlowTex",
+      "note": "Single maintainer, started in March 2026. The README says MIT, but the repository has no licence file.",
       "platform": [
         "web"
       ],
@@ -10628,7 +10645,7 @@
       ],
       "url": "https://github.com/stolucc/flowtex",
       "verifiedOn": "2026-09-20",
-      "haystack": "flowtex latex editor self-hosted writing self-hosted collaborative latex with tracked changes. single maintainer.",
+      "haystack": "flowtex latex editor self-hosted writing self-hosted collaborative latex editor with tracked changes and comments.",
       "icon": {
         "kind": "category"
       },
@@ -10846,6 +10863,9 @@
       ],
       "tags": [
         "git"
+      ],
+      "thesisStages": [
+        "experiment"
       ],
       "url": "https://git-scm.com",
       "verifiedOn": "2026-09-20",
@@ -11147,6 +11167,7 @@
       "id": "gpt-researcher",
       "isOpenSource": true,
       "name": "GPT Researcher",
+      "note": "Runs on your machine with your own LLM API key, billed by the provider.",
       "platform": [
         "cli"
       ],
@@ -11196,7 +11217,7 @@
       "access": "free",
       "brandIcon": "Gradio",
       "category": "ml",
-      "description": "Quick demo UI for a trained model at the defense.",
+      "description": "Quick demo UI for a trained model in the final presentation.",
       "id": "gradio",
       "isOpenSource": true,
       "name": "Gradio",
@@ -11212,7 +11233,7 @@
       ],
       "url": "https://www.gradio.app",
       "verifiedOn": "2026-09-20",
-      "haystack": "gradio demo python ml quick demo ui for a trained model at the defense.",
+      "haystack": "gradio demo python ml quick demo ui for a trained model in the final presentation.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/gradio.svg"
@@ -11542,6 +11563,38 @@
     },
     {
       "access": "free",
+      "aliases": [
+        "Papers with Code"
+      ],
+      "brandIcon": "Hugging Face",
+      "category": "ml",
+      "description": "Trending ML papers linked to their code, models, and datasets.",
+      "id": "hugging-face-papers",
+      "isOpenSource": false,
+      "name": "Hugging Face Papers",
+      "note": "Replaces Papers with Code, which closed in July 2025 without its leaderboards.",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "papers",
+        "code",
+        "benchmark"
+      ],
+      "thesisStages": [
+        "frame"
+      ],
+      "url": "https://huggingface.co/papers",
+      "verifiedOn": "2026-09-20",
+      "haystack": "hugging face papers papers with code papers code benchmark ml trending ml papers linked to their code, models, and datasets.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/hugging-face-papers.svg"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "free",
       "category": "ml",
       "description": "Experiment configuration as files, not code edits.",
       "id": "hydra",
@@ -11702,13 +11755,13 @@
       "thesisStages": [
         "map"
       ],
-      "url": "https://inciteful.xyz",
+      "url": "https://incitefulmed.com/academic",
       "verifiedOn": "2026-09-20",
       "haystack": "inciteful citation graph mapping literature finds bridge paths between two papers.",
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "redirect"
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",
@@ -12114,6 +12167,7 @@
       "id": "languagetool",
       "isOpenSource": true,
       "name": "LanguageTool",
+      "note": "The browser extension is Premium only; the website checker stays free with limits, and a self-hosted server still works.",
       "platform": [
         "web",
         "desktop"
@@ -12301,6 +12355,33 @@
         "light": "/resources/icons/linear.svg"
       },
       "linkStatus": "ok"
+    },
+    {
+      "access": "free",
+      "category": "references",
+      "description": "Zotero plugin that fills missing DOIs and fixes item metadata before you cite.",
+      "id": "linter-for-zotero",
+      "isOpenSource": true,
+      "name": "Linter for Zotero",
+      "platform": [
+        "desktop"
+      ],
+      "tags": [
+        "doi",
+        "zotero",
+        "plugin"
+      ],
+      "thesisStages": [
+        "cite"
+      ],
+      "url": "https://github.com/northword/zotero-format-metadata",
+      "verifiedOn": "2026-09-20",
+      "haystack": "linter for zotero doi zotero plugin references zotero plugin that fills missing dois and fixes item metadata before you cite.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked",
+      "repoId": "northword-zotero-format-metadata"
     },
     {
       "access": "freemium",
@@ -12787,7 +12868,7 @@
       "id": "napkin",
       "isOpenSource": false,
       "name": "Napkin",
-      "note": "Free plan has weekly AI credits with PNG and PDF export.",
+      "note": "The free plan has 500 AI credits a week, PNG and PDF export, and Napkin branding.",
       "platform": [
         "web"
       ],
@@ -12880,6 +12961,31 @@
       "url": "https://naif.jpl.nasa.gov/naif/toolkit.html",
       "verifiedOn": "2026-09-20",
       "haystack": "nasa spice toolkit spice geometry mission satellite observation geometry for mission planning.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "ok"
+    },
+    {
+      "access": "free",
+      "category": "thesis-archives",
+      "description": "Global thesis library network.",
+      "id": "ndltd",
+      "isOpenSource": false,
+      "name": "NDLTD",
+      "note": "Its Global ETD Search now sends you to OATD.",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "theses"
+      ],
+      "thesisStages": [
+        "prior-theses"
+      ],
+      "url": "https://ndltd.org",
+      "verifiedOn": "2026-09-20",
+      "haystack": "ndltd theses thesis-archives global thesis library network.",
       "icon": {
         "kind": "category"
       },
@@ -13059,7 +13165,7 @@
       "access": "free",
       "brandIcon": "OBS",
       "category": "multimedia",
-      "description": "Record lab demos and defense dry runs.",
+      "description": "Record lab demos and rehearsals of the final presentation.",
       "id": "obs-studio",
       "isOpenSource": true,
       "name": "OBS Studio",
@@ -13074,7 +13180,7 @@
       ],
       "url": "https://obsproject.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "obs studio recording multimedia record lab demos and defense dry runs.",
+      "haystack": "obs studio recording multimedia record lab demos and rehearsals of the final presentation.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/obs-studio.svg"
@@ -13186,6 +13292,37 @@
     },
     {
       "access": "free",
+      "brandIcon": "Ollama",
+      "category": "ai-assistants",
+      "description": "Runs open-weight language models on your own machine, so drafts and data never leave it.",
+      "id": "ollama",
+      "isOpenSource": true,
+      "name": "Ollama",
+      "note": "Larger models need a recent GPU or plenty of memory.",
+      "platform": [
+        "desktop",
+        "cli"
+      ],
+      "tags": [
+        "llm",
+        "local",
+        "privacy"
+      ],
+      "thesisStages": [
+        "experiment",
+        "write"
+      ],
+      "url": "https://ollama.com",
+      "verifiedOn": "2026-09-20",
+      "haystack": "ollama llm local privacy ai-assistants runs open-weight language models on your own machine, so drafts and data never leave it.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/ollama.svg"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "free",
       "aliases": [
         "INET"
       ],
@@ -13200,6 +13337,9 @@
       ],
       "tags": [
         "simulation"
+      ],
+      "thesisStages": [
+        "experiment"
       ],
       "url": "https://omnetpp.org",
       "verifiedOn": "2026-09-20",
@@ -13255,30 +13395,6 @@
         "kind": "category"
       },
       "linkStatus": "redirect"
-    },
-    {
-      "access": "free",
-      "category": "literature",
-      "description": "Open copy finder with a request flow.",
-      "id": "open-access-button",
-      "isOpenSource": true,
-      "name": "Open Access Button",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "open access"
-      ],
-      "thesisStages": [
-        "retrieve"
-      ],
-      "url": "https://openaccessbutton.org",
-      "verifiedOn": "2026-09-20",
-      "haystack": "open access button open access literature open copy finder with a request flow.",
-      "icon": {
-        "kind": "category"
-      },
-      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -13408,11 +13524,11 @@
     {
       "access": "free",
       "category": "writing",
-      "description": "Multi-agent draft generator with citation checks. A drafting aid, not a ghostwriter.",
+      "description": "Multi-agent draft generator that checks each citation against Crossref and OpenAlex.",
       "id": "opendraft",
       "isOpenSource": true,
       "name": "OpenDraft",
-      "note": "Check the department authorship rules before using AI-drafted text in a submission.",
+      "note": "A drafting aid, not a ghostwriter. Check the department authorship rules before using AI-drafted text in a submission.",
       "platform": [
         "cli"
       ],
@@ -13425,15 +13541,15 @@
       "thesisStages": [
         "write"
       ],
-      "url": "https://github.com/PhilioAI/opendraft",
+      "url": "https://github.com/federicodeponte/opendraft",
       "verification": "pending",
       "verifiedOn": "2026-09-20",
-      "haystack": "opendraft ai drafting writing multi-agent draft generator with citation checks. a drafting aid, not a ghostwriter.",
+      "haystack": "opendraft ai drafting writing multi-agent draft generator that checks each citation against crossref and openalex.",
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "ok",
-      "repoId": "philioai-opendraft"
+      "linkStatus": "unchecked",
+      "repoId": "federicodeponte-opendraft"
     },
     {
       "access": "free",
@@ -13478,35 +13594,6 @@
       },
       "linkStatus": "ok",
       "repoId": "openocd-org-openocd"
-    },
-    {
-      "access": "free",
-      "category": "writing",
-      "description": "Local-first LaTeX workspace with AI assistance.",
-      "id": "openprism",
-      "isOpenSource": true,
-      "name": "OpenPrism",
-      "platform": [
-        "desktop"
-      ],
-      "privacyNote": "Do not upload unpublished thesis material without your advisor's approval.",
-      "status": "experimental",
-      "tags": [
-        "latex",
-        "editor",
-        "ai"
-      ],
-      "thesisStages": [
-        "write"
-      ],
-      "url": "https://github.com/OpenDCAI/OpenPrism",
-      "verifiedOn": "2026-09-20",
-      "haystack": "openprism latex editor ai writing local-first latex workspace with ai assistance.",
-      "icon": {
-        "kind": "category"
-      },
-      "linkStatus": "ok",
-      "repoId": "opendcai-openprism"
     },
     {
       "access": "free",
@@ -13723,37 +13810,10 @@
     },
     {
       "access": "free",
-      "category": "ml",
-      "description": "Papers paired with implementations. Confirm the site still resolves.",
-      "id": "papers-with-code",
-      "isOpenSource": false,
-      "name": "Papers with Code",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "papers",
-        "code",
-        "benchmark"
-      ],
-      "thesisStages": [
-        "frame"
-      ],
-      "url": "https://paperswithcode.com",
-      "verification": "pending",
-      "verifiedOn": "2026-09-20",
-      "haystack": "papers with code papers code benchmark ml papers paired with implementations. confirm the site still resolves.",
-      "icon": {
-        "kind": "category"
-      },
-      "linkStatus": "redirect"
-    },
-    {
-      "access": "freemium",
       "category": "review",
       "description": "Protocol-driven review workspace.",
       "id": "parsifal",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "name": "Parsifal",
       "platform": [
         "web"
@@ -13767,7 +13827,6 @@
         "screen"
       ],
       "url": "https://parsif.al",
-      "verification": "pending",
       "verifiedOn": "2026-09-20",
       "haystack": "parsifal screening protocol review protocol-driven review workspace.",
       "icon": {
@@ -13913,11 +13972,11 @@
       "access": "freemium",
       "brandIcon": "Pitch",
       "category": "presentations",
-      "description": "Collaborative deck editor with AI drafting and PowerPoint export.",
+      "description": "Collaborative deck editor with AI drafting.",
       "id": "pitch",
       "isOpenSource": false,
       "name": "Pitch",
-      "note": "Free plan includes unlimited presentations and 100 one-time AI credits.",
+      "note": "The free plan includes unlimited presentations and 500 one-time AI credits; PowerPoint export needs Plus.",
       "platform": [
         "web",
         "desktop"
@@ -13934,7 +13993,7 @@
       ],
       "url": "https://pitch.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "pitch slides deck collaboration presentations collaborative deck editor with ai drafting and powerpoint export.",
+      "haystack": "pitch slides deck collaboration presentations collaborative deck editor with ai drafting.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/pitch.svg"
@@ -14139,6 +14198,34 @@
       "linkStatus": "ok"
     },
     {
+      "access": "paid",
+      "aliases": [
+        "PQDT"
+      ],
+      "category": "thesis-archives",
+      "description": "The largest dissertation database, usually reached through a university library.",
+      "id": "proquest-dissertations",
+      "isOpenSource": false,
+      "name": "ProQuest Dissertations & Theses Global",
+      "note": "Ask the library whether your account includes it.",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "theses"
+      ],
+      "thesisStages": [
+        "prior-theses"
+      ],
+      "url": "https://about.proquest.com/en/products-services/pqdtglobal",
+      "verifiedOn": "2026-09-20",
+      "haystack": "proquest dissertations & theses global pqdt theses thesis-archives the largest dissertation database, usually reached through a university library.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
       "access": "free",
       "category": "data-analysis",
       "description": "SPSS-compatible free alternative.",
@@ -14159,6 +14246,33 @@
         "kind": "category"
       },
       "linkStatus": "redirect"
+    },
+    {
+      "access": "free",
+      "category": "literature",
+      "description": "Desktop app that pulls citation data from several sources to check venues and authors.",
+      "id": "publish-or-perish",
+      "isOpenSource": false,
+      "name": "Publish or Perish",
+      "note": "Windows and macOS.",
+      "platform": [
+        "desktop"
+      ],
+      "tags": [
+        "citations",
+        "metrics"
+      ],
+      "thesisStages": [
+        "frame",
+        "search"
+      ],
+      "url": "https://harzing.com/resources/publish-or-perish",
+      "verifiedOn": "2026-09-20",
+      "haystack": "publish or perish citations metrics literature desktop app that pulls citation data from several sources to check venues and authors.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",
@@ -14769,31 +14883,31 @@
     },
     {
       "access": "free",
-      "category": "writing",
-      "description": "Agent skill that walks a paper section by section.",
-      "id": "scholarly-writing-skill",
-      "isOpenSource": true,
-      "name": "Scholarly (writing skill)",
+      "category": "literature",
+      "description": "Daily arXiv and conference paper picks, trained on your own ratings.",
+      "id": "scholar-inbox",
+      "isOpenSource": false,
+      "name": "Scholar Inbox",
+      "note": "Run by the University of Tübingen.",
       "platform": [
-        "cli"
+        "web"
       ],
-      "privacyNote": "Do not upload unpublished thesis material without your advisor's approval.",
-      "status": "experimental",
+      "requiresAccount": true,
       "tags": [
-        "ai",
-        "writing"
+        "alerts",
+        "arxiv",
+        "papers"
       ],
       "thesisStages": [
-        "write"
+        "search"
       ],
-      "url": "https://github.com/ShiyangZheng/scholarly",
+      "url": "https://www.scholar-inbox.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "scholarly (writing skill) ai writing writing agent skill that walks a paper section by section.",
+      "haystack": "scholar inbox alerts arxiv papers literature daily arxiv and conference paper picks, trained on your own ratings.",
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "ok",
-      "repoId": "shiyangzheng-scholarly"
+      "linkStatus": "unchecked"
     },
     {
       "access": "freemium",
@@ -14820,6 +14934,32 @@
         "kind": "category"
       },
       "linkStatus": "broken"
+    },
+    {
+      "access": "free",
+      "category": "data-analysis",
+      "description": "Matplotlib styles sized for IEEE columns, so figures match the page without rework.",
+      "id": "scienceplots",
+      "isOpenSource": true,
+      "name": "SciencePlots",
+      "platform": [
+        "library"
+      ],
+      "tags": [
+        "figures",
+        "matplotlib",
+        "ieee"
+      ],
+      "thesisStages": [
+        "analyse"
+      ],
+      "url": "https://github.com/garrettj403/SciencePlots",
+      "verifiedOn": "2026-09-20",
+      "haystack": "scienceplots figures matplotlib ieee data-analysis matplotlib styles sized for ieee columns, so figures match the page without rework.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",
@@ -14880,12 +15020,13 @@
       "linkStatus": "ok"
     },
     {
-      "access": "freemium",
+      "access": "paid",
       "category": "literature",
       "description": "Whether later work supported or disputed a claim.",
       "id": "scite",
       "isOpenSource": false,
       "name": "scite",
+      "note": "A free account covers public data only. Paid plans start with a 7-day trial, and many libraries license it.",
       "platform": [
         "web"
       ],
@@ -15367,6 +15508,32 @@
     },
     {
       "access": "free",
+      "category": "integrity-archiving",
+      "description": "Permanent archive of public code repositories with stable identifiers to cite.",
+      "id": "software-heritage",
+      "isOpenSource": true,
+      "name": "Software Heritage",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "archive",
+        "code",
+        "citation"
+      ],
+      "thesisStages": [
+        "integrity"
+      ],
+      "url": "https://www.softwareheritage.org",
+      "verifiedOn": "2026-09-20",
+      "haystack": "software heritage archive code citation integrity-archiving permanent archive of public code repositories with stable identifiers to cite.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "free",
       "category": "dsp",
       "description": "Layered audio analysis with spectrogram and pitch.",
       "id": "sonic-visualiser",
@@ -15531,6 +15698,32 @@
       "linkStatus": "redirect"
     },
     {
+      "access": "free",
+      "category": "ml",
+      "description": "Turns a Python script into an interactive demo page for the final presentation.",
+      "id": "streamlit",
+      "isOpenSource": true,
+      "name": "Streamlit",
+      "platform": [
+        "library",
+        "web"
+      ],
+      "tags": [
+        "demo",
+        "python"
+      ],
+      "thesisStages": [
+        "defend"
+      ],
+      "url": "https://streamlit.io",
+      "verifiedOn": "2026-09-20",
+      "haystack": "streamlit demo python ml turns a python script into an interactive demo page for the final presentation.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
       "access": "freemium",
       "category": "math",
       "description": "Step-by-step solver for homework checks.",
@@ -15678,6 +15871,10 @@
       "tags": [
         "tracking",
         "visualiser"
+      ],
+      "thesisStages": [
+        "experiment",
+        "analyse"
       ],
       "url": "https://www.tensorflow.org/tensorboard",
       "verifiedOn": "2026-09-20",
@@ -15846,6 +16043,35 @@
         "kind": "category"
       },
       "linkStatus": "ok"
+    },
+    {
+      "access": "free",
+      "aliases": [
+        "Lens.org"
+      ],
+      "category": "literature",
+      "description": "Free index of scholarly works and patents, useful for prior art on engineering topics.",
+      "id": "lens",
+      "isOpenSource": false,
+      "name": "The Lens",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "database",
+        "patents",
+        "papers"
+      ],
+      "thesisStages": [
+        "search"
+      ],
+      "url": "https://www.lens.org",
+      "verifiedOn": "2026-09-20",
+      "haystack": "the lens lens.org database patents papers literature free index of scholarly works and patents, useful for prior art on engineering topics.",
+      "icon": {
+        "kind": "category"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",
@@ -16120,6 +16346,34 @@
     },
     {
       "access": "free",
+      "brandIcon": "UV",
+      "category": "dev",
+      "description": "Fast Python environments with a lockfile, so every experiment reruns on the same packages.",
+      "id": "uv",
+      "isOpenSource": true,
+      "name": "uv",
+      "platform": [
+        "cli"
+      ],
+      "tags": [
+        "python",
+        "environments",
+        "reproducibility"
+      ],
+      "thesisStages": [
+        "experiment"
+      ],
+      "url": "https://docs.astral.sh/uv",
+      "verifiedOn": "2026-09-20",
+      "haystack": "uv python environments reproducibility dev fast python environments with a lockfile, so every experiment reruns on the same packages.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/uv.svg"
+      },
+      "linkStatus": "unchecked"
+    },
+    {
+      "access": "free",
       "category": "embedded",
       "description": "Browser multi-board emulator, new in 2026.",
       "id": "velxio",
@@ -16202,6 +16456,7 @@
       "id": "weights-and-biases",
       "isOpenSource": false,
       "name": "Weights and Biases",
+      "note": "Now part of CoreWeave Forge; the academic licence is free with a school email.",
       "platform": [
         "web",
         "library"
@@ -16338,33 +16593,6 @@
       },
       "linkStatus": "redirect",
       "repoId": "districtdatalabs-yellowbrick"
-    },
-    {
-      "access": "free",
-      "category": "references",
-      "description": "Fetches and verifies DOIs for imported items.",
-      "id": "zotero-shortdoi",
-      "isOpenSource": true,
-      "name": "Zotero DOI Manager",
-      "platform": [
-        "desktop"
-      ],
-      "tags": [
-        "doi",
-        "zotero",
-        "plugin"
-      ],
-      "thesisStages": [
-        "cite"
-      ],
-      "url": "https://github.com/bwiernik/zotero-shortdoi",
-      "verifiedOn": "2026-09-20",
-      "haystack": "zotero doi manager doi zotero plugin references fetches and verifies dois for imported items.",
-      "icon": {
-        "kind": "category"
-      },
-      "linkStatus": "ok",
-      "repoId": "bwiernik-zotero-shortdoi"
     },
     {
       "access": "free",

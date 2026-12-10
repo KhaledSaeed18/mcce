@@ -19,7 +19,7 @@ const HOME_THESIS_CARD_COPY: Record<
   },
   "/thesis/resources": {
     description:
-      "From framing the topic to the defense, with a first pick and alternates for every step.",
+      "From framing the topic to the final presentation, with a first pick and alternates for every step.",
     label: "See the resources",
     title: "Tools for each stage",
   },
