@@ -35,6 +35,7 @@ import {
 } from "@/config/resources/copy";
 import { PROGRAM_OFFICIAL_POS_URL, PROGRAM_OFFICIAL_URL } from "@/config/site";
 import { DRIVE_SOURCES } from "@/config/sources";
+import type { ThesisSectionPath } from "@/config/thesis";
 import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
 
 /** The command palette shows a shortlist; the search page is where everything is. */
@@ -217,20 +218,22 @@ const RESOURCE_ENTRIES: NavEntry[] = [
 ];
 
 /** Also the thesis section's tabs and the home page's thesis cards. */
-export const THESIS_NAV_ENTRIES: NavPageEntry[] = [
-  {
-    description: "CENG695A and CENG695B: rules, chapters, and finding a topic.",
-    icon: BookOpenTextIcon,
-    label: "Guide",
-    to: THESIS_GUIDE_PATH,
-  },
-  {
-    description: "The tools for each stage, from the topic to the defense.",
-    icon: RouteIcon,
-    label: "Resources",
-    to: THESIS_RESOURCES_PATH,
-  },
-];
+export const THESIS_NAV_ENTRIES: (NavPageEntry & { to: ThesisSectionPath })[] =
+  [
+    {
+      description:
+        "CENG695A and CENG695B: rules, chapters, and finding a topic.",
+      icon: BookOpenTextIcon,
+      label: "Guide",
+      to: THESIS_GUIDE_PATH,
+    },
+    {
+      description: "The tools for each stage, from the topic to the defense.",
+      icon: RouteIcon,
+      label: "Resources",
+      to: THESIS_RESOURCES_PATH,
+    },
+  ];
 
 const SITE_ENTRIES: NavEntry[] = [
   {
