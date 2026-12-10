@@ -15,7 +15,8 @@ This site is not an official LIU page. For admissions, curriculum, and official 
 - Tuition planner: per semester credit loads turned into semester and year totals in USD and LBP, with registration, NSSF, financial aid, and an exchange rate you set. Exports as PDF, CSV, or JSON.
 - Admissions guide: required documents, fees, and separate steps for LIU and non-LIU bachelor graduates.
 - PDF editor: open any indexed PDF in the browser to draw, add text, boxes, and circles, then rotate, reorder, copy, or remove pages and save a copy. Markup stays on the device and the file in Drive is never changed. Needs a desktop-width screen.
-- Tools directory: about 400 external tools in 26 categories, a thesis toolkit in stage order, and an index of about 280 open source repositories.
+- Thesis section: a guide to the master thesis (CENG695A and CENG695B), from eligibility and grading to the template chapters, finding a topic, and the literature review, and the tools for each thesis stage in order.
+- Tools directory: about 400 external tools in 26 categories and an index of about 280 open source repositories.
 - Recently added: what each sync picked up, with an RSS feed at https://mcce.khaledsaeed.tech/feed.xml.
 - Works offline once visited, installs as an app, and needs no account.
 
@@ -79,6 +80,8 @@ Direct links to the shared folder for each semester. Files open in Google Drive.
 - [Past exams](https://mcce.khaledsaeed.tech/exams): Past exams and quizzes pulled out of the course folders.
 - [Plan of study](https://mcce.khaledsaeed.tech/plan-of-study): The full two-year curriculum, semester by semester.
 - [GPA calculator](https://mcce.khaledsaeed.tech/gpa-calculator): Calculate a GPA against the program's grading scale.
+- [Thesis guide](https://mcce.khaledsaeed.tech/thesis): How the master thesis runs over CENG695A and CENG695B: eligibility, deliverables and grading, the template chapters, finding a topic, and the literature review.
+- [Thesis resources](https://mcce.khaledsaeed.tech/thesis/resources): Tools for CENG695A and CENG695B in thesis order, from framing the topic to the defense.
 - [Admissions guide](https://mcce.khaledsaeed.tech/admissions): Graduate admissions requirements, LIU and non-LIU tracks, and official contacts.
 - [Tuition and fees](https://mcce.khaledsaeed.tech/tuition-fees): Reference tuition numbers and a year fee planner for the program, with financial aid.
 - [Recently added](https://mcce.khaledsaeed.tech/recent): Files the most recent syncs picked up, grouped by course.
@@ -89,7 +92,6 @@ Direct links to the shared folder for each semester. Files open in Google Drive.
 - [Drive folders](https://mcce.khaledsaeed.tech/links): Direct Google Drive folders for all four semesters, with the courses in each.
 - [CCE undergraduate programs](https://mcce.khaledsaeed.tech/cce): Reference page for the department's two bachelor programs, CENG and TENG.
 - [Tools](https://mcce.khaledsaeed.tech/resources): A curated directory of external tools for MCCE students, grouped by task, each with its cost up front.
-- [Thesis toolkit](https://mcce.khaledsaeed.tech/resources/thesis): Tools for CENG695A and CENG695B in thesis order, from framing the topic to the defense.
 - [Open source index](https://mcce.khaledsaeed.tech/resources/open-source): Public GitHub repositories for coursework and thesis work, with licence class and maintenance state.
 
 ## Admissions

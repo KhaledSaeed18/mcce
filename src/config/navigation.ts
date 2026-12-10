@@ -18,6 +18,7 @@ import {
   MailIcon,
   MapIcon,
   NetworkIcon,
+  RouteIcon,
   ScaleIcon,
   SearchIcon,
   ShieldQuestionIcon,
@@ -31,14 +32,19 @@ import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
   RESOURCES_STUDENT_PATH,
-  RESOURCES_THESIS_PATH,
 } from "@/config/resources/copy";
 import { PROGRAM_OFFICIAL_POS_URL, PROGRAM_OFFICIAL_URL } from "@/config/site";
 import { DRIVE_SOURCES } from "@/config/sources";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
+import type { ThesisSectionPath } from "@/config/thesis";
+import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
 
 /** The command palette shows a shortlist; the search page is where everything is. */
 export const COMMAND_RESULT_LIMIT = 8;
+
+export const COMMAND_PALETTE_LABEL = "Search pages, files, and folders";
+
+/** Pages sit above the file results, so they get a shorter list. */
+export const COMMAND_PAGE_LIMIT = 4;
 
 /** Bare "d", or Cmd/Ctrl+Shift+D, toggles light and dark. */
 export const THEME_HOTKEY_KEY = "d";
@@ -52,29 +58,34 @@ export type NavRoute =
   | "/saved"
   | "/admissions"
   | "/thesis"
+  | "/thesis/resources"
   | "/tuition-fees"
   | "/plan-of-study"
   | "/gpa-calculator"
   | "/cce"
   | "/editor"
   | "/resources"
-  | "/resources/thesis"
   | "/resources/open-source"
   | "/resources/student"
   | "/about"
   | "/faq"
   | "/contact"
   | "/legal"
+  | "/links"
   | "/sitemap";
 
 interface NavEntryBase {
   description: string;
   icon: LucideIcon;
+  /** Extra words the command palette matches, for terms the label and description leave out. */
+  keywords?: string[];
   label: string;
 }
 
+export type NavPageEntry = NavEntryBase & { to: NavRoute };
+
 export type NavEntry =
-  | (NavEntryBase & { to: NavRoute })
+  | NavPageEntry
   | (NavEntryBase & { folderId: string; to: "/browse/$folderId" })
   | (NavEntryBase & { href: string });
 
@@ -167,12 +178,6 @@ const PROGRAM_ENTRIES: NavEntry[] = [
     to: "/admissions",
   },
   {
-    description: "CENG695A and CENG695B: rules, chapters, and finding a topic.",
-    icon: BookOpenTextIcon,
-    label: "Thesis guide",
-    to: THESIS_GUIDE_PATH,
-  },
-  {
     description: "The CENG and TENG bachelor programs in the same department.",
     icon: LibraryIcon,
     label: "CCE undergraduate",
@@ -206,12 +211,6 @@ const RESOURCE_ENTRIES: NavEntry[] = [
     to: RESOURCES_PAGE_PATH,
   },
   {
-    description: "CENG695A and CENG695B in order, one tool at a time.",
-    icon: GraduationCapIcon,
-    label: "Thesis toolkit",
-    to: RESOURCES_THESIS_PATH,
-  },
-  {
     description: "Free student plans, each with its claim steps.",
     icon: BadgeCheckIcon,
     label: "Student plans",
@@ -224,6 +223,26 @@ const RESOURCE_ENTRIES: NavEntry[] = [
     to: RESOURCES_OPEN_SOURCE_PATH,
   },
 ];
+
+/** Also the home page's thesis cards and the thesis footer column. */
+export const THESIS_NAV_ENTRIES: (NavPageEntry & { to: ThesisSectionPath })[] =
+  [
+    {
+      description:
+        "CENG695A and CENG695B: rules, chapters, and finding a topic.",
+      icon: BookOpenTextIcon,
+      keywords: ["eligibility", "grading", "supervisor", "template"],
+      label: "Guide",
+      to: THESIS_GUIDE_PATH,
+    },
+    {
+      description: "The tools for each stage, from the topic to the defense.",
+      icon: RouteIcon,
+      keywords: ["tools", "software", "screening", "citing"],
+      label: "Resources",
+      to: THESIS_RESOURCES_PATH,
+    },
+  ];
 
 const SITE_ENTRIES: NavEntry[] = [
   {
@@ -259,6 +278,15 @@ const SITE_ENTRIES: NavEntry[] = [
   },
 ];
 
+export const THESIS_NAV_GROUP: NavGroup = {
+  color: "chart-2",
+  entries: THESIS_NAV_ENTRIES,
+  icon: GraduationCapIcon,
+  label: "Thesis",
+  tagline: "One project over two terms, and what helps at each stage.",
+  value: "thesis",
+};
+
 export const NAV_GROUPS: NavGroup[] = [
   {
     color: "chart-1",
@@ -285,6 +313,7 @@ export const NAV_GROUPS: NavGroup[] = [
       "A PDF editor built in, plus outside tools with what each one costs.",
     value: "resources",
   },
+  THESIS_NAV_GROUP,
   {
     color: "chart-5",
     entries: SITE_ENTRIES,

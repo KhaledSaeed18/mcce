@@ -4,47 +4,26 @@ import {
   CompassIcon,
   ExternalLinkIcon,
   FolderTreeIcon,
+  GraduationCapIcon,
   ScaleIcon,
   ToolCaseIcon,
 } from "lucide-react";
 import type { COURSE_CARD_COLORS } from "@/config/courses";
 import { LINKS_NAV_LABEL } from "@/config/links";
+import type { NavRoute } from "@/config/navigation";
 import { EDITOR_PATH } from "@/config/pdf-editor";
 import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
   RESOURCES_STUDENT_PATH,
-  RESOURCES_THESIS_PATH,
 } from "@/config/resources/copy";
 import { DRIVE_SOURCES } from "@/config/sources";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
+import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
 
 export interface SitemapEntry {
   description: string;
   label: string;
-  to:
-    | "/"
-    | "/search"
-    | "/course"
-    | "/exams"
-    | "/recent"
-    | "/saved"
-    | "/admissions"
-    | "/thesis"
-    | "/tuition-fees"
-    | "/plan-of-study"
-    | "/gpa-calculator"
-    | "/cce"
-    | "/editor"
-    | "/resources"
-    | "/resources/thesis"
-    | "/resources/open-source"
-    | "/resources/student"
-    | "/about"
-    | "/faq"
-    | "/contact"
-    | "/legal"
-    | "/links";
+  to: NavRoute;
 }
 
 export interface SitemapBrowseEntry {
@@ -132,12 +111,6 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
       },
       {
         description:
-          "How CENG695A and CENG695B run: eligibility, deliverables, the template chapters, topic selection, and the literature review.",
-        label: "Thesis guide",
-        to: THESIS_GUIDE_PATH,
-      },
-      {
-        description:
           "The CENG and TENG bachelor programs in the same department, with the full plan of study.",
         label: "CCE undergraduate programs",
         to: "/cce",
@@ -163,12 +136,6 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
         to: RESOURCES_PAGE_PATH,
       },
       {
-        description:
-          "The thesis stage by stage, from framing the topic to the defense.",
-        label: "Thesis toolkit",
-        to: RESOURCES_THESIS_PATH,
-      },
-      {
         description: "Free student plans with claim steps and renewal terms.",
         label: "Student plans",
         to: RESOURCES_STUDENT_PATH,
@@ -183,6 +150,26 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
     icon: ToolCaseIcon,
     label: "Resources",
     value: "resources",
+  },
+  {
+    color: "chart-2",
+    entries: [
+      {
+        description:
+          "How CENG695A and CENG695B run: eligibility, deliverables, the template chapters, topic selection, and the literature review.",
+        label: "Thesis guide",
+        to: THESIS_GUIDE_PATH,
+      },
+      {
+        description:
+          "The thesis stage by stage, from framing the topic to the defense.",
+        label: "Thesis resources",
+        to: THESIS_RESOURCES_PATH,
+      },
+    ],
+    icon: GraduationCapIcon,
+    label: "Thesis",
+    value: "thesis",
   },
   {
     color: "chart-5",

@@ -1,3 +1,4 @@
+import { THESIS_GUIDE_PATH } from "../../src/config/thesis";
 import type { CurriculumCourse } from "../../src/lib/curriculum/types";
 import { ROOT_README_NAME } from "./config";
 import type { ReadmeContext, SemesterFolder } from "./context";
@@ -46,7 +47,7 @@ function courseLinks(ctx: ReadmeContext, course: CurriculumCourse): string {
       links.push(sitePage(`/exams#${course.code}`, "Past exams"));
     }
   } else if (course.kind === "thesis") {
-    links.push(sitePage("/resources/thesis", "Thesis guide"));
+    links.push(sitePage(THESIS_GUIDE_PATH, "Thesis guide"));
   }
   return links.filter(Boolean).join(" | ");
 }

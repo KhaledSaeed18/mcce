@@ -1,43 +1,20 @@
 import { LINKS_NAV_LABEL } from "@/config/links";
+import type { NavRoute } from "@/config/navigation";
+import { THESIS_NAV_ENTRIES } from "@/config/navigation";
 import { EDITOR_PATH } from "@/config/pdf-editor";
 import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
   RESOURCES_STUDENT_PATH,
-  RESOURCES_THESIS_PATH,
 } from "@/config/resources/copy";
 import { PROGRAM_OFFICIAL_URL } from "@/config/site";
 import { DRIVE_SOURCES } from "@/config/sources";
-import { THESIS_GUIDE_PATH } from "@/config/thesis";
 
 export type FooterNavLink =
   | {
       hash?: string;
       label: string;
-      to:
-        | "/"
-        | "/admissions"
-        | "/thesis"
-        | "/tuition-fees"
-        | "/plan-of-study"
-        | "/gpa-calculator"
-        | "/cce"
-        | "/editor"
-        | "/resources"
-        | "/resources/thesis"
-        | "/resources/open-source"
-        | "/resources/student"
-        | "/course"
-        | "/exams"
-        | "/recent"
-        | "/saved"
-        | "/links"
-        | "/about"
-        | "/faq"
-        | "/search"
-        | "/contact"
-        | "/legal"
-        | "/sitemap";
+      to: NavRoute;
     }
   | { folderId: string; label: string; to: "/browse/$folderId" }
   | { href: string; label: string };
@@ -98,16 +75,21 @@ export const FOOTER_NAV_COLUMNS: FooterNavColumn[] = [
       { label: "About MCCE", to: "/about" },
       { label: "CCE undergraduate programs", to: "/cce" },
       { label: "Admissions guide", to: "/admissions" },
-      { label: "Thesis guide", to: THESIS_GUIDE_PATH },
       { label: "PDF editor", to: EDITOR_PATH },
       { label: "Tools", to: RESOURCES_PAGE_PATH },
-      { label: "Thesis toolkit", to: RESOURCES_THESIS_PATH },
       { label: "Student plans", to: RESOURCES_STUDENT_PATH },
       { label: "Open source index", to: RESOURCES_OPEN_SOURCE_PATH },
       { label: "FAQ", to: "/faq" },
       { href: PROGRAM_OFFICIAL_URL, label: "Official program page" },
     ],
     title: "Program",
+  },
+  {
+    links: THESIS_NAV_ENTRIES.map((entry) => ({
+      label: `Thesis ${entry.label.toLowerCase()}`,
+      to: entry.to,
+    })),
+    title: "Thesis",
   },
   {
     links: [

@@ -7,8 +7,7 @@ import {
   WrenchIcon,
 } from "lucide-react";
 import type { COURSE_CARD_COLORS } from "@/config/courses";
-
-export type FeatureRoute = "/about" | "/faq" | "/contact" | "/resources";
+import type { NavRoute } from "@/config/navigation";
 
 export interface FeatureCardItem {
   color: (typeof COURSE_CARD_COLORS)[number];
@@ -16,7 +15,7 @@ export interface FeatureCardItem {
   icon: LucideIcon;
   label: string;
   title: string;
-  to: FeatureRoute;
+  to: NavRoute;
 }
 
 /** Small link tiles in the bottom row of the home feature grid. The search,

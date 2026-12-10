@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { THESIS_GUIDE_ORDER } from "@/config/thesis";
+import { THESIS_GUIDE_ORDER, THESIS_GUIDE_PATH } from "@/config/thesis";
 
 export function ThesisGuideJump() {
   return (
@@ -9,7 +9,7 @@ export function ThesisGuideJump() {
           className="hover:bg-primary rounded border-2 px-2 py-1 text-xs font-medium transition"
           hash={section.id}
           key={section.id}
-          to="."
+          to={THESIS_GUIDE_PATH}
         >
           {section.label}
         </Link>

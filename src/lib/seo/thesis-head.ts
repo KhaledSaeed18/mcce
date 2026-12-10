@@ -1,0 +1,32 @@
+import { SITE_NAME, SITE_URL } from "@/config/site";
+import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
+import { buildPageMeta } from "@/lib/seo/meta";
+import { formatPageTitle } from "@/lib/seo/page-title";
+
+export const THESIS_GUIDE_URL = `${SITE_URL}${THESIS_GUIDE_PATH}`;
+export const THESIS_RESOURCES_URL = `${SITE_URL}${THESIS_RESOURCES_PATH}`;
+
+export function buildThesisGuideHead() {
+  return {
+    links: [{ href: THESIS_GUIDE_URL, rel: "canonical" }],
+    meta: buildPageMeta({
+      description:
+        "The MCCE master thesis at LIU: CENG695A and CENG695B eligibility, deliverables and grading, template chapters, topic selection, and the literature review.",
+      title: formatPageTitle("Master Thesis Guide", SITE_NAME),
+      url: THESIS_GUIDE_URL,
+    }),
+  };
+}
+
+/** Filtered states share the bare canonical, so search engines index one URL. */
+export function buildThesisResourcesHead() {
+  return {
+    links: [{ href: THESIS_RESOURCES_URL, rel: "canonical" }],
+    meta: buildPageMeta({
+      description:
+        "Tools for CENG695A and CENG695B in thesis order: framing, search, screening, citing, experiments, writing, and defense.",
+      title: formatPageTitle("Thesis resources", SITE_NAME),
+      url: THESIS_RESOURCES_URL,
+    }),
+  };
+}

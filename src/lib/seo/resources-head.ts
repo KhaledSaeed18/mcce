@@ -2,14 +2,12 @@ import type { ResourceCategory } from "@/config/resources/categories";
 import {
   RESOURCES_OPEN_SOURCE_PATH,
   RESOURCES_PAGE_PATH,
-  RESOURCES_THESIS_PATH,
 } from "@/config/resources/copy";
 import { SITE_NAME, SITE_URL } from "@/config/site";
 import { buildPageMeta } from "@/lib/seo/meta";
 import { formatPageTitle } from "@/lib/seo/page-title";
 
 export const RESOURCES_URL = `${SITE_URL}${RESOURCES_PAGE_PATH}`;
-export const RESOURCES_THESIS_URL = `${SITE_URL}${RESOURCES_THESIS_PATH}`;
 export const RESOURCES_OPEN_SOURCE_URL = `${SITE_URL}${RESOURCES_OPEN_SOURCE_PATH}`;
 
 const RESOURCES_DESCRIPTION =
@@ -51,18 +49,6 @@ export function buildCategoryHead(
           title: formatPageTitle("Category not found", SITE_NAME),
           url,
         }),
-  };
-}
-
-export function buildThesisHead() {
-  return {
-    links: [{ href: RESOURCES_THESIS_URL, rel: "canonical" }],
-    meta: buildPageMeta({
-      description:
-        "Tools for CENG695A and CENG695B in thesis order: framing, search, screening, citing, experiments, writing, and defense.",
-      title: formatPageTitle("Thesis toolkit", SITE_NAME),
-      url: RESOURCES_THESIS_URL,
-    }),
   };
 }
 

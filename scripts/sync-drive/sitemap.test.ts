@@ -195,7 +195,8 @@ describe("buildSitemapXml", () => {
     "/sitemap",
     "/legal",
     "/resources",
-    "/resources/thesis",
+    "/thesis",
+    "/thesis/resources",
     "/resources/open-source",
     "/resources/dsp",
   ])("lists %s", (path) => {
@@ -216,6 +217,15 @@ describe("buildSitemapXml", () => {
     expect(xml).not.toContain(
       "<loc>https://mcce.khaledsaeed.tech/search</loc>"
     );
+  });
+
+  it("leaves out /resources/thesis, which redirects to /thesis/resources", () => {
+    const xml = buildSitemapXml(
+      makeIndex(nodes, "2026-08-24T06:43:16.162Z"),
+      RESOURCES_DATE
+    );
+
+    expect(lastmodFor(xml, "/resources/thesis")).toBeUndefined();
   });
 
   it("leaves out a course folder, whose canonical is the course page", () => {

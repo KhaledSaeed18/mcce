@@ -1,6 +1,7 @@
 import { SearchIcon } from "lucide-react";
 import { useCallback } from "react";
 import { CommandNodeItem } from "@/components/command-node-item";
+import { CommandPageItem } from "@/components/command-page-item";
 import { Button } from "@/components/ui/button";
 import {
   Command,
@@ -11,14 +12,17 @@ import {
   CommandItem,
   CommandList,
 } from "@/components/ui/command";
+import { COMMAND_PALETTE_LABEL } from "@/config/navigation";
 import { useCommandPalette } from "@/hooks/use-command-palette";
 
 export function CommandPalette() {
   const {
     goToFullSearch,
     goToNode,
+    goToPage,
     handleOpenChange,
     open,
+    pages,
     query,
     recent,
     results,
@@ -33,7 +37,7 @@ export function CommandPalette() {
   return (
     <>
       <Button
-        aria-label="Search files and folders"
+        aria-label={COMMAND_PALETTE_LABEL}
         className="size-8 p-0 lg:size-auto lg:h-8 lg:px-3"
         onClick={handleOpenClick}
         size="sm"
@@ -49,7 +53,7 @@ export function CommandPalette() {
         <Command shouldFilter={false}>
           <CommandInput
             onValueChange={setQuery}
-            placeholder="Search files and folders..."
+            placeholder={`${COMMAND_PALETTE_LABEL}...`}
             value={query}
           />
           <CommandList>
@@ -58,11 +62,13 @@ export function CommandPalette() {
             )}
             {/* The "More" group keeps an item mounted, so CommandEmpty never
                 fires on a fruitless query and this branch has to cover it. */}
-            {Boolean(query.trim()) && results.length === 0 && (
-              <p className="text-muted-foreground py-6 text-center text-sm">
-                No files or folders match "{query}".
-              </p>
-            )}
+            {Boolean(query.trim()) &&
+              results.length === 0 &&
+              pages.length === 0 && (
+                <p className="text-muted-foreground py-6 text-center text-sm">
+                  No pages, files, or folders match "{query}".
+                </p>
+              )}
             {recent.length > 0 && (
               <CommandGroup heading="Recently opened">
                 {recent.map((node) => (
@@ -74,8 +80,19 @@ export function CommandPalette() {
                 ))}
               </CommandGroup>
             )}
+            {pages.length > 0 && (
+              <CommandGroup heading="Pages">
+                {pages.map((match) => (
+                  <CommandPageItem
+                    key={match.entry.to}
+                    match={match}
+                    onSelect={goToPage}
+                  />
+                ))}
+              </CommandGroup>
+            )}
             {results.length > 0 && (
-              <CommandGroup heading="Results">
+              <CommandGroup heading="Files">
                 {results.map((node) => (
                   <CommandNodeItem
                     key={node.id}

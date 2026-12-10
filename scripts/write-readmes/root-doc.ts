@@ -1,4 +1,5 @@
 import { SITE_URL } from "../../src/config/site";
+import { THESIS_GUIDE_PATH } from "../../src/config/thesis";
 import type { DriveSource } from "../../src/lib/drive/types";
 import { ROOT_README_NAME, SOURCE_NOTES } from "./config";
 import type { ReadmeContext } from "./context";
@@ -93,7 +94,7 @@ export function buildRootDoc(
     semesterSections(ctx, source),
     source.year === 2
       ? paragraph(
-          `The master thesis (CENG695A in Fall, CENG695B in Spring) has no shared folder, since every thesis is different. The ${sitePage("/resources/thesis", "thesis guide")} on the site covers each stage and the tools for it.`
+          `The master thesis (CENG695A in Fall, CENG695B in Spring) has no shared folder, since every thesis is different. The ${sitePage(THESIS_GUIDE_PATH, "thesis guide")} on the site covers each part, and the thesis resources list the tools for each stage.`
         )
       : "",
     heading(2, "All semesters"),

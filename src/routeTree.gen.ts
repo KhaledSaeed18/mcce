@@ -35,6 +35,8 @@ import { Route as ResourcesCategoryRouteImport } from './routes/resources.$categ
 import { Route as ResourcesOpenSourceRouteImport } from './routes/resources.open-source'
 import { Route as ResourcesStudentRouteImport } from './routes/resources.student'
 import { Route as ResourcesThesisRouteImport } from './routes/resources.thesis'
+import { Route as ThesisIndexRouteImport } from './routes/thesis.index'
+import { Route as ThesisResourcesRouteImport } from './routes/thesis.resources'
 import { Route as ResourcesStudentIndexRouteImport } from './routes/resources.student.index'
 import { Route as ResourcesStudentPerkIdRouteImport } from './routes/resources.student.$perkId'
 
@@ -168,6 +170,16 @@ const ResourcesThesisRoute = ResourcesThesisRouteImport.update({
   path: '/resources/thesis',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThesisIndexRoute = ThesisIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ThesisRoute,
+} as any)
+const ThesisResourcesRoute = ThesisResourcesRouteImport.update({
+  id: '/resources',
+  path: '/resources',
+  getParentRoute: () => ThesisRoute,
+} as any)
 const ResourcesStudentIndexRoute = ResourcesStudentIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -196,7 +208,7 @@ export interface FileRoutesByFullPath {
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
   '/sitemap': typeof SitemapRoute
-  '/thesis': typeof ThesisRoute
+  '/thesis': typeof ThesisRouteWithChildren
   '/tuition-fees': typeof TuitionFeesRoute
   '/browse/$folderId': typeof BrowseFolderIdRoute
   '/course/$code': typeof CourseCodeRoute
@@ -204,8 +216,10 @@ export interface FileRoutesByFullPath {
   '/resources/open-source': typeof ResourcesOpenSourceRoute
   '/resources/student': typeof ResourcesStudentRouteWithChildren
   '/resources/thesis': typeof ResourcesThesisRoute
+  '/thesis/resources': typeof ThesisResourcesRoute
   '/course/': typeof CourseIndexRoute
   '/resources/': typeof ResourcesIndexRoute
+  '/thesis/': typeof ThesisIndexRoute
   '/resources/student/$perkId': typeof ResourcesStudentPerkIdRoute
   '/resources/student/': typeof ResourcesStudentIndexRoute
 }
@@ -226,15 +240,16 @@ export interface FileRoutesByTo {
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
   '/sitemap': typeof SitemapRoute
-  '/thesis': typeof ThesisRoute
   '/tuition-fees': typeof TuitionFeesRoute
   '/browse/$folderId': typeof BrowseFolderIdRoute
   '/course/$code': typeof CourseCodeRoute
   '/resources/$category': typeof ResourcesCategoryRoute
   '/resources/open-source': typeof ResourcesOpenSourceRoute
   '/resources/thesis': typeof ResourcesThesisRoute
+  '/thesis/resources': typeof ThesisResourcesRoute
   '/course': typeof CourseIndexRoute
   '/resources': typeof ResourcesIndexRoute
+  '/thesis': typeof ThesisIndexRoute
   '/resources/student/$perkId': typeof ResourcesStudentPerkIdRoute
   '/resources/student': typeof ResourcesStudentIndexRoute
 }
@@ -256,7 +271,7 @@ export interface FileRoutesById {
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
   '/sitemap': typeof SitemapRoute
-  '/thesis': typeof ThesisRoute
+  '/thesis': typeof ThesisRouteWithChildren
   '/tuition-fees': typeof TuitionFeesRoute
   '/browse/$folderId': typeof BrowseFolderIdRoute
   '/course/$code': typeof CourseCodeRoute
@@ -264,8 +279,10 @@ export interface FileRoutesById {
   '/resources/open-source': typeof ResourcesOpenSourceRoute
   '/resources/student': typeof ResourcesStudentRouteWithChildren
   '/resources/thesis': typeof ResourcesThesisRoute
+  '/thesis/resources': typeof ThesisResourcesRoute
   '/course/': typeof CourseIndexRoute
   '/resources/': typeof ResourcesIndexRoute
+  '/thesis/': typeof ThesisIndexRoute
   '/resources/student/$perkId': typeof ResourcesStudentPerkIdRoute
   '/resources/student/': typeof ResourcesStudentIndexRoute
 }
@@ -296,8 +313,10 @@ export interface FileRouteTypes {
     | '/resources/open-source'
     | '/resources/student'
     | '/resources/thesis'
+    | '/thesis/resources'
     | '/course/'
     | '/resources/'
+    | '/thesis/'
     | '/resources/student/$perkId'
     | '/resources/student/'
   fileRoutesByTo: FileRoutesByTo
@@ -318,15 +337,16 @@ export interface FileRouteTypes {
     | '/saved'
     | '/search'
     | '/sitemap'
-    | '/thesis'
     | '/tuition-fees'
     | '/browse/$folderId'
     | '/course/$code'
     | '/resources/$category'
     | '/resources/open-source'
     | '/resources/thesis'
+    | '/thesis/resources'
     | '/course'
     | '/resources'
+    | '/thesis'
     | '/resources/student/$perkId'
     | '/resources/student'
   id:
@@ -355,8 +375,10 @@ export interface FileRouteTypes {
     | '/resources/open-source'
     | '/resources/student'
     | '/resources/thesis'
+    | '/thesis/resources'
     | '/course/'
     | '/resources/'
+    | '/thesis/'
     | '/resources/student/$perkId'
     | '/resources/student/'
   fileRoutesById: FileRoutesById
@@ -378,7 +400,7 @@ export interface RootRouteChildren {
   SavedRoute: typeof SavedRoute
   SearchRoute: typeof SearchRoute
   SitemapRoute: typeof SitemapRoute
-  ThesisRoute: typeof ThesisRoute
+  ThesisRoute: typeof ThesisRouteWithChildren
   TuitionFeesRoute: typeof TuitionFeesRoute
   BrowseFolderIdRoute: typeof BrowseFolderIdRoute
   CourseCodeRoute: typeof CourseCodeRoute
@@ -574,6 +596,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResourcesThesisRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/thesis/': {
+      id: '/thesis/'
+      path: '/'
+      fullPath: '/thesis/'
+      preLoaderRoute: typeof ThesisIndexRouteImport
+      parentRoute: typeof ThesisRoute
+    }
+    '/thesis/resources': {
+      id: '/thesis/resources'
+      path: '/resources'
+      fullPath: '/thesis/resources'
+      preLoaderRoute: typeof ThesisResourcesRouteImport
+      parentRoute: typeof ThesisRoute
+    }
     '/resources/student/': {
       id: '/resources/student/'
       path: '/'
@@ -590,6 +626,19 @@ declare module '@tanstack/react-router' {
     }
   }
 }
+
+interface ThesisRouteChildren {
+  ThesisResourcesRoute: typeof ThesisResourcesRoute
+  ThesisIndexRoute: typeof ThesisIndexRoute
+}
+
+const ThesisRouteChildren: ThesisRouteChildren = {
+  ThesisResourcesRoute: ThesisResourcesRoute,
+  ThesisIndexRoute: ThesisIndexRoute,
+}
+
+const ThesisRouteWithChildren =
+  ThesisRoute._addFileChildren(ThesisRouteChildren)
 
 interface ResourcesStudentRouteChildren {
   ResourcesStudentPerkIdRoute: typeof ResourcesStudentPerkIdRoute
@@ -621,7 +670,7 @@ const rootRouteChildren: RootRouteChildren = {
   SavedRoute: SavedRoute,
   SearchRoute: SearchRoute,
   SitemapRoute: SitemapRoute,
-  ThesisRoute: ThesisRoute,
+  ThesisRoute: ThesisRouteWithChildren,
   TuitionFeesRoute: TuitionFeesRoute,
   BrowseFolderIdRoute: BrowseFolderIdRoute,
   CourseCodeRoute: CourseCodeRoute,
