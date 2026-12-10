@@ -72,7 +72,7 @@
       "prior-theses": 7,
       "integrity": 11
     },
-    "generatedAt": "2026-12-10T23:41:32.373Z",
+    "generatedAt": "2026-12-10T23:42:58.007Z",
     "repoCount": 283,
     "toolCount": 409
   },
@@ -11217,7 +11217,7 @@
       "access": "free",
       "brandIcon": "Gradio",
       "category": "ml",
-      "description": "Quick demo UI for a trained model at the defense.",
+      "description": "Quick demo UI for a trained model in the final presentation.",
       "id": "gradio",
       "isOpenSource": true,
       "name": "Gradio",
@@ -11233,7 +11233,7 @@
       ],
       "url": "https://www.gradio.app",
       "verifiedOn": "2026-09-20",
-      "haystack": "gradio demo python ml quick demo ui for a trained model at the defense.",
+      "haystack": "gradio demo python ml quick demo ui for a trained model in the final presentation.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/gradio.svg"
@@ -13165,7 +13165,7 @@
       "access": "free",
       "brandIcon": "OBS",
       "category": "multimedia",
-      "description": "Record lab demos and defense dry runs.",
+      "description": "Record lab demos and rehearsals of the final presentation.",
       "id": "obs-studio",
       "isOpenSource": true,
       "name": "OBS Studio",
@@ -13180,7 +13180,7 @@
       ],
       "url": "https://obsproject.com",
       "verifiedOn": "2026-09-20",
-      "haystack": "obs studio recording multimedia record lab demos and defense dry runs.",
+      "haystack": "obs studio recording multimedia record lab demos and rehearsals of the final presentation.",
       "icon": {
         "kind": "brand",
         "light": "/resources/icons/obs-studio.svg"

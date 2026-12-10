@@ -299,7 +299,7 @@ export const ML: Resource[] = [
     access: "free",
     brandIcon: "Gradio",
     category: "ml",
-    description: "Quick demo UI for a trained model at the defense.",
+    description: "Quick demo UI for a trained model in the final presentation.",
     id: "gradio",
     isOpenSource: true,
     name: "Gradio",
