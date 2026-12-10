@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { BookOpenTextIcon, GraduationCapIcon } from "lucide-react";
+import { BookOpenTextIcon, RouteIcon } from "lucide-react";
 import { ThesisPartCard } from "@/components/thesis/thesis-part-card";
 import { Button } from "@/components/ui/button";
 import {
@@ -35,7 +35,7 @@ export function CourseThesisPanel({ code }: CourseThesisPanelProps) {
           render={<Link to={THESIS_RESOURCES_PATH} />}
           variant="outline"
         >
-          <GraduationCapIcon data-icon="inline-start" />
+          <RouteIcon data-icon="inline-start" />
           Thesis resources
         </Button>
       </div>
