@@ -1,0 +1,66 @@
+name: Sync thesis kit
+
+# The /thesis/kit page reads the kit's version, latest release, and skills
+# from src/data/thesis-kit.json. This keeps that file current. The kit
+# releases often, so it runs daily rather than with the weekly Drive sync.
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: sync-thesis-kit
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Sync
+    runs-on: ubuntu-latest
+    outputs:
+      committed: ${{ steps.commit_push.outputs.committed }}
+      sha: ${{ steps.commit_push.outputs.sha }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup project
+        uses: ./.github/actions/setup-project
+
+      # A failed fetch leaves the committed file untouched and exits cleanly,
+      # so the page keeps the last good data.
+      - name: Read the kit's latest release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: pnpm run sync:kit
+
+      - name: Commit and push the kit data
+        id: commit_push
+        run: |
+          git config user.name "mcce-thesis-kit-sync[bot]"
+          git config user.email "mcce-thesis-kit-sync[bot]@users.noreply.github.com"
+          git add src/data/thesis-kit.json
+          if git diff --cached --quiet; then
+            echo "No change, skipping commit."
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "chore(data): sync thesis kit release" --no-verify
+          # The Drive sync can push to main in the same window.
+          git pull --rebase
+          git push
+          echo "committed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # A push made with GITHUB_TOKEN does not start the pipeline on its own, so
+  # it is called here with the exact commit the sync pushed.
+  pipeline:
+    name: Pipeline
+    needs: sync
+    if: needs.sync.outputs.committed == 'true'
+    uses: ./.github/workflows/pipeline.yml
+    with:
+      ref: ${{ needs.sync.outputs.sha }}
+    secrets: inherit

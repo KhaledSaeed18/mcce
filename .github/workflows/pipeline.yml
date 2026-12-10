@@ -12,8 +12,9 @@ name: Pipeline
 # plugin already bundled the Worker into dist/server (no_bundle: true in the
 # generated wrangler.json), so deploying is an upload of the build artifact.
 #
-# The weekly Drive sync calls this workflow with the commit it pushed, because
-# a push made with GITHUB_TOKEN does not start other workflows.
+# The weekly Drive sync and the daily thesis kit sync call this workflow with
+# the commit they pushed, because a push made with GITHUB_TOKEN does not start
+# other workflows.
 on:
   pull_request:
     branches: [ main ]
