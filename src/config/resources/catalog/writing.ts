@@ -5,6 +5,23 @@ import type { Resource } from "@/lib/resources/types";
 export const WRITING: Resource[] = [
   {
     access: "freemium",
+    brandIcon: "Microsoft Word",
+    category: "writing",
+    description:
+      "The editor the department template is built for, with styles, captions, and IEEE numbered references.",
+    featured: true,
+    id: "microsoft-word",
+    isOpenSource: false,
+    name: "Microsoft Word",
+    note: "Word for the web is free with a school account; desktop Word, which the template and the thesis kit expect, comes with Microsoft 365.",
+    platform: ["desktop", "web"],
+    tags: ["template", "docx"],
+    thesisStages: ["write"],
+    url: "https://www.microsoft.com/en-us/microsoft-365/word",
+    verifiedOn: CATALOG_VERIFIED_ON,
+  },
+  {
+    access: "freemium",
     category: "writing",
     description: "Collaborative LaTeX with templates and advisor comments.",
     featured: true,

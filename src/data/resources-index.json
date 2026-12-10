@@ -1,7 +1,7 @@
 {
   "meta": {
     "countsByBadge": {
-      "freemium": 76,
+      "freemium": 77,
       "free": 314,
       "open-source": 236,
       "paid": 9,
@@ -29,7 +29,7 @@
       "embedded": 24,
       "literature": 32,
       "references": 9,
-      "writing": 25,
+      "writing": 26,
       "review": 11,
       "thesis-archives": 7,
       "integrity-archiving": 11
@@ -68,13 +68,13 @@
       "retrieve": 4,
       "map": 5,
       "cite": 8,
-      "write": 23,
+      "write": 24,
       "prior-theses": 7,
       "integrity": 10
     },
-    "generatedAt": "2026-11-30T19:55:35.819Z",
+    "generatedAt": "2026-12-10T23:40:55.485Z",
     "repoCount": 285,
-    "toolCount": 401
+    "toolCount": 402
   },
   "repos": [
     {
@@ -7528,6 +7528,36 @@
         "light": "/resources/icons/mermaid-live.svg"
       },
       "linkStatus": "ok"
+    },
+    {
+      "access": "freemium",
+      "brandIcon": "Microsoft Word",
+      "category": "writing",
+      "description": "The editor the department template is built for, with styles, captions, and IEEE numbered references.",
+      "featured": true,
+      "id": "microsoft-word",
+      "isOpenSource": false,
+      "name": "Microsoft Word",
+      "note": "Word for the web is free with a school account; desktop Word, which the template and the thesis kit expect, comes with Microsoft 365.",
+      "platform": [
+        "desktop",
+        "web"
+      ],
+      "tags": [
+        "template",
+        "docx"
+      ],
+      "thesisStages": [
+        "write"
+      ],
+      "url": "https://www.microsoft.com/en-us/microsoft-365/word",
+      "verifiedOn": "2026-09-20",
+      "haystack": "microsoft word template docx writing the editor the department template is built for, with styles, captions, and ieee numbered references.",
+      "icon": {
+        "kind": "brand",
+        "light": "/resources/icons/microsoft-word.svg"
+      },
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",

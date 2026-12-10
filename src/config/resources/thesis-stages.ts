@@ -16,14 +16,14 @@ export const THESIS_STAGES: ThesisStage[] = [
     defaultPick: "openalex",
     id: "frame",
     label: "Frame the topic",
-    note: "Lock the problem sentence, method family, dataset or testbed, and baseline before searching in depth, with AI at the core of the method. Bring three candidates to the first supervisor meeting, each with its ten most cited papers of the last five years and a one-page summary.",
+    note: "Start from a course you took in the program, with AI at the core of the method. Bring three candidates to the first supervisor meeting, each with its ten most cited papers of the last five years and one page on the problem, gap, ML method, data, and approach.",
     term: "A",
   },
   {
-    defaultPick: "google-scholar",
+    defaultPick: "ieee-xplore",
     id: "search",
     label: "Systematic search",
-    note: "Run each query in at least two of IEEE Xplore, Scopus, and the ACM Digital Library, filtered to the last five years. Record database, exact query, date, and hit count for every search, including the ones that found nothing.",
+    note: "Search IEEE Xplore, Scopus, and the ACM Digital Library with AND between concepts and OR between synonyms, filtered to the last five years, then give ScienceDirect, Web of Science, and SpringerLink a second pass. Record the database, exact query, date, and hit count for every search.",
     term: "A",
   },
   {
@@ -44,14 +44,14 @@ export const THESIS_STAGES: ThesisStage[] = [
     defaultPick: "asreview",
     id: "screen",
     label: "Screen and synthesise",
-    note: "Define inclusion criteria before screening, then log every exclusion. An AI memo may summarise a paper you included; it must never be the source of a citation.",
+    note: "Set inclusion and exclusion criteria before screening, remove duplicates, screen titles and abstracts, then check full-text quality and extract the data. An AI summary may help you read a paper you included; it must never be the source of a citation.",
     term: "A",
   },
   {
     defaultPick: "zotero",
     id: "cite",
     label: "Reference hygiene",
-    note: "Pick one manager by week two and never keep two libraries. One references.bib at the repository root, stable keys, weekly DOI check.",
+    note: "Pick one manager by week two and keep a single library. The template numbers references in IEEE style in the order they are cited, so insert them with the manager's Word plugin and check every DOI before submission.",
     term: "A",
   },
   {
@@ -59,6 +59,13 @@ export const THESIS_STAGES: ThesisStage[] = [
     id: "prior-theses",
     label: "Read prior theses",
     note: "For each prior thesis note the question, method, testbed, baselines, metrics, and chapter lengths. That table becomes the scope model for the proposal.",
+    term: "A",
+  },
+  {
+    defaultPick: "microsoft-word",
+    id: "write",
+    label: "Write in the template",
+    note: "The department template is a Word file: write in it, or match its styles exactly if you draft elsewhere. Chapters 1 to 5 and a preliminary chapter 6 are due at the end of Part A, so writing starts in the first term; chapters 7 and 8 and the abstract follow in Part B.",
     term: "A",
   },
   {
@@ -72,14 +79,7 @@ export const THESIS_STAGES: ThesisStage[] = [
     defaultPick: "matplotlib",
     id: "analyse",
     label: "Analysis and figures",
-    note: "Report a mean and a dispersion for every number; a single run proves nothing. Vector figures with matched fonts and a colormap that survives greyscale.",
-    term: "B",
-  },
-  {
-    defaultPick: "quarto",
-    id: "write",
-    label: "Write and typeset",
-    note: "The department template is a Word file, so write in it or render to it with the template as the reference document. Chapters 1 to 5 and a preliminary design are due at the end of Part A, so writing starts in term one.",
+    note: "Report a mean and a dispersion for every number; a single run proves nothing. Figure captions go below and table captions above, numbered by chapter, and every one is cross-referenced in the text.",
     term: "B",
   },
   {
@@ -92,8 +92,8 @@ export const THESIS_STAGES: ThesisStage[] = [
   {
     defaultPick: "projectlibre",
     id: "defend",
-    label: "Plan the work and defend",
-    note: "Mirror the plan as a Gantt with the Part A and Part B committee presentations as fixed milestones; it also feeds the project management section of chapter 5. Build the deck from the same source as the thesis so numbers cannot drift.",
+    label: "Plan the work and present",
+    note: "Keep the plan as a Gantt with the Part A and Part B presentations to the committee as fixed milestones; it also feeds the project management part of chapter 5. Take every number on the slides from the report so the two cannot drift.",
     term: "B",
   },
 ];
@@ -130,7 +130,7 @@ export const THESIS_ROUTE_MAP: ThesisRouteMapRow[] = [
     weeks: "10 to 14",
   },
   {
-    activity: "Detailed design and implementation",
+    activity: "Chapter 6 in detail, then the implementation",
     term: "B",
     weeks: "1 to 7",
   },
@@ -140,7 +140,8 @@ export const THESIS_ROUTE_MAP: ThesisRouteMapRow[] = [
     weeks: "8 to 11",
   },
   {
-    activity: "Chapter 8, abstract, final report, and defense",
+    activity:
+      "Chapter 8, abstract, front matter, final report, and presentation",
     term: "B",
     weeks: "12 to 14",
   },
