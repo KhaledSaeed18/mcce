@@ -224,7 +224,7 @@ const RESOURCE_ENTRIES: NavEntry[] = [
   },
 ];
 
-/** Also the thesis section's tabs and the home page's thesis cards. */
+/** Also the home page's thesis cards and the thesis footer column. */
 export const THESIS_NAV_ENTRIES: (NavPageEntry & { to: ThesisSectionPath })[] =
   [
     {
