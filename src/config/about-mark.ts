@@ -44,10 +44,6 @@ export const ABOUT_NODE_WINDOW: StaggerWindow = {
   start: 0.3,
 };
 
-/** Motion draws pathLength with a dasharray, so a spoke at length 0 still
- * paints its end caps. Each arm stays hidden until it starts drawing. */
-export const ABOUT_SPOKE_FADE = 0.02;
-
 export const ABOUT_MARK_LOOP: LoopingProgress = {
   durationSeconds: 8,
   opacity: [1, 1, 0, 0, 1],
