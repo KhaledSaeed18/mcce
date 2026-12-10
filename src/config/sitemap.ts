@@ -18,7 +18,12 @@ import {
   RESOURCES_STUDENT_PATH,
 } from "@/config/resources/copy";
 import { DRIVE_SOURCES } from "@/config/sources";
-import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
+import {
+  THESIS_GUIDE_PATH,
+  THESIS_KIT_PATH,
+  THESIS_RESOURCES_PATH,
+} from "@/config/thesis";
+import { THESIS_KIT_LINK_LABEL } from "@/config/thesis-kit";
 
 export interface SitemapEntry {
   description: string;
@@ -165,6 +170,12 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
           "The thesis stage by stage, from framing the topic to the defense.",
         label: "Thesis resources",
         to: THESIS_RESOURCES_PATH,
+      },
+      {
+        description:
+          "agentic-thesis-kit, agent skills and a Claude Code plugin for the thesis: install, skills, checks, integrity, and limits.",
+        label: THESIS_KIT_LINK_LABEL,
+        to: THESIS_KIT_PATH,
       },
     ],
     icon: GraduationCapIcon,
