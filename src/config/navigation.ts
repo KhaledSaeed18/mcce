@@ -242,13 +242,6 @@ export const THESIS_NAV_ENTRIES: (NavPageEntry & { to: ThesisSectionPath })[] =
       to: THESIS_GUIDE_PATH,
     },
     {
-      description: "The tools for each stage, from the topic to the defense.",
-      icon: RouteIcon,
-      keywords: ["tools", "software", "screening", "citing"],
-      label: "Resources",
-      to: THESIS_RESOURCES_PATH,
-    },
-    {
       description:
         "agentic-thesis-kit: skills that take the thesis from idea to report.",
       icon: SquareTerminalIcon,
@@ -261,6 +254,13 @@ export const THESIS_NAV_ENTRIES: (NavPageEntry & { to: ThesisSectionPath })[] =
       ],
       label: "Kit",
       to: THESIS_KIT_PATH,
+    },
+    {
+      description: "The tools for each stage, from the topic to the defense.",
+      icon: RouteIcon,
+      keywords: ["tools", "software", "screening", "citing"],
+      label: "Resources",
+      to: THESIS_RESOURCES_PATH,
     },
   ];
 

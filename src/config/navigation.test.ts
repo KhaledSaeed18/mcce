@@ -38,8 +38,8 @@ describe("NAV_GROUPS", () => {
     expect(THESIS_NAV_GROUP.color).toBe("chart-2");
     expect(pathsOf("thesis")).toEqual([
       THESIS_GUIDE_PATH,
-      THESIS_RESOURCES_PATH,
       THESIS_KIT_PATH,
+      THESIS_RESOURCES_PATH,
     ]);
   });
 

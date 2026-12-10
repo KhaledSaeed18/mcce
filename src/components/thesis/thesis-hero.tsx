@@ -31,12 +31,12 @@ export function ThesisHero() {
             <ArrowRightIcon className="size-3.5" />
           </Link>
         ))}
-        <Link className={HERO_LINK_CLASS} to={THESIS_RESOURCES_PATH}>
-          Thesis resources
-          <ArrowRightIcon className="size-3.5" />
-        </Link>
         <Link className={HERO_LINK_CLASS} to={THESIS_KIT_PATH}>
           {THESIS_KIT_LINK_LABEL}
+          <ArrowRightIcon className="size-3.5" />
+        </Link>
+        <Link className={HERO_LINK_CLASS} to={THESIS_RESOURCES_PATH}>
+          Thesis resources
           <ArrowRightIcon className="size-3.5" />
         </Link>
       </div>

@@ -167,15 +167,15 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
       },
       {
         description:
-          "The thesis stage by stage, from framing the topic to the defense.",
-        label: "Thesis resources",
-        to: THESIS_RESOURCES_PATH,
-      },
-      {
-        description:
           "agentic-thesis-kit, agent skills and a Claude Code plugin for the thesis: install, skills, checks, integrity, and limits.",
         label: THESIS_KIT_LINK_LABEL,
         to: THESIS_KIT_PATH,
+      },
+      {
+        description:
+          "The thesis stage by stage, from framing the topic to the defense.",
+        label: "Thesis resources",
+        to: THESIS_RESOURCES_PATH,
       },
     ],
     icon: GraduationCapIcon,

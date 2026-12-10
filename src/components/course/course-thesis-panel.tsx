@@ -34,19 +34,19 @@ export function CourseThesisPanel({ code }: CourseThesisPanelProps) {
         </Button>
         <Button
           nativeButton={false}
-          render={<Link to={THESIS_RESOURCES_PATH} />}
-          variant="outline"
-        >
-          <RouteIcon data-icon="inline-start" />
-          Thesis resources
-        </Button>
-        <Button
-          nativeButton={false}
           render={<Link to={THESIS_KIT_PATH} />}
           variant="outline"
         >
           <SquareTerminalIcon data-icon="inline-start" />
           {THESIS_KIT_LINK_LABEL}
+        </Button>
+        <Button
+          nativeButton={false}
+          render={<Link to={THESIS_RESOURCES_PATH} />}
+          variant="outline"
+        >
+          <RouteIcon data-icon="inline-start" />
+          Thesis resources
         </Button>
       </div>
     </div>
