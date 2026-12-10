@@ -65,6 +65,7 @@ export type NavRoute =
   | "/faq"
   | "/contact"
   | "/legal"
+  | "/links"
   | "/sitemap";
 
 interface NavEntryBase {

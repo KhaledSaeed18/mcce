@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import type { COURSE_CARD_COLORS } from "@/config/courses";
 import { LINKS_NAV_LABEL } from "@/config/links";
+import type { NavRoute } from "@/config/navigation";
 import { EDITOR_PATH } from "@/config/pdf-editor";
 import {
   RESOURCES_OPEN_SOURCE_PATH,
@@ -22,29 +23,7 @@ import { THESIS_GUIDE_PATH } from "@/config/thesis";
 export interface SitemapEntry {
   description: string;
   label: string;
-  to:
-    | "/"
-    | "/search"
-    | "/course"
-    | "/exams"
-    | "/recent"
-    | "/saved"
-    | "/admissions"
-    | "/thesis"
-    | "/tuition-fees"
-    | "/plan-of-study"
-    | "/gpa-calculator"
-    | "/cce"
-    | "/editor"
-    | "/resources"
-    | "/resources/thesis"
-    | "/resources/open-source"
-    | "/resources/student"
-    | "/about"
-    | "/faq"
-    | "/contact"
-    | "/legal"
-    | "/links";
+  to: NavRoute;
 }
 
 export interface SitemapBrowseEntry {

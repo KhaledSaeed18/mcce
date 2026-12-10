@@ -1,4 +1,5 @@
 import { LINKS_NAV_LABEL } from "@/config/links";
+import type { NavRoute } from "@/config/navigation";
 import { EDITOR_PATH } from "@/config/pdf-editor";
 import {
   RESOURCES_OPEN_SOURCE_PATH,
@@ -14,30 +15,7 @@ export type FooterNavLink =
   | {
       hash?: string;
       label: string;
-      to:
-        | "/"
-        | "/admissions"
-        | "/thesis"
-        | "/tuition-fees"
-        | "/plan-of-study"
-        | "/gpa-calculator"
-        | "/cce"
-        | "/editor"
-        | "/resources"
-        | "/resources/thesis"
-        | "/resources/open-source"
-        | "/resources/student"
-        | "/course"
-        | "/exams"
-        | "/recent"
-        | "/saved"
-        | "/links"
-        | "/about"
-        | "/faq"
-        | "/search"
-        | "/contact"
-        | "/legal"
-        | "/sitemap";
+      to: NavRoute;
     }
   | { folderId: string; label: string; to: "/browse/$folderId" }
   | { href: string; label: string };
