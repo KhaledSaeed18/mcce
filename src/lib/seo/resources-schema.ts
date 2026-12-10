@@ -51,7 +51,7 @@ export function buildThesisSchema(stages: StageWithPicks[], url: string) {
   return {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "MCCE thesis toolkit",
+    name: "MCCE thesis resources",
     step: stages.map(({ picks, stage }, index) => ({
       "@type": "HowToStep",
       name: stage.label,

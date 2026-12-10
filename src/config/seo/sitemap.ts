@@ -79,6 +79,12 @@ export const STATIC_PAGES: StaticPage[] = [
   },
   {
     changefreq: "monthly",
+    lastmod: TRACKS_RESOURCES,
+    path: THESIS_RESOURCES_PATH,
+    priority: "0.7",
+  },
+  {
+    changefreq: "monthly",
     lastmod: "2026-09-21",
     path: "/tuition-fees",
     priority: "0.8",
@@ -94,12 +100,6 @@ export const STATIC_PAGES: StaticPage[] = [
     lastmod: TRACKS_RESOURCES,
     path: RESOURCES_PAGE_PATH,
     priority: "0.8",
-  },
-  {
-    changefreq: "monthly",
-    lastmod: TRACKS_RESOURCES,
-    path: THESIS_RESOURCES_PATH,
-    priority: "0.7",
   },
   {
     changefreq: "monthly",
