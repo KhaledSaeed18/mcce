@@ -5,7 +5,7 @@ import type { ThesisSectionPath } from "@/config/thesis";
 export const HOME_THESIS_HEADING = "Starting the thesis?";
 
 export const HOME_THESIS_LEDE =
-  "One project over the last two terms. The guide covers the rules and the chapters, and the resources cover the tools for each stage.";
+  "One project over the last two terms. The guide covers the rules and the chapters, the resources cover the tools for each stage, and the kit is a set of agent skills that works through the stages with you.";
 
 const HOME_THESIS_CARD_COPY: Record<
   ThesisSectionPath,
@@ -22,6 +22,12 @@ const HOME_THESIS_CARD_COPY: Record<
       "From framing the topic to the defense, with a first pick and alternates for every step.",
     label: "See the resources",
     title: "Tools for each stage",
+  },
+  "/thesis/kit": {
+    description:
+      "agentic-thesis-kit: Claude Code skills for topics, sources, chapters, experiments, and the report in LIU's Word template.",
+    label: "See the kit",
+    title: "The thesis kit",
   },
 };
 

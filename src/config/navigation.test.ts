@@ -1,7 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { COURSE_CARD_COLORS } from "@/config/courses";
 import { NAV_GROUPS, THESIS_NAV_GROUP } from "@/config/navigation";
-import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
+import {
+  THESIS_GUIDE_PATH,
+  THESIS_KIT_PATH,
+  THESIS_RESOURCES_PATH,
+} from "@/config/thesis";
 
 function pathsOf(value: string): string[] {
   const group = NAV_GROUPS.find((candidate) => candidate.value === value);
@@ -35,6 +39,7 @@ describe("NAV_GROUPS", () => {
     expect(pathsOf("thesis")).toEqual([
       THESIS_GUIDE_PATH,
       THESIS_RESOURCES_PATH,
+      THESIS_KIT_PATH,
     ]);
   });
 

@@ -22,6 +22,7 @@ import {
   ScaleIcon,
   SearchIcon,
   ShieldQuestionIcon,
+  SquareTerminalIcon,
   ToolCaseIcon,
   WrenchIcon,
 } from "lucide-react";
@@ -36,7 +37,11 @@ import {
 import { PROGRAM_OFFICIAL_POS_URL, PROGRAM_OFFICIAL_URL } from "@/config/site";
 import { DRIVE_SOURCES } from "@/config/sources";
 import type { ThesisSectionPath } from "@/config/thesis";
-import { THESIS_GUIDE_PATH, THESIS_RESOURCES_PATH } from "@/config/thesis";
+import {
+  THESIS_GUIDE_PATH,
+  THESIS_KIT_PATH,
+  THESIS_RESOURCES_PATH,
+} from "@/config/thesis";
 
 /** The command palette shows a shortlist; the search page is where everything is. */
 export const COMMAND_RESULT_LIMIT = 8;
@@ -242,6 +247,20 @@ export const THESIS_NAV_ENTRIES: (NavPageEntry & { to: ThesisSectionPath })[] =
       keywords: ["tools", "software", "screening", "citing"],
       label: "Resources",
       to: THESIS_RESOURCES_PATH,
+    },
+    {
+      description:
+        "agentic-thesis-kit: skills that take the thesis from idea to report.",
+      icon: SquareTerminalIcon,
+      keywords: [
+        "thesis kit",
+        "agentic",
+        "claude code",
+        "word template",
+        "citations",
+      ],
+      label: "Kit",
+      to: THESIS_KIT_PATH,
     },
   ];
 

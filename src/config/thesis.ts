@@ -12,7 +12,8 @@ export const THESIS_KIT_PATH = "/thesis/kit";
 
 export type ThesisSectionPath =
   | typeof THESIS_GUIDE_PATH
-  | typeof THESIS_RESOURCES_PATH;
+  | typeof THESIS_RESOURCES_PATH
+  | typeof THESIS_KIT_PATH;
 
 export const THESIS_CHECK_NOTE =
   "Summarised from the CENG695A syllabus and the department's thesis notices. Rules can change between cohorts, so confirm anything binding with your supervisor or the thesis coordinator.";
