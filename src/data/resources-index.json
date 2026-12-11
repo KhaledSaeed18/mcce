@@ -72,7 +72,7 @@
       "prior-theses": 7,
       "integrity": 11
     },
-    "generatedAt": "2026-12-10T23:42:58.007Z",
+    "generatedAt": "2026-12-11T11:50:59.057Z",
     "repoCount": 283,
     "toolCount": 409
   },
@@ -452,7 +452,7 @@
         "kind": "monogram",
         "text": "FE"
       },
-      "linkStatus": "unchecked",
+      "linkStatus": "ok",
       "url": "https://github.com/federicodeponte/opendraft"
     },
     {
@@ -708,7 +708,7 @@
         "kind": "monogram",
         "text": "NO"
       },
-      "linkStatus": "unchecked",
+      "linkStatus": "ok",
       "url": "https://github.com/northword/zotero-format-metadata"
     },
     {
@@ -771,7 +771,7 @@
         "kind": "monogram",
         "text": "JU"
       },
-      "linkStatus": "ok",
+      "linkStatus": "redirect",
       "url": "https://github.com/Juris-M/citeproc-js"
     },
     {
@@ -6389,7 +6389,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked",
+      "linkStatus": "redirect",
       "repoId": "retorquere-zotero-better-bibtex"
     },
     {
@@ -6896,7 +6896,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "freemium",
@@ -7642,7 +7642,7 @@
         "kind": "brand",
         "light": "/resources/icons/notion.svg"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -9034,7 +9034,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "ok"
+      "linkStatus": "broken"
     },
     {
       "access": "free",
@@ -10330,7 +10330,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "redirect"
     },
     {
       "access": "free",
@@ -11591,7 +11591,7 @@
         "kind": "brand",
         "light": "/resources/icons/hugging-face-papers.svg"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -11761,7 +11761,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "redirect"
     },
     {
       "access": "free",
@@ -12380,7 +12380,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked",
+      "linkStatus": "ok",
       "repoId": "northword-zotero-format-metadata"
     },
     {
@@ -13319,7 +13319,7 @@
         "kind": "brand",
         "light": "/resources/icons/ollama.svg"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -13548,7 +13548,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked",
+      "linkStatus": "ok",
       "repoId": "federicodeponte-opendraft"
     },
     {
@@ -13570,7 +13570,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "redirect"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -13666,7 +13666,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "redirect",
+      "linkStatus": "ok",
       "repoId": "google-or-tools"
     },
     {
@@ -14223,7 +14223,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -14272,7 +14272,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -14907,7 +14907,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "freemium",
@@ -14959,7 +14959,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -15721,7 +15721,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "freemium",
@@ -16071,7 +16071,7 @@
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "ok"
     },
     {
       "access": "free",
@@ -16370,7 +16370,7 @@
         "kind": "brand",
         "light": "/resources/icons/uv.svg"
       },
-      "linkStatus": "unchecked"
+      "linkStatus": "redirect"
     },
     {
       "access": "free",
