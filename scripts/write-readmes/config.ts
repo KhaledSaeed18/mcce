@@ -1,5 +1,6 @@
 import {
   THESIS_GUIDE_PATH,
+  THESIS_KIT_PATH,
   THESIS_RESOURCES_PATH,
 } from "../../src/config/thesis";
 import type { ResourceCategoryId } from "../../src/lib/resources/types";
@@ -88,6 +89,11 @@ export const SITE_PAGES: [path: string, label: string, purpose: string][] = [
     THESIS_GUIDE_PATH,
     "Thesis guide",
     "How CENG695A and CENG695B run: eligibility, deliverables, chapters, and finding a topic",
+  ],
+  [
+    THESIS_KIT_PATH,
+    "Thesis kit",
+    "agentic-thesis-kit: agent skills that take the thesis from idea to report in the Word template",
   ],
   [
     THESIS_RESOURCES_PATH,
