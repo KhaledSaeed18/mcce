@@ -29,7 +29,7 @@
   <a href="https://mcce.khaledsaeed.tech"
     ><img
       src=".github/assets/mcce-feature-map.webp"
-      alt="The site's features in four groups. Files: browse by course, search with filters, command palette, file previews, past exams, course pages, all courses, saved files, recently added, Drive folders. Program: plan of study, prerequisite roadmap, GPA calculator, tuition and fees, admissions guide, thesis guide, CCE undergraduate, official links. Tools: PDF editor, 400 tools directory, thesis toolkit, open source index, student plans, PDF and CSV exports. Everywhere: weekly Drive sync, works offline, installable app, light and dark, student contributions, FAQ and about, contact, privacy and terms, sitemap."
+      alt="The site's features in four groups. Files: browse by course, search with filters, command palette, file previews, past exams, course pages, all courses, saved files, recently added, Drive folders. Program: plan of study, prerequisite roadmap, GPA calculator, tuition and fees, admissions guide, thesis guide, thesis kit, CCE undergraduate, official links. Tools: PDF editor, 400 tools directory, thesis resources, open source index, student plans, PDF and CSV exports. Everywhere: weekly Drive sync, works offline, installable app, light and dark, student contributions, FAQ and about, contact, privacy and terms, sitemap."
       width="1600"
       height="690"
     ></a
