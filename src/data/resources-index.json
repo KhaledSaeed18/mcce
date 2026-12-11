@@ -72,7 +72,7 @@
       "prior-theses": 7,
       "integrity": 11
     },
-    "generatedAt": "2026-12-11T11:50:59.057Z",
+    "generatedAt": "2026-12-11T11:52:22.255Z",
     "repoCount": 283,
     "toolCount": 409
   },
@@ -756,23 +756,23 @@
     {
       "description": "CSL citation processor in JavaScript.",
       "domain": "references",
-      "id": "juris-m-citeproc-js",
+      "id": "zotero-citeproc-js",
       "languages": [
         "JavaScript"
       ],
       "license": "CPAL-1.0",
       "maintenance": "steady",
       "name": "citeproc-js",
-      "owner": "Juris-M",
+      "owner": "zotero",
       "reuseClass": "check",
       "verifiedOn": "2026-09-20",
-      "haystack": "juris-m/citeproc-js citeproc-js javascript references cpal-1.0 csl citation processor in javascript.",
+      "haystack": "zotero/citeproc-js citeproc-js javascript references cpal-1.0 csl citation processor in javascript.",
       "icon": {
         "kind": "monogram",
-        "text": "JU"
+        "text": "ZO"
       },
-      "linkStatus": "redirect",
-      "url": "https://github.com/Juris-M/citeproc-js"
+      "linkStatus": "unchecked",
+      "url": "https://github.com/zotero/citeproc-js"
     },
     {
       "description": "Active-learning screening.",
@@ -9028,13 +9028,13 @@
         "standards",
         "reference"
       ],
-      "url": "https://www.3gpp.org/specifications-technologies/specifications-3gpp",
+      "url": "https://www.3gpp.org/specifications-technologies",
       "verifiedOn": "2026-09-20",
       "haystack": "3gpp specifications standards reference wireless the primary standards; cite these, not a blog summary.",
       "icon": {
         "kind": "category"
       },
-      "linkStatus": "broken"
+      "linkStatus": "unchecked"
     },
     {
       "access": "free",

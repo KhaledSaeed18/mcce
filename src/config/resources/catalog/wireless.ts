@@ -209,7 +209,7 @@ export const WIRELESS: Resource[] = [
     name: "3GPP specifications",
     platform: ["reference"],
     tags: ["standards", "reference"],
-    url: "https://www.3gpp.org/specifications-technologies/specifications-3gpp",
+    url: "https://www.3gpp.org/specifications-technologies",
     verifiedOn: CATALOG_VERIFIED_ON,
   },
   {
