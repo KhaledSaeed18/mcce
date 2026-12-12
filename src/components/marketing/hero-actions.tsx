@@ -1,4 +1,5 @@
-import { ArrowRightIcon } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { ArrowRightIcon, SearchIcon } from "lucide-react";
 import { useCallback } from "react";
 import { Button } from "@/components/ui/button";
 import { useSound } from "@/hooks/use-sound";
@@ -11,15 +12,28 @@ export function HeroActions() {
   const handleClick = useCallback(() => playClick(), [playClick]);
 
   return (
-    <Button
-      className="w-full sm:w-fit"
-      nativeButton={false}
-      onClick={handleClick}
-      render={<a href={MATERIALS_SECTION_HREF} />}
-      size="lg"
-    >
-      Browse materials
-      <ArrowRightIcon data-icon="inline-end" />
-    </Button>
+    <div className="flex flex-wrap gap-3 lg:gap-4">
+      <Button
+        className="max-lg:flex-1 max-lg:px-2 max-lg:text-sm lg:max-xl:px-4"
+        nativeButton={false}
+        onClick={handleClick}
+        render={<a href={MATERIALS_SECTION_HREF} />}
+        size="lg"
+      >
+        Browse materials
+        <ArrowRightIcon className="max-[360px]:hidden" data-icon="inline-end" />
+      </Button>
+      <Button
+        className="bg-card max-lg:px-3 max-lg:text-sm"
+        nativeButton={false}
+        onClick={handleClick}
+        render={<Link search={{ q: "" }} to="/search" />}
+        size="lg"
+        variant="outline"
+      >
+        <SearchIcon />
+        Search
+      </Button>
+    </div>
   );
 }

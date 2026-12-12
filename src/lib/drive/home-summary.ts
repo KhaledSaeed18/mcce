@@ -1,15 +1,12 @@
 import { createServerFn } from "@tanstack/react-start";
-import type { HeroStation } from "@/components/marketing/types";
 import { DRIVE_SOURCES } from "@/config/sources";
 import { buildCourseSummaries } from "./courses";
-import { buildHeroStations } from "./hero-radio";
 import { buildRecentBatches } from "./recent";
 import { buildIndexStats } from "./stats";
 import type { CourseSummary, DriveIndex, DriveIndexStats } from "./types";
 
 export interface HomeSummary {
   courses: CourseSummary[];
-  heroStations: HeroStation[];
   latestBatch: { addedAt: string; total: number } | null;
   sourceSummaries: DriveIndex["meta"]["sources"];
   stats: DriveIndexStats;
@@ -28,7 +25,6 @@ export const getHomeSummary = createServerFn({ method: "GET" }).handler(
 
     return {
       courses: buildCourseSummaries(index.nodes),
-      heroStations: buildHeroStations(index.nodes),
       latestBatch: latestBatch
         ? { addedAt: latestBatch.addedAt, total: latestBatch.total }
         : null,

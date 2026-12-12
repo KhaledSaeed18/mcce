@@ -27,12 +27,12 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const { courses, heroStations, latestBatch, sourceSummaries, stats } =
+  const { courses, latestBatch, sourceSummaries, stats } =
     Route.useLoaderData();
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-10 p-4 sm:p-6">
-      <HeroSection stations={heroStations} stats={stats} />
+      <HeroSection courses={courses} stats={stats} />
 
       {latestBatch ? (
         <RecentStrip addedAt={latestBatch.addedAt} count={latestBatch.total} />

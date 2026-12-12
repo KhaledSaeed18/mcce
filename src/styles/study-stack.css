@@ -1,0 +1,32 @@
+@media (prefers-reduced-motion: no-preference) {
+  .stack-blink {
+    transform-origin: 0 0;
+    animation: stack-blink 360ms ease-in-out;
+  }
+
+  .stack-tap {
+    transform-origin: 465px 242px;
+    animation: stack-tap 460ms ease-in-out;
+  }
+}
+
+@keyframes stack-blink {
+  0%,
+  75%,
+  100% {
+    scale: 1 1;
+  }
+  35% {
+    scale: 1 0.08;
+  }
+}
+
+@keyframes stack-tap {
+  40% {
+    rotate: 14deg;
+    translate: 0 -7px;
+  }
+  75% {
+    rotate: -4deg;
+  }
+}
