@@ -1,6 +1,8 @@
 import { createServerFn } from "@tanstack/react-start";
 import { DRIVE_SOURCES } from "@/config/sources";
 import { buildCourseSummaries } from "./courses";
+import type { IndexSample } from "./index-samples";
+import { getIndexSamples } from "./index-samples";
 import { buildRecentBatches } from "./recent";
 import { buildIndexStats } from "./stats";
 import type { CourseSummary, DriveIndex, DriveIndexStats } from "./types";
@@ -8,6 +10,7 @@ import type { CourseSummary, DriveIndex, DriveIndexStats } from "./types";
 export interface HomeSummary {
   courses: CourseSummary[];
   latestBatch: { addedAt: string; total: number } | null;
+  samples: IndexSample[];
   sourceSummaries: DriveIndex["meta"]["sources"];
   stats: DriveIndexStats;
 }
@@ -29,6 +32,7 @@ export const getHomeSummary = createServerFn({ method: "GET" }).handler(
         ? { addedAt: latestBatch.addedAt, total: latestBatch.total }
         : null,
       sourceSummaries: index.meta.sources,
+      samples: getIndexSamples(index.nodes),
       stats: buildIndexStats(index, DRIVE_SOURCES.length),
     };
   }

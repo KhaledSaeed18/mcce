@@ -12,11 +12,9 @@ import { PLAN_MARK_LOOP } from "./plan-mark";
 import { RECENT_MARK_LOOP } from "./recent-mark";
 import { SAVED_MARK_LOOP } from "./saved-mark";
 import { SITEMAP_MARK_LOOP } from "./sitemap-mark";
-import { SYNC_LOOP } from "./sync-diagram";
 import { TUITION_MARK_LOOP } from "./tuition-mark";
 
 const LOOPS: [string, LoopingProgress][] = [
-  ["sync diagram", SYNC_LOOP],
   ["plan mark", PLAN_MARK_LOOP],
   ["contact mark", CONTACT_MARK_LOOP],
   ["about mark", ABOUT_MARK_LOOP],

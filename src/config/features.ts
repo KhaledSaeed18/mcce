@@ -101,26 +101,6 @@ export const ADMISSIONS_PREVIEW_STEPS = [
   "Accepted, then the curriculum is set",
 ] as const;
 
-export interface SyncStep {
-  body: string;
-  title: string;
-}
-
-export const SYNC_STEPS: SyncStep[] = [
-  {
-    body: "Program materials live in shared Google Drive folders for each year and semester.",
-    title: "The program's Drive",
-  },
-  {
-    body: "A sync job walks every folder and writes names, types, sizes, and dates into a static index.",
-    title: "Indexed, not mirrored",
-  },
-  {
-    body: "Files open in Drive as always. The index just gets you there in one step.",
-    title: "Straight to the file",
-  },
-];
-
 /** Folder and files drawn in the home editor tile's mock sidebar. Illustrative
  * only: the real editor lists whatever the index holds. */
 export const EDITOR_PREVIEW_FOLDER = "CENG566";

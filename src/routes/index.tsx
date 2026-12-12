@@ -27,7 +27,7 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const { courses, latestBatch, sourceSummaries, stats } =
+  const { courses, latestBatch, samples, sourceSummaries, stats } =
     Route.useLoaderData();
 
   return (
@@ -62,7 +62,7 @@ function HomePage() {
 
       <SectionDividerDots />
 
-      <SyncSection stats={stats} />
+      <SyncSection samples={samples} stats={stats} />
 
       <HomeCtaSection />
 
