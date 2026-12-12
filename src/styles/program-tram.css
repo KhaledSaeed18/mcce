@@ -1,0 +1,51 @@
+.program-tram {
+  --window: #3e3a51;
+  --sky-opacity: 0.78;
+  --sun-shift: 0px;
+  --stars: 0;
+  height: clamp(205px, 29.45cqw, 325px);
+  background: var(--bottom);
+}
+.program-tram[data-stop="1"] {
+  --sun-shift: -44px;
+}
+.program-tram[data-stop="2"] {
+  --sun-shift: 49px;
+  --sky-opacity: 0.42;
+}
+.program-tram[data-stop="3"] {
+  --sun-shift: -35px;
+  --window: #ffde82;
+  --sky-opacity: 0.18;
+  --stars: 1;
+}
+.tram-sun {
+  transform: translateY(var(--sun-shift));
+}
+.tram-stars {
+  opacity: var(--stars);
+}
+.tram-clouds {
+  opacity: var(--sky-opacity);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tram-panorama stop {
+    transition: stop-color 0.55s;
+  }
+  .tram-panorama path,
+  .tram-panorama circle {
+    transition:
+      fill 0.55s,
+      stroke 0.55s;
+  }
+  .tram-sun,
+  .tram-stars,
+  .tram-clouds {
+    transition:
+      opacity 0.5s,
+      transform 0.6s;
+  }
+  .tram-clouds {
+    transition: opacity 0.5s;
+  }
+}
