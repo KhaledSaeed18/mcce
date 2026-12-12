@@ -9,11 +9,8 @@ import { useEditorViewport } from "@/hooks/use-editor-viewport";
 export function EditorFeatureTile() {
   const canEdit = useEditorViewport();
   return (
-    <Card>
-      <CardContent
-        className="grid scroll-mt-28 grid-cols-[auto_1fr] items-center gap-x-3 gap-y-2 sm:gap-x-5 sm:px-6 lg:grid-cols-[auto_1fr_auto]"
-        id="pdf-editor"
-      >
+    <Card className="scroll-mt-28" id="pdf-editor">
+      <CardContent className="grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-2 sm:gap-x-5 sm:px-6 lg:grid-cols-[auto_1fr_auto]">
         <EditorPreview />
         <h3 className="font-head text-lg sm:text-xl lg:self-end">
           Mark up any PDF
