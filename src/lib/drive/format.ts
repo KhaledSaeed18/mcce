@@ -18,19 +18,15 @@ export function formatBytes(bytes: number | null): string {
   return `${value.toFixed(precision)} ${UNITS[unitIndex]}`;
 }
 
-/** Locale and time zone are pinned so server and client render identical
- * text -- Intl.DateTimeFormat(undefined, ...) resolves to the runtime's
- * default locale/time zone, which differs between server and browser and
- * causes a hydration mismatch (React error #418). */
+/** WebKit and the server join date and time with different punctuation. */
 export function formatDateTime(iso: string): string {
-  return new Intl.DateTimeFormat("en-US", {
-    dateStyle: "medium",
+  const time = new Intl.DateTimeFormat("en-US", {
     timeStyle: "short",
     timeZone: "UTC",
   }).format(new Date(iso));
+  return `${formatDate(iso)}, ${time.replaceAll("\u202f", " ")}`;
 }
 
-/** Date only, pinned for the same hydration reason as `formatDateTime`. */
 export function formatCount(count: number, noun: string): string {
   return `${count.toLocaleString("en-US")} ${noun}${count === 1 ? "" : "s"}`;
 }

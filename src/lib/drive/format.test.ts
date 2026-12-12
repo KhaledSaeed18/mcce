@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { formatBytes } from "./format";
+import { describe, expect, it, test } from "vitest";
+import { formatBytes, formatDateTime } from "./format";
 
 describe("formatBytes", () => {
   it("renders an em dash for null or non-positive sizes", () => {
@@ -15,4 +15,10 @@ describe("formatBytes", () => {
     expect(formatBytes(1536)).toBe("1.5 KB");
     expect(formatBytes(13_299_859_460)).toBe("12.4 GB");
   });
+});
+
+test("joins the UTC date and time consistently across browsers", () => {
+  expect(formatDateTime("2026-12-07T20:08:00+02:00")).toBe(
+    "Dec 7, 2026, 6:08 PM"
+  );
 });
