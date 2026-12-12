@@ -3,10 +3,10 @@ import { ArrowUpRightIcon } from "lucide-react";
 import type { CurriculumCourse } from "@/lib/curriculum/types";
 import { getCourseIcon } from "@/lib/drive/courses";
 
-interface TicketCourseProps {
+interface SemesterCourseProps {
   course: CurriculumCourse;
 }
-export function TicketCourse({ course }: TicketCourseProps) {
+export function SemesterCourse({ course }: SemesterCourseProps) {
   const Icon = getCourseIcon(course.code, course.name);
   return (
     <li>

@@ -1,14 +1,14 @@
-import "@/styles/program-tram.css";
+import "@/styles/program-steps.css";
 import { Link } from "@tanstack/react-router";
 import { ArrowRightIcon } from "lucide-react";
-import { PROGRAM_STOPS, PROGRAM_TOTALS } from "@/config/program-tram";
-import { useProgramTram } from "@/hooks/use-program-tram";
-import { ProgramRide } from "./tram/program-ride";
-import { SemesterTicket } from "./tram/semester-ticket";
-import { TramStop } from "./tram/tram-stop";
+import { PROGRAM_STOPS, PROGRAM_TOTALS } from "@/config/program-steps";
+import { useProgramSteps } from "@/hooks/use-program-steps";
+import { SemesterButton } from "./program/semester-button";
+import { SemesterDetails } from "./program/semester-details";
+import { SemesterStaircase } from "./program/semester-staircase";
 
 export function ProgramGlanceSection() {
-  const { car, handlers, index, handleSelect, progress } = useProgramTram();
+  const { handlers, index, handleSelect, transform } = useProgramSteps();
   return (
     <section className="flex scroll-mt-24 flex-col gap-5" id="program">
       <div className="flex flex-wrap items-end justify-between gap-3">
@@ -28,15 +28,14 @@ export function ProgramGlanceSection() {
         </Link>
       </div>
       <div className="[container-type:inline-size] overflow-hidden rounded-lg border-2 shadow-lg">
-        <ProgramRide
-          car={car}
+        <SemesterStaircase
           handlers={handlers}
           index={index}
-          progress={progress}
+          transform={transform}
         />
         <div className="grid grid-cols-4 divide-x-2 border-y-2">
           {PROGRAM_STOPS.map((stop, position) => (
-            <TramStop
+            <SemesterButton
               index={position}
               isSelected={index === position}
               key={stop.id}
@@ -45,7 +44,7 @@ export function ProgramGlanceSection() {
             />
           ))}
         </div>
-        <SemesterTicket index={index} stop={PROGRAM_STOPS[index]} />
+        <SemesterDetails index={index} stop={PROGRAM_STOPS[index]} />
       </div>
     </section>
   );

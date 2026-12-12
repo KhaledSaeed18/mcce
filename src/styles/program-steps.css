@@ -1,0 +1,74 @@
+.semester-board {
+  background-color: #153e41;
+  background-image:
+    linear-gradient(#a7ede40d 1px, transparent 1px),
+    linear-gradient(90deg, #a7ede40d 1px, transparent 1px),
+    radial-gradient(ellipse at 40% 100%, #28665f, transparent 80%);
+  background-size:
+    2.5cqw 2.5cqw,
+    2.5cqw 2.5cqw,
+    100% 100%;
+}
+.board-hint {
+  top: 6%;
+  left: 2.2%;
+  font-size: clamp(11px, 1.3cqw, 15px);
+}
+.book-stack[data-active="false"] .lab-light {
+  opacity: 0;
+}
+.book-stack[data-active="false"] {
+  filter: saturate(0.72) brightness(0.87);
+}
+.dish-bowl {
+  transform-origin: -24px -33px;
+}
+@container (max-width: 660px) {
+  .semester-board {
+    padding-top: 26px;
+  }
+  .board-hint {
+    top: 9px;
+    left: 12px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .book-stack {
+    transition: filter 0.3s;
+  }
+  .lab-light {
+    transition: opacity 0.3s;
+  }
+  .book-stack[data-active="true"] {
+    .signal-trace,
+    .check-mark {
+      stroke-dasharray: 1;
+      animation: board-draw 0.85s ease-out;
+    }
+    .radio-wave,
+    .network-led {
+      animation: board-transmit 0.6s ease-out 3;
+    }
+    .dish-bowl {
+      animation: board-align 0.9s ease-out;
+    }
+  }
+}
+@keyframes board-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes board-transmit {
+  50% {
+    opacity: 0.25;
+  }
+}
+@keyframes board-align {
+  40% {
+    transform: rotate(14deg);
+  }
+  75% {
+    transform: rotate(-5deg);
+  }
+}
