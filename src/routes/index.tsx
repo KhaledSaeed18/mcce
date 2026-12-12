@@ -31,42 +31,47 @@ function HomePage() {
     Route.useLoaderData();
 
   return (
-    <main className="mx-auto flex max-w-6xl flex-col gap-10 p-4 sm:p-6">
-      <HeroSection courses={courses} stats={stats} />
+    <main className="@container">
+      <div className="mx-auto flex max-w-6xl flex-col gap-10 p-4 sm:p-6">
+        <HeroSection courses={courses} stats={stats} />
 
-      {latestBatch ? (
-        <RecentStrip addedAt={latestBatch.addedAt} count={latestBatch.total} />
-      ) : null}
+        {latestBatch ? (
+          <RecentStrip
+            addedAt={latestBatch.addedAt}
+            count={latestBatch.total}
+          />
+        ) : null}
 
-      <SectionDivider />
+        <SectionDivider />
 
-      <DriveDirectSection />
+        <DriveDirectSection />
 
-      <SectionDividerDots />
+        <SectionDividerDots />
 
-      <SourcesSection sourceSummaries={sourceSummaries} />
+        <SourcesSection sourceSummaries={sourceSummaries} />
 
-      <CoursesSection courses={courses} />
+        <CoursesSection courses={courses} />
 
-      <SectionDividerDots />
+        <SectionDividerDots />
 
-      <ProgramGlanceSection />
+        <ProgramGlanceSection />
 
-      <FeatureGridSection />
+        <FeatureGridSection />
 
-      <SectionDividerDots />
+        <SectionDividerDots />
 
-      <FeatureLinksSection />
+        <FeatureLinksSection />
 
-      <HomeThesisSection />
+        <HomeThesisSection />
 
-      <SectionDividerDots />
+        <SectionDividerDots />
 
-      <SyncSection samples={samples} stats={stats} />
+        <SyncSection samples={samples} stats={stats} />
 
-      <HomeCtaSection />
+        <HomeCtaSection />
 
-      <JsonLd data={buildProgramSchema()} />
+        <JsonLd data={buildProgramSchema()} />
+      </div>
     </main>
   );
 }

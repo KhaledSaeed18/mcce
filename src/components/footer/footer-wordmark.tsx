@@ -9,7 +9,7 @@ export function FooterWordmark() {
   return (
     <div
       aria-hidden="true"
-      className="bg-secondary text-secondary-foreground relative left-1/2 w-screen -translate-x-1/2 border-y-2"
+      className="bg-secondary text-secondary-foreground relative border-y-2"
     >
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-4 py-8 sm:px-6 sm:py-12">
         <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">

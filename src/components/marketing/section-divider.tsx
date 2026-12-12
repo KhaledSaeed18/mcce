@@ -24,9 +24,9 @@ export function SectionDivider() {
   return (
     <div
       aria-hidden="true"
-      className="relative left-1/2 w-screen -translate-x-1/2 overflow-hidden py-10 sm:py-14"
+      className="relative left-1/2 w-[100cqw] -translate-x-1/2 overflow-hidden py-10 sm:py-14"
     >
-      <div className="bg-secondary text-secondary-foreground w-[110vw] translate-x-[-5vw] -rotate-2 border-y-2">
+      <div className="bg-secondary text-secondary-foreground -ml-[5%] w-[110%] -rotate-2 border-y-2">
         <div className="overflow-hidden py-3">
           <m.div
             animate={shouldReduceMotion ? undefined : { x: "-50%" }}
